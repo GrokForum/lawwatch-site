@@ -1,9 +1,10 @@
 {
   "schema": "lawwatch.manifest/v1",
-  "site_id": "lawwatch-sa",
+  "site_id": "lawwatch",
   "name": "LawWatch SA",
   "status": "DRAFT",
   "data_as_of": "2026-12-28",
+  "cadence_days": null,
   "indexable": false,
   "methodology_url": "https://lawwatch.grokforum.site/method/",
   "privacy_url": "https://lawwatch.grokforum.site/privacy/",
@@ -11,6 +12,7 @@
   "llms_url": "https://lawwatch.grokforum.site/llms.txt",
   "licence_code": "AGPL-3.0",
   "licence_data": "CC BY-SA 4.0",
+  "commercial_terms": "COMMERCIAL.md",
   "contact": "privacy@grokforum.site",
   "pages": [
     "/",
@@ -33,7 +35,7 @@
     {
       "id": "sources",
       "file": "data/sources.json",
-      "sha256": "bb5415c9664cdaf4128a3467d74769098e7f81660d95e21868627041559c384d",
+      "sha256": "407a0e12515d0c4bb0b28111bb11f244034b0e5fbcb80bd7c8d75b571e945466",
       "published_in_site": true
     },
     {
@@ -57,7 +59,7 @@
     {
       "id": "instruments/bela-act-2024",
       "file": "data/instruments/bela-act-2024.json",
-      "sha256": "dfacbde020131125b261395856054f3067fb5be690a79c22e0c59625e0183313",
+      "sha256": "c15e09e5467ffd82b2bd462a8b9c5d2b56ca3f42f152580352191679c69420a1",
       "published_in_site": true
     },
     {
@@ -75,7 +77,7 @@
     {
       "id": "instruments/public-procurement-act-2024",
       "file": "data/instruments/public-procurement-act-2024.json",
-      "sha256": "4898aba4adcc67bcfa5d0bbd5a972e67b7a0d487eadc6af1aed8d26e02fffb1e",
+      "sha256": "2fc94049d8beb92f00f3052af5846f7389d1957e892c4ba189ff48af9c327221",
       "published_in_site": true
     }
   ]

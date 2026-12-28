@@ -3,6 +3,7 @@
 > A fact-first, zero-bias public record of South African statutes and the state powers they grant: the gazetted clause beside the official explanation, and the power granted beside commencement, enforcement observed and court orders.
 
 Status: DRAFT (not indexed; robots.txt Disallow: /; noindex, nofollow)
+Data as of: 2026-12-28
 Software: AGPL-3.0. Data and text: CC BY-SA 4.0. Closed or proprietary use requires a written agreement (see COMMERCIAL.md). Official and third-party source material remains under its own terms.
 Static HTML with no JavaScript. Not legal advice.
 Contact: privacy@grokforum.site

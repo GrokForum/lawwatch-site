@@ -709,13 +709,13 @@
   {
    "id": "ee-labour",
    "name": "Publication of the two sets of Employment Equity Regulations following the commencement of the EE Amendment Act",
-   "publisher": "Department of Employment and Labour",
-   "url": "https://www.labour.gov.za/publication-of-the-two-sets-of-employment-equity-regulations-following-the-commencement-of-the-ee-amendment-act-no-4-of-2",
-   "kind": "primary",
+   "publisher": "Polity (republishing the Department of Employment and Labour statement)",
+   "url": "https://www.polity.org.za/article/publication-of-the-two-sets-of-employment-equity-regulations-following-the-commencement-of-the-ee-amendment-act-no-4-of-2022-2025-04-16",
+   "kind": "secondary",
    "status": "ok",
    "http_status": 200,
    "last_checked": "2026-12-28",
-   "notes": ""
+   "notes": "Replacement copy. The Department of Employment and Labour address for this statement of 15 April 2025 (https://www.labour.gov.za/publication-of-the-two-sets-of-employment-equity-regulations-following-the-commencement-of-the-ee-amendment-act-no-4-of-2) returned HTTP 404 on most requests on 28 December 2026 and HTTP 200 on others. This page republishes the statement, marked as issued by the Department of Labour, and returned HTTP 200 on every request on 28 December 2026. The quoted words match the statement."
   },
   {
    "id": "ee-meth-cc",
@@ -1500,14 +1500,14 @@
   },
   {
    "id": "swart-sheria",
-   "name": "Swartruggens Gekombineerde Skool and Another v Head of Department for Education in North West Province and Others, case 2026-015857",
+   "name": "A school in Swartruggens and Another v Head of Department for Education in North West Province and Others, case 2026-015857",
    "publisher": "SheriaHub (copy of the judgment)",
    "url": "https://sheriahub.com/cases/za/caselaw/swartruggens-gekombineerde-skool-and-another-v-head-of-department-for-education-in-north-west-province-and-others-2026-015857-2026-zanwhc-305-lawlibrary-8-april-2026-12917b7d5b8c03e0",
    "kind": "secondary",
    "status": "ok",
    "http_status": 200,
    "last_checked": "2026-12-28",
-   "notes": "Copy of the judgment on a third-party case-law site, which cites it as [2026] ZANWHC 305."
+   "notes": "Copy of the judgment on a third-party case-law site, which cites it as [2026] ZANWHC 305. The case title is shown with the applicant school described rather than named (privacy rule 4); the link is unchanged."
   },
   {
    "id": "tourism-judgment",

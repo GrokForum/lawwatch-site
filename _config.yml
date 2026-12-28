@@ -1,0 +1,6 @@
+# LawWatch SA public draft site. Keep the repo README and changes/ off the site.
+exclude:
+  - README.md
+  - changes/
+  - STATUS.md
+  - tests/
