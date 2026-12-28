@@ -1,0 +1,1411 @@
+{
+ "schema": "lawwatch.instrument/v1",
+ "as_of": "2026-12-28",
+ "id": "employment-equity-amendment-act-2022",
+ "title": "Employment Equity Amendment Act",
+ "number": "4 of 2022",
+ "gazette": "48418",
+ "gazette_date": "2023-04-14",
+ "assent": "2023-04-06",
+ "act_source_id": "ee-act",
+ "page_source_id": "ee-page",
+ "topic": "Employment",
+ "summary": "Amends the Employment Equity Act, 1998, including by empowering the Minister to set sectoral numerical targets.",
+ "checked": "2026-12-28",
+ "commencement": {
+  "state": "In operation",
+  "status_as_published": "1 January 2025: Sections 1, 8, 14, 15A, 16 20, 21, 27, 36, 37, 42, 53, 64A and Schedule 4 (Gazette 51684 of 28 November 2024)",
+  "source_id": "ee-page",
+  "ref": "Commencement field",
+  "rule_section": "16",
+  "rule_quote": "This Act is called the Employment Equity Amendment Act, 2022, and takes effect on a date fixed by the President by proclamation in the Gazette.",
+  "rule_source_id": "ee-act",
+  "label": "Proven",
+  "proclamation": {
+   "title": "Proclamation Notice 231 of 2024",
+   "gazette": "51684",
+   "date": "2024-11-28",
+   "quote": "In terms of section 65(2) of the Employment Equity Act, 1998 (\"the EEA\"), I hereby, by means of the accompanying proclamation in English, determine 1 January 2025 as the date on which sections 1, 8, 14, 15A, 16, 20, 21, 27, 36, 37, 42, 53, 64A and Schedule 4 of the Employment Equity Amendment Act, No. 4 of 2022 shall come into operation.",
+   "source_id": "ee-proc",
+   "ref": "Proclamation Notice 231 of 2024",
+   "label": "Proven"
+  },
+  "note": "The proclamation cites section 65(2) of the Employment Equity Act, 1998 and lists section numbers of that principal Act."
+ },
+ "clauses": [
+  {
+   "id": "s1-1",
+   "section": "1",
+   "heading": "Amends section 1 of the Employment Equity Act",
+   "role": "condition",
+   "quote": "by the deletion of paragraph (b) of the definition of ‘‘designated employer’’;",
+   "source_id": "ee-act",
+   "ref": "section 1 (amending Employment Equity Act section 1)",
+   "label": "Proven",
+   "note": "Paragraph (a) of section 1 of the Amendment Act.",
+   "amends": "Employment Equity Act section 1"
+  },
+  {
+   "id": "s1-1-sector",
+   "section": "1",
+   "heading": "Amends section 1 (sector) of the Employment Equity Act",
+   "role": "definition",
+   "quote": "‘sector’ means an industry or service or part of any industry or service;",
+   "source_id": "ee-act",
+   "ref": "section 1 (amending Employment Equity Act section 1 (sector))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 1 (sector)"
+  },
+  {
+   "id": "s1-1-people-with-disabilities",
+   "section": "1",
+   "heading": "Amends section 1 (people with disabilities) of the Employment Equity Act",
+   "role": "definition",
+   "quote": "‘people with disabilities’ [means] includes people who have a long-term or recurring physical [or], mental, intellectual or sensory impairment which, in interaction with various barriers, may substantially [limits] limit their prospects of entry into, or advancement in, employment, and ‘persons with disabilities’ has a corresponding meaning;",
+   "source_id": "ee-act",
+   "ref": "section 1 (amending Employment Equity Act section 1 (people with disabilities))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 1 (people with disabilities)"
+  },
+  {
+   "id": "s2-8",
+   "section": "2",
+   "heading": "Amends section 8 of the Employment Equity Act",
+   "role": "condition",
+   "quote": "Section 8 of the principal Act is hereby amended by the insertion of the word ‘‘and’’ at the end of paragraph (b), the substitution for the expression ‘‘; and’’ at the end of paragraph (c) of a full stop and the deletion of paragraph (d).",
+   "source_id": "ee-act",
+   "ref": "section 2 (amending Employment Equity Act section 8)",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 8"
+  },
+  {
+   "id": "s3-14",
+   "section": "3",
+   "heading": "Amends section 14 of the Employment Equity Act",
+   "role": "limit",
+   "quote": "Section 14 of the principal Act is hereby repealed.",
+   "source_id": "ee-act",
+   "ref": "section 3 (amending Employment Equity Act section 14)",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 14"
+  },
+  {
+   "id": "s4-15a-1",
+   "section": "4",
+   "heading": "Amends section 15A(1) of the Employment Equity Act",
+   "role": "power",
+   "quote": "The Minister may, by notice in the Gazette, identify national economic sectors for the purposes of this Act, having regard to any relevant code contained in the Standard Industrial Classification of all Economic Activities published by Statistics South Africa.",
+   "source_id": "ee-act",
+   "ref": "section 4 (amending Employment Equity Act section 15A(1))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 15A(1)"
+  },
+  {
+   "id": "s4-15a-2",
+   "section": "4",
+   "heading": "Amends section 15A(2) of the Employment Equity Act",
+   "role": "power",
+   "quote": "The Minister may, after consulting the relevant sectors and with the advice of the Commission, for the purpose of ensuring the equitable representation of suitably qualified people from designated groups at all occupational levels in the workforce, by notice in the Gazette set numerical targets for any national economic sector identified in terms of subsection (1).",
+   "source_id": "ee-act",
+   "ref": "section 4 (amending Employment Equity Act section 15A(2))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 15A(2)"
+  },
+  {
+   "id": "s4-15a-3",
+   "section": "4",
+   "heading": "Amends section 15A(3) of the Employment Equity Act",
+   "role": "power",
+   "quote": "A notice issued in terms of subsection (2) may set different numerical targets for different occupational levels, sub-sectors or regions within a sector or on the basis of any other relevant factor.",
+   "source_id": "ee-act",
+   "ref": "section 4 (amending Employment Equity Act section 15A(3))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 15A(3)"
+  },
+  {
+   "id": "s4-15a-4",
+   "section": "4",
+   "heading": "Amends section 15A(4) of the Employment Equity Act",
+   "role": "safeguard",
+   "quote": "A draft of any notice that the Minister proposes to issue in terms of subsection (1) or subsection (2) must be published in the Gazette, allowing interested parties at least 30 days to comment thereon.",
+   "source_id": "ee-act",
+   "ref": "section 4 (amending Employment Equity Act section 15A(4))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 15A(4)"
+  },
+  {
+   "id": "s5-16-1-a",
+   "section": "5",
+   "heading": "Amends section 16(1)(a) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "with a representative trade union representing members at the workplace [and its employees or representatives nominated by them]; or",
+   "source_id": "ee-act",
+   "ref": "section 5 (amending Employment Equity Act section 16(1)(a))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 16(1)(a)"
+  },
+  {
+   "id": "s6-20-2a",
+   "section": "6",
+   "heading": "Amends section 20(2A) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "The numerical goals set by an employer in terms of subsection (2) must comply with any sectoral target in terms of section 15A that applies to that employer.",
+   "source_id": "ee-act",
+   "ref": "section 6 (amending Employment Equity Act section 20(2A))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 20(2A)"
+  },
+  {
+   "id": "s7-21-1",
+   "section": "7",
+   "heading": "Amends section 21(1) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "A designated employer must submit a report to the Director-General once every year [on the first working day of October or] on such [other] date and in such manner as may be prescribed.",
+   "source_id": "ee-act",
+   "ref": "section 7 (amending Employment Equity Act section 21(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 21(1)"
+  },
+  {
+   "id": "s7-21-4a",
+   "section": "7",
+   "heading": "Amends section 21(4A) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "An employer that is not able to submit a report to the Director-General [by the first working day of October] within the period prescribed in terms of subsection (1) must notify the Director-General [in writing before the last working day of August in the same year] in the prescribed manner and period giving reasons for its inability to do so.",
+   "source_id": "ee-act",
+   "ref": "section 7 (amending Employment Equity Act section 21(4A))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 21(4A)"
+  },
+  {
+   "id": "s8-27-1",
+   "section": "8",
+   "heading": "Amends section 27(1) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "Every designated employer, when reporting in terms of section 21(1), must submit a statement, as prescribed, to the [Employment Conditions] National Minimum Wage Commission [established by section 59 of the Basic Conditions of Employment Act,] on the remuneration and benefits received in each occupational level of that employer’s workforce.",
+   "source_id": "ee-act",
+   "ref": "section 8 (amending Employment Equity Act section 27(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 27(1)"
+  },
+  {
+   "id": "s8-27-5",
+   "section": "8",
+   "heading": "Amends section 27(5) of the Employment Equity Act",
+   "role": "safeguard",
+   "quote": "The [Employment Conditions] National Minimum Wage Commission may not disclose any information pertaining to individual employees or employers.",
+   "source_id": "ee-act",
+   "ref": "section 8 (amending Employment Equity Act section 27(5))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 27(5)"
+  },
+  {
+   "id": "s9-36-1",
+   "section": "9",
+   "heading": "Amends section 36(1) of the Employment Equity Act",
+   "role": "power",
+   "quote": "A labour inspector may request and obtain a written undertaking from a designated employer to comply with paragraph (a), (b), (c), (f), (h), (i) or (j) within a specified period, if the inspector has reasonable grounds to believe that the employer has failed to—",
+   "source_id": "ee-act",
+   "ref": "section 9 (amending Employment Equity Act section 36(1))",
+   "label": "Proven",
+   "note": "Substitutes the words preceding paragraph (a) of section 36(1).",
+   "amends": "Employment Equity Act section 36(1)"
+  },
+  {
+   "id": "s9-36-1-c",
+   "section": "9",
+   "heading": "Amends section 36(1)(c) of the Employment Equity Act",
+   "role": "power",
+   "quote": "prepare an employment equity plan as required by section 20;",
+   "source_id": "ee-act",
+   "ref": "section 9 (amending Employment Equity Act section 36(1)(c))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 36(1)(c)"
+  },
+  {
+   "id": "s10-37-1",
+   "section": "10",
+   "heading": "Amends section 37(1) of the Employment Equity Act",
+   "role": "power",
+   "quote": "A labour inspector may [issue] serve a compliance order [to] on a designated employer in the prescribed manner if that employer has failed to comply with section 16, 17, 19, 22, 24, 25 or 26 of this Act.",
+   "source_id": "ee-act",
+   "ref": "section 10 (amending Employment Equity Act section 37(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "Employment Equity Act section 37(1)"
+  },
+  {
+   "id": "s11-42-1-aa",
+   "section": "11",
+   "heading": "Amends section 42(1)(aA) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "whether the employer has complied with a sectoral target as set out in terms of section 15A applicable to that employer;",
+   "source_id": "ee-act",
+   "ref": "section 11 (amending Employment Equity Act section 42(1)(aA))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 42(1)(aA)"
+  },
+  {
+   "id": "s12-53-6",
+   "section": "12",
+   "heading": "Amends section 53(6) of the Employment Equity Act",
+   "role": "condition",
+   "quote": "The Minister may only issue a certificate in terms of subsection (2) if the Minister is satisfied that— (a) the employer has complied with a numerical target set in terms of section 15A that applies to that employer; (b) in respect of any target with which the employer has not complied, the employer has raised a reasonable ground to justify its failure to comply, as contemplated by section 42(4); (c) the employer has submitted a report in terms of section 21; (d) there has been no finding by the CCMA or a court within the previous 12 months that the employer breached the prohibition on unfair discrimination in Chapter 2; and (e) the CCMA has not issued an award against the employer in the previous 12 months for failing to pay the minimum wage in terms of the National Minimum Wage Act, 2018 (Act No. 9 of 2018).",
+   "source_id": "ee-act",
+   "ref": "section 12 (amending Employment Equity Act section 53(6))",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 53(6)"
+  },
+  {
+   "id": "s13-64a",
+   "section": "13",
+   "heading": "Amends section 64A of the Employment Equity Act",
+   "role": "limit",
+   "quote": "Section 64A of the principal Act is hereby repealed.",
+   "source_id": "ee-act",
+   "ref": "section 13 (amending Employment Equity Act section 64A)",
+   "label": "Proven",
+   "amends": "Employment Equity Act section 64A"
+  },
+  {
+   "id": "s14-schedule-4",
+   "section": "14",
+   "heading": "Repeals Schedule 4 to the Employment Equity Act",
+   "role": "limit",
+   "quote": "Schedule 4 to the principal Act is hereby repealed.",
+   "source_id": "ee-act",
+   "ref": "section 14 (repealing Schedule 4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s16",
+   "section": "16",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "This Act is called the Employment Equity Amendment Act, 2022, and takes effect on a date fixed by the President by proclamation in the Gazette.",
+   "source_id": "ee-act",
+   "ref": "section 16",
+   "label": "Proven"
+  },
+  {
+   "id": "gn6124-notice",
+   "section": "GN 6124",
+   "heading": "Determination of Sectoral Numerical Targets",
+   "role": "commencement",
+   "quote": "I, Nomakhosazana Meth, Minister of Employment and Labour in terms of 15A (1) and (2) of the Employment Equity Act, 1998 (Act No. 55 of 1998 as amended), after consulting the relevant sectors and with the advice of the Commission for Employment Equity, hereby publish this notice identifying national economic sectors and determining the sectoral numerical targets effective from the date of publication.",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, notice",
+   "label": "Proven",
+   "note": "The notice prints \"in terms of 15A (1) and (2)\"."
+  },
+  {
+   "id": "gn6124-1",
+   "section": "GN 6124 para 1",
+   "heading": "Identification of Economic Sectors",
+   "role": "power",
+   "quote": "In terms of section 15A (1) of the Employment Equity Act, 1998 (Act No. 5 of 1998, as amended) (“the Act”), and having regard to the codes contained in the Standard Industrial Classification of all Economic Activities published by Statistic South Africa, the national economic sectors listed below are identified for the purposes of the Act:",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 1",
+   "label": "Proven",
+   "note": "The notice prints \"Act No. 5 of 1998\" and \"Statistic South Africa\". Paragraphs 1.1 to 1.18 list 18 sectors."
+  },
+  {
+   "id": "gn6124-2-1",
+   "section": "GN 6124 para 2.1",
+   "heading": "Sectoral numerical targets",
+   "role": "power",
+   "quote": "In terms of section 15A(2) of the Act, for the purpose of ensuring the equitable representation of suitably qualified people from designated groups at all occupational levels in the workforce, the numerical targets for the economic sectors identified in terms of section 15A(1) are set out in the Table below.",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 2.1",
+   "label": "Proven"
+  },
+  {
+   "id": "gn6124-2-2",
+   "section": "GN 6124 para 2.2",
+   "heading": "Sectoral numerical targets",
+   "role": "commencement",
+   "quote": "The targets set out in this notice are operative from the date of publication.",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 2.2",
+   "label": "Proven"
+  },
+  {
+   "id": "gn6124-3-1",
+   "section": "GN 6124 para 3.1",
+   "heading": "Implementation of Affirmative Action measures",
+   "role": "condition",
+   "quote": "The 5-year sectoral numerical targets set out in this Notice are not intended to add up to 100%; as the sectoral numerical target excludes white males with no disabilities and foreign nationals as part of the workforce profile.",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 3.1",
+   "label": "Proven"
+  },
+  {
+   "id": "gn6124-3-2",
+   "section": "GN 6124 para 3.2",
+   "heading": "Implementation of Affirmative Action measures",
+   "role": "condition",
+   "quote": "The manner in which designated employers must take the targets into account in applying affirmative action measures is specified in the Act, the General Administrative EE Regulations and Codes of Good Practice issued under the Act.",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 3.2",
+   "label": "Proven"
+  },
+  {
+   "id": "gn6124-3-3",
+   "section": "GN 6124 para 3.3",
+   "heading": "Implementation of Affirmative Action measures",
+   "role": "safeguard",
+   "quote": "A designated employer will not incur penalties or any form of disadvantage if in the assessment of compliance of affirmative action in any workplace it shows that there are reasonable grounds for not complying with the EE targets.",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 3.3",
+   "label": "Proven"
+  },
+  {
+   "id": "reg-9-1",
+   "section": "EE Regulations 2025 reg 9(1)",
+   "heading": "Duty to prepare and implement an Employment Equity Plan (EE Plan)",
+   "role": "condition",
+   "quote": "Designated employers must prepare and implement an EE Plan for the period from 1 September 2025 until 31 August 2030.",
+   "source_id": "ee-regs",
+   "ref": "GN 6125, regulation 9(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "reg-9-13",
+   "section": "EE Regulations 2025 reg 9(13)",
+   "heading": "Duty to prepare and implement an Employment Equity Plan (EE Plan)",
+   "role": "condition",
+   "quote": "Designated employers’ compliance will be assessed against their annual targets set towards meeting the relevant 5-year sectoral numerical targets.",
+   "source_id": "ee-regs",
+   "ref": "GN 6125, regulation 9(13)",
+   "label": "Proven"
+  },
+  {
+   "id": "reg-9-14",
+   "section": "EE Regulations 2025 reg 9(14)",
+   "heading": "Duty to prepare and implement an Employment Equity Plan (EE Plan)",
+   "role": "safeguard",
+   "quote": "A designated employer will incur no penalty or any form of disadvantage if there are reasonable grounds to justify its failure to comply with any target, as contemplated by section 53(6)(b), read with section 42(4), of the Act.",
+   "source_id": "ee-regs",
+   "ref": "GN 6125, regulation 9(14)",
+   "label": "Proven"
+  },
+  {
+   "id": "reg-10-6",
+   "section": "EE Regulations 2025 reg 10(6)",
+   "heading": "Duty to report",
+   "role": "condition",
+   "quote": "A designated employer may not be issued with a certificate in terms of section 53(2) of the Act unless it has submitted a compliant report in the preceding year.",
+   "source_id": "ee-regs",
+   "ref": "GN 6125, regulation 10(6)",
+   "label": "Proven"
+  }
+ ],
+ "assurances": [
+  {
+   "id": "a1",
+   "speaker": "The Presidency",
+   "date": "2023-04-12",
+   "quote": "Among its key provisions, the Amendment Bill empowers the Minister of Employment and Labour to set employment-equity targets for economic sectors, as well as regions where transformation is lagging.",
+   "source_id": "ee-pres-2023",
+   "ref": "statement of 2023-04-12",
+   "label": "Proven"
+  },
+  {
+   "id": "a2",
+   "speaker": "The Presidency",
+   "date": "2023-04-12",
+   "quote": "The law requires employers with more than 50 employees to submit employment equity plans for their companies, spelling out how they will achieve these targets. Employers are then required to submit annual reports to the Department of Employment and Labour.",
+   "source_id": "ee-pres-2023",
+   "ref": "statement of 2023-04-12",
+   "label": "Proven"
+  },
+  {
+   "id": "a3",
+   "speaker": "The Presidency",
+   "date": "2023-04-12",
+   "quote": "Companies seeking to do business with the state will be required to submit a certificate from the Department confirming that they are in compliance with the Employment Equity Act and its objectives, and that they do not pay their employees less than the national minimum wage.",
+   "source_id": "ee-pres-2023",
+   "ref": "statement of 2023-04-12",
+   "label": "Proven"
+  },
+  {
+   "id": "a4",
+   "speaker": "The Presidency",
+   "date": "2023-04-12",
+   "quote": "As part of ensuring the employment equity objectives become reality, the law now compels labour inspectors to inspect workplaces and to issue employers with compliance orders.",
+   "source_id": "ee-pres-2023",
+   "ref": "statement of 2023-04-12",
+   "label": "Proven"
+  },
+  {
+   "id": "a5",
+   "speaker": "SAnews, government news agency",
+   "date": "2025-01-01",
+   "quote": "In terms of the notice gazetted on 28 November 2024, small businesses that employ less than 50 employees are no longer bound to comply with Chapter III of the Employment Equity Act, 1998 (EEA) - for example in relation to the submission of their EE reports starting from the 2025 EE Reporting period.",
+   "source_id": "ee-sanews-effect",
+   "ref": "statement of 2025-01-01",
+   "label": "Proven"
+  },
+  {
+   "id": "a6",
+   "speaker": "Department of Employment and Labour",
+   "date": "2025-04-15",
+   "quote": "Furthermore, it is essential to highlight that designated employers with fifty (50) or more employees, including organs of state regardless of the number of employees, are required to immediately review and align their EE plans with these five-year sector-specific EE targets to ensure equitable representation of suitably qualified individuals from designated groups across all occupational levels. In light of the above, employers with fewer than fifty (50) employees are no longer required to comply with Chapter III of the EEA regarding the preparation of EE Plans and submission of annual EE reports.",
+   "source_id": "ee-labour",
+   "ref": "statement of 2025-04-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a7",
+   "speaker": "Minister of Employment and Labour Nomakhosazana Meth",
+   "date": "2026-05-28",
+   "quote": "In the absence of any court interdict, the Department is therefore forging ahead with the implementation of the EE Regulations and the 5-year sector numerical EE targets.",
+   "source_id": "ee-meth-cc",
+   "ref": "statement of 2026-05-28",
+   "label": "Proven"
+  },
+  {
+   "id": "a8",
+   "speaker": "Minister of Employment and Labour Nomakhosazana Meth",
+   "date": "2026-05-28",
+   "quote": "It is important to note that the numerical goals are set by the designated employers and Companies must therefore submit their annual EE reports against their own set annual EE targets in their EE Plans.",
+   "source_id": "ee-meth-cc",
+   "ref": "statement of 2026-05-28",
+   "label": "Proven"
+  },
+  {
+   "id": "a9",
+   "speaker": "Minister of Employment and Labour Nomakhosazana Meth",
+   "date": "2026-05-28",
+   "quote": "The Court further held that the consultation process preceding the publication of the sectoral numerical EE targets was lawful and that employers retain flexibility to justify deviations for non-compliance in terms of section 42(4) of the Employment Equity Act, 1998 (EEA).",
+   "source_id": "ee-meth-cc",
+   "ref": "statement of 2026-05-28",
+   "label": "Proven",
+   "note": "The Minister's description of the High Court's reasons."
+  },
+  {
+   "id": "a10",
+   "speaker": "Minister of Employment and Labour, written reply NW3511",
+   "date": "2026-06-26",
+   "quote": "The Employment Equity Amendment Act, together with the updated Employment Equity Regulations, introduced a clearer and more structured compliance framework for designated employers. One of the most significant changes is the new 3% disability target across all national economic sectors.",
+   "source_id": "ee-nw3511",
+   "ref": "Reply to NW3511",
+   "label": "Proven"
+  },
+  {
+   "id": "a11",
+   "speaker": "Minister of Employment and Labour, written reply NW5147",
+   "date": "2026-11-19",
+   "quote": "Therefore, in light of addressing the most pressing systemic challenges within the evolving employment equity landscape, Department will continue to support the CEE by providing the necessary resources such as legal expertise to defend the ongoing employment equity litigations on the implementation of the recent EE amendments and sector EE targets; and also provide research and analytical expertise to continuously monitor and evaluate the impact of the EEA in the labour market.",
+   "source_id": "ee-nw5147",
+   "ref": "Reply to NW5147",
+   "label": "Proven"
+  }
+ ],
+ "pairs": [
+  {
+   "id": "p1",
+   "title": "Ministerial power to set sectoral numerical targets",
+   "clause_ids": [
+    "s4-15a-1",
+    "s4-15a-2",
+    "s4-15a-3",
+    "s4-15a-4",
+    "gn6124-notice",
+    "gn6124-2-1",
+    "gn6124-2-2"
+   ],
+   "assurance_ids": [
+    "a1",
+    "a7",
+    "a10",
+    "a11"
+   ],
+   "power_granted": {
+    "summary": "The Minister may identify national economic sectors and set numerical targets for them by notice in the Gazette. GN 6124 identifies 18 sectors and sets 5-year targets operative from publication.",
+    "limits": [
+     "after consulting the relevant sectors and with the advice of the Commission",
+     "suitably qualified people from designated groups",
+     "allowing interested parties at least 30 days to comment thereon"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The targets have been operative since 15 April 2025, and the Minister stated on 28 May 2026 that implementation was proceeding.",
+     "label": "Proven",
+     "source_id": "ee-meth-cc",
+     "ref": "Statement of 28 May 2026"
+    },
+    {
+     "fact": "In 2025/26 the Department reviewed 1 948 employers and found 181 compliant.",
+     "label": "Proven",
+     "source_id": "ee-sanews-9",
+     "ref": "Report of 20 May 2026",
+     "quote": "A total of 1 948 employers were reviewed and served with recommendations. Of these, only 181 employers were found compliant, representing a compliance rate of 9 percent, while 1 767 employers were found to be non-compliant and were issued with recommendations for corrective action,"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Employer numerical goals and reasonable grounds",
+   "clause_ids": [
+    "s6-20-2a",
+    "s11-42-1-aa",
+    "gn6124-3-1",
+    "gn6124-3-2",
+    "gn6124-3-3",
+    "reg-9-1",
+    "reg-9-13",
+    "reg-9-14"
+   ],
+   "assurance_ids": [
+    "a8",
+    "a9"
+   ],
+   "power_granted": {
+    "summary": "An employer's numerical goals must comply with any applicable sectoral target. Compliance is assessed against the employer's annual targets.",
+    "limits": [
+     "if in the assessment of compliance of affirmative action in any workplace it shows that there are reasonable grounds for not complying with the EE targets",
+     "if there are reasonable grounds to justify its failure to comply with any target"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "Employment equity plans under regulation 9(1) cover 1 September 2025 to 31 August 2030.",
+     "label": "Proven",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 9(1)"
+    }
+   ],
+   "comparison": {
+    "clause_states": "Numerical goals set by an employer must comply with any sectoral target that applies to that employer.",
+    "assurance_states": "The numerical goals are set by the designated employers, which report against their own annual targets.",
+    "difference_recorded": "Section 20(2A) requires employer-set goals to comply with the applicable sectoral target. Regulation 9(13) assesses compliance against annual targets set towards the 5-year sectoral targets.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p3",
+   "title": "Which employers are covered",
+   "clause_ids": [
+    "s1-1",
+    "s3-14",
+    "s14-schedule-4",
+    "s7-21-1"
+   ],
+   "assurance_ids": [
+    "a2",
+    "a5",
+    "a6"
+   ],
+   "power_granted": {
+    "summary": "The Amendment Act deletes paragraph (b) of the definition of designated employer and repeals section 14 and Schedule 4. Designated employers must report once every year.",
+    "limits": [
+     "on such [other] date and in such manner as may be prescribed"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Minister said more than 14 000 designated employers submitted Employment Equity reports.",
+     "label": "Proven",
+     "source_id": "ee-sanews-9",
+     "ref": "Report of 20 May 2026",
+     "quote": "The Minister said more than 14 000 designated employers submitted Employment Equity reports, following the promulgation of the Employment Equity Amendment Act and introduction of sectoral numerical targets."
+    }
+   ],
+   "comparison": {
+    "clause_states": "The Amendment Act removes paragraph (b) of the definition of designated employer.",
+    "assurance_states": "The Presidency's 2023 statement referred to employers with more than 50 employees. The Department's 2025 statement referred to designated employers with fifty or more employees, including organs of state regardless of size.",
+    "difference_recorded": "The two statements describe the threshold differently.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p4",
+   "title": "Compliance certificates",
+   "clause_ids": [
+    "s12-53-6",
+    "reg-10-6"
+   ],
+   "assurance_ids": [
+    "a3"
+   ],
+   "power_granted": {
+    "summary": "The Minister may only issue a section 53 certificate if satisfied that listed conditions are met, including compliance with an applicable numerical target or a reasonable ground for non-compliance.",
+    "limits": [
+     "may only issue a certificate in terms of subsection (2) if the Minister is satisfied that",
+     "the employer has raised a reasonable ground to justify its failure to comply"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Minister said over 11 000 non-designated employers applied for compliance certificates.",
+     "label": "Proven",
+     "source_id": "ee-sanews-9",
+     "ref": "Report of 20 May 2026",
+     "quote": "In addition, over 11 000 non-designated employers applied for compliance certificates."
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "Labour inspectors",
+   "clause_ids": [
+    "s9-36-1",
+    "s9-36-1-c",
+    "s10-37-1"
+   ],
+   "assurance_ids": [
+    "a4"
+   ],
+   "power_granted": {
+    "summary": "A labour inspector may request a written undertaking or serve a compliance order on a designated employer in the stated circumstances.",
+    "limits": [
+     "may request and obtain a written undertaking",
+     "if the inspector has reasonable grounds to believe",
+     "may [issue] serve a compliance order"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "In 2025/26 the Department reviewed 1 948 employers and found 181 compliant.",
+     "label": "Proven",
+     "source_id": "ee-sanews-9",
+     "ref": "Report of 20 May 2026",
+     "quote": "A total of 1 948 employers were reviewed and served with recommendations. Of these, only 181 employers were found compliant, representing a compliance rate of 9 percent, while 1 767 employers were found to be non-compliant and were issued with recommendations for corrective action,"
+    }
+   ],
+   "comparison": {
+    "clause_states": "Sections 36(1) and 37(1), as amended, say a labour inspector \"may\" request an undertaking or serve a compliance order.",
+    "assurance_states": "The law now compels labour inspectors to inspect workplaces and to issue employers with compliance orders.",
+    "difference_recorded": "The amended provisions use \"may\". The statement uses \"compels\".",
+    "label": "Established"
+   }
+  }
+ ],
+ "related_instruments": [
+  {
+   "title": "GN 6124: Determination of Sectoral Numerical Targets",
+   "gazette": "52514",
+   "date": "2025-04-15",
+   "status": "Operative from publication",
+   "source_id": "ee-targets",
+   "ref": "GN 6124, paragraph 2.2",
+   "label": "Proven"
+  },
+  {
+   "title": "GN 6125: Employment Equity Regulations, 2025",
+   "gazette": "52515",
+   "date": "2025-04-15",
+   "status": "Effective from publication",
+   "source_id": "ee-regs",
+   "ref": "GN 6125, notice",
+   "label": "Proven"
+  },
+  {
+   "title": "Draft Reviewed Code of Good Practice on the Preparation, Implementation and Monitoring of the Employment Equity Plan",
+   "gazette": "Not located",
+   "date": "2026-07-24",
+   "status": "Draft published for public comment, as reported by NEASA",
+   "source_id": "ee-neasa",
+   "ref": "Newsletter of 15 October 2026",
+   "label": "Established"
+  }
+ ],
+ "enforcement": [
+  {
+   "fact": "The Labour Laws Amendment Bill was published for public comment on 27 February 2026 and drew 216 submissions, according to the Minister.",
+   "label": "Proven",
+   "source_id": "ee-sanews-9",
+   "ref": "Report of 20 May 2026"
+  }
+ ],
+ "court_rulings": [
+  {
+   "id": "c1",
+   "court": "High Court of South Africa, Gauteng Division, Pretoria",
+   "parties": "Democratic Alliance v Minister of Employment and Labour & Others",
+   "case": "57591/2023",
+   "date": "2025/26",
+   "status": "Judgment pending",
+   "outcome": "Heard on 6 May 2025. The applicant challenges section 15A and the tagging of the Bill under section 75 of the Constitution. The respondents maintain that the targets are flexible and the legislation was correctly tagged. Judgment is pending.",
+   "source_id": "ee-cee",
+   "ref": "Section 3.4",
+   "label": "Established",
+   "note": "Status as recorded in the 26th CEE Annual Report 2025/26, which says it reflects the position at the date of printing. The court record itself was not located."
+  },
+  {
+   "id": "c2",
+   "court": "High Court of South Africa, Gauteng Division, Pretoria",
+   "parties": "National Employers’ Association of South Africa & Another v Minister of Employment and Labour & Others",
+   "case": "107022/2025",
+   "date": "2025/26",
+   "status": "Part A dismissed; Part B pending",
+   "outcome": "Part A, seeking an interim interdict, was dismissed on 28 August 2025. Leave to appeal was refused on 16 October 2025. The Supreme Court of Appeal dismissed an application for leave to appeal on 13 March 2026, and the Constitutional Court dismissed an application in CCT 86/26 on 22 May 2026. Part B, challenging section 15A and seeking to set aside the targets and regulations, remains pending.",
+   "source_id": "ee-cee",
+   "ref": "Section 3.4",
+   "label": "Established",
+   "note": "Status as recorded in the 26th CEE Annual Report 2025/26, which says it reflects the position at the date of printing. The court record itself was not located.",
+   "also": [
+    {
+     "source_id": "ee-meth-cc",
+     "ref": "Statement of 28 May 2026"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "court": "Labour Court, Johannesburg",
+   "parties": "Solidarity v Minister of Employment and Labour & Others",
+   "case": "J661/23",
+   "date": "2025/26",
+   "status": "Pending",
+   "outcome": "A settlement agreement of 28 June 2023 was made an order of court on 31 October 2023. Solidarity alleges the final regulations deviated from it. On 3 September 2025 the Court directed the Minister to show cause why she should not be found in contempt. The matter remains pending.",
+   "source_id": "ee-cee",
+   "ref": "Section 3.4",
+   "label": "Established",
+   "note": "Status as recorded in the 26th CEE Annual Report 2025/26, which says it reflects the position at the date of printing. The court record itself was not located."
+  },
+  {
+   "id": "c4",
+   "court": "Labour Court, Johannesburg",
+   "parties": "Solidarity v Minister of Employment and Labour & Others",
+   "case": "2025-117598",
+   "date": "2025/26",
+   "status": "Pending",
+   "outcome": "Filed on 18 July 2025, seeking to review and set aside GN 6124 and GN 6125. No hearing date had been allocated.",
+   "source_id": "ee-cee",
+   "ref": "Section 3.4",
+   "label": "Established",
+   "note": "Status as recorded in the 26th CEE Annual Report 2025/26, which says it reflects the position at the date of printing. The court record itself was not located."
+  },
+  {
+   "id": "c5",
+   "court": "Labour Court, Johannesburg",
+   "parties": "Business Unity South Africa (BUSA) v Department of Employment and Labour & Others",
+   "case": "171203/2025",
+   "date": "2025/26",
+   "status": "Pending",
+   "outcome": "Launched in September 2025, challenging the sectoral targets, related regulations and the constitutionality of section 53. Pending allocation of a hearing date.",
+   "source_id": "ee-cee",
+   "ref": "Section 3.4",
+   "label": "Established",
+   "note": "Status as recorded in the 26th CEE Annual Report 2025/26, which says it reflects the position at the date of printing. The court record itself was not located."
+  },
+  {
+   "id": "c6",
+   "court": "High Court of South Africa, Gauteng Division, Pretoria",
+   "parties": "Security Association of South Africa v Minister of Employment and Labour",
+   "case": "Case number not indicated in the report",
+   "date": "2025/26",
+   "status": "Pending",
+   "outcome": "Initiated on 28 August 2025, seeking review of the targets for the administrative and support activities sector. No set-down date had been scheduled.",
+   "source_id": "ee-cee",
+   "ref": "Section 3.4",
+   "label": "Established",
+   "note": "Status as recorded in the 26th CEE Annual Report 2025/26, which says it reflects the position at the date of printing. The court record itself was not located."
+  }
+ ],
+ "discrepancies": [
+  {
+   "topic": "Sections named in the commencement proclamation",
+   "text": "Proclamation Notice 231 of 2024 is issued in terms of section 65(2) of the Employment Equity Act, 1998 and brings into operation sections 1, 8, 14, 15A, 16, 20, 21, 27, 36, 37, 42, 53, 64A and Schedule 4 \"of the Employment Equity Amendment Act, No. 4 of 2022\". The Amendment Act has 16 sections; the numbers listed correspond to provisions of the principal Act that it amends. Section 16 of the Amendment Act provides for commencement by proclamation. gov.za repeats the list without a comma between 16 and 20.",
+   "sources": [
+    {
+     "source_id": "ee-proc",
+     "ref": "Proclamation Notice 231 of 2024"
+    },
+    {
+     "source_id": "ee-act",
+     "ref": "Sections 1 to 16"
+    },
+    {
+     "source_id": "ee-page",
+     "ref": "Commencement field"
+    }
+   ],
+   "label": "Proven"
+  },
+  {
+   "topic": "Act number cited in GN 6124",
+   "text": "Paragraph 1 of GN 6124 cites the Employment Equity Act, 1998 as \"Act No. 5 of 1998\". The notice's opening paragraph cites Act No. 55 of 1998.",
+   "sources": [
+    {
+     "source_id": "ee-targets",
+     "ref": "Paragraph 1"
+    }
+   ],
+   "label": "Proven"
+  }
+ ],
+ "cross_links": [
+  {
+   "site": "politicianwatch",
+   "reason": "Profiles of the office-bearers who made the statements quoted here."
+  },
+  {
+   "site": "tenderwatch",
+   "reason": "Tender records, where compliance certificates are required for state business."
+  }
+ ],
+ "targets": {
+  "title": "5-year sectoral numerical targets for designated groups",
+  "unit": "percent",
+  "source_id": "ee-targets",
+  "ref": "GN 6124, table of 5-year sectoral numerical targets",
+  "label": "Proven",
+  "rows": [
+   {
+    "sector": "Accommodation and Food Service Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 18.6,
+      "female": 38.1,
+      "total": 56.7
+     },
+     {
+      "level": "Senior Management",
+      "male": 32.2,
+      "female": 46.1,
+      "total": 78.3
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 38.6,
+      "female": 46.1,
+      "total": 84.7
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Administrative and Support Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 33.2,
+      "female": 36.7,
+      "total": 69.9
+     },
+     {
+      "level": "Senior Management",
+      "male": 42.3,
+      "female": 43.5,
+      "total": 85.8
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 49.2,
+      "female": 46.1,
+      "total": 95.3
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Agriculture, Forestry & Fishing",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 13.2,
+      "female": 20.8,
+      "total": 34.0
+     },
+     {
+      "level": "Senior Management",
+      "male": 21.6,
+      "female": 31.0,
+      "total": 52.6
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 34.7,
+      "female": 41.7,
+      "total": 76.4
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 44.0,
+      "total": 93.8
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Arts, Entertainment and Recreation",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 35.1,
+      "female": 33.5,
+      "total": 68.6
+     },
+     {
+      "level": "Senior Management",
+      "male": 40.3,
+      "female": 43.8,
+      "total": 84.1
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Construction",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 30.0,
+      "female": 24.8,
+      "total": 54.8
+     },
+     {
+      "level": "Senior Management",
+      "male": 38.3,
+      "female": 27.8,
+      "total": 66.1
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 46.7,
+      "female": 34.4,
+      "total": 81.1
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Education",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 27.6,
+      "female": 46.1,
+      "total": 73.7
+     },
+     {
+      "level": "Senior Management",
+      "male": 30.5,
+      "female": 46.1,
+      "total": 76.6
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 43.0,
+      "female": 46.1,
+      "total": 89.1
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Electricity, Gas, Steam and Air Conditioning Supply",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 31.7,
+      "female": 27.9,
+      "total": 59.6
+     },
+     {
+      "level": "Senior Management",
+      "male": 42.7,
+      "female": 39.5,
+      "total": 82.2
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Financial and Insurance Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 27.8,
+      "female": 35.3,
+      "total": 63.1
+     },
+     {
+      "level": "Senior Management",
+      "male": 31.7,
+      "female": 45.3,
+      "total": 77.0
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 40.7,
+      "female": 46.1,
+      "total": 86.8
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.5,
+      "female": 46.1,
+      "total": 95.6
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Human Health and Social Work Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 27.6,
+      "female": 43.7,
+      "total": 71.3
+     },
+     {
+      "level": "Senior Management",
+      "male": 39.8,
+      "female": 46.1,
+      "total": 85.9
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Information and Communication",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 25.4,
+      "female": 31.2,
+      "total": 56.6
+     },
+     {
+      "level": "Senior Management",
+      "male": 28.6,
+      "female": 40.0,
+      "total": 68.6
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 37.9,
+      "female": 38.9,
+      "total": 76.8
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 46.0,
+      "female": 45.7,
+      "total": 91.7
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Manufacturing",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 24.1,
+      "female": 25.0,
+      "total": 49.1
+     },
+     {
+      "level": "Senior Management",
+      "male": 32.4,
+      "female": 33.6,
+      "total": 66.0
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 40.4,
+      "female": 37.7,
+      "total": 78.1
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 39.6,
+      "total": 89.4
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Mining and Quarrying",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 33.1,
+      "female": 24.4,
+      "total": 57.5
+     },
+     {
+      "level": "Senior Management",
+      "male": 36.3,
+      "female": 28.2,
+      "total": 64.5
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 43.2,
+      "female": 34.4,
+      "total": 77.6
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 36.9,
+      "total": 86.7
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Professional, Scientific and Technical Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 24.4,
+      "female": 38.1,
+      "total": 62.5
+     },
+     {
+      "level": "Senior Management",
+      "male": 29.9,
+      "female": 46.1,
+      "total": 76.0
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 35.9,
+      "female": 46.1,
+      "total": 82.0
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Public Administration and Defence; Compulsory Social Security",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 49.8,
+      "female": 41.9,
+      "total": 91.7
+     },
+     {
+      "level": "Senior Management",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Real Estate Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 18.9,
+      "female": 30.3,
+      "total": 49.2
+     },
+     {
+      "level": "Senior Management",
+      "male": 22.9,
+      "female": 46.1,
+      "total": 69.0
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 32.4,
+      "female": 46.1,
+      "total": 78.5
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 38.3,
+      "female": 46.1,
+      "total": 84.4
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Transportation and Storage",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 32.2,
+      "female": 30.0,
+      "total": 62.2
+     },
+     {
+      "level": "Senior Management",
+      "male": 42.1,
+      "female": 35.9,
+      "total": 78.0
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 46.3,
+      "female": 40.7,
+      "total": 87.0
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 41.4,
+      "total": 91.2
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Water Supply, Sewerage, Waste Management and Remediation Activities",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 49.8,
+      "female": 35.9,
+      "total": 85.7
+     },
+     {
+      "level": "Senior Management",
+      "male": 49.8,
+      "female": 41.0,
+      "total": 90.8
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 49.8,
+      "female": 46.1,
+      "total": 95.9
+     }
+    ],
+    "disability": 3.0
+   },
+   {
+    "sector": "Wholesale and Retail Trade; Repair of Motor Vehicles and Motorcycles",
+    "levels": [
+     {
+      "level": "Top management",
+      "male": 24.2,
+      "female": 27.5,
+      "total": 51.7
+     },
+     {
+      "level": "Senior Management",
+      "male": 35.0,
+      "female": 38.6,
+      "total": 73.6
+     },
+     {
+      "level": "Professionally Qualified & Middle Management",
+      "male": 42.2,
+      "female": 46.1,
+      "total": 88.3
+     },
+     {
+      "level": "Skilled Technical",
+      "male": 48.1,
+      "female": 46.1,
+      "total": 94.2
+     }
+    ],
+    "disability": 3.0
+   }
+  ]
+ }
+}

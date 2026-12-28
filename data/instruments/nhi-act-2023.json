@@ -1,0 +1,1706 @@
+{
+ "schema": "lawwatch.instrument/v1",
+ "as_of": "2026-12-28",
+ "id": "nhi-act-2023",
+ "title": "National Health Insurance Act",
+ "number": "20 of 2023",
+ "gazette": "50664",
+ "gazette_date": "2024-05-16",
+ "assent": "2024-05-15",
+ "act_source_id": "nhi-act",
+ "page_source_id": "nhi-page",
+ "topic": "Health cover",
+ "summary": "Establishes a National Health Insurance Fund as the single purchaser and single payer of health care services.",
+ "checked": "2026-12-28",
+ "commencement": {
+  "state": "Not in operation",
+  "status_as_published": "To be proclaimed",
+  "source_id": "nhi-page",
+  "ref": "Commencement field",
+  "rule_section": "59(1)",
+  "rule_quote": "This Act is called the National Health Insurance Act, 2023, and takes effect on a date fixed by the President by proclamation in the Government Gazette.",
+  "rule_source_id": "nhi-act",
+  "label": "Proven"
+ },
+ "clauses": [
+  {
+   "id": "s1-complementary-cover",
+   "section": "1",
+   "heading": "Definition of complementary cover",
+   "role": "definition",
+   "quote": "‘‘complementary cover’’ means third party payment for personal health care service benefits not reimbursed by the Fund, including any top up cover offered by medical schemes registered in terms of the Medical Schemes Act or any other voluntary private health insurance fund;",
+   "source_id": "nhi-act",
+   "ref": "section 1",
+   "label": "Proven"
+  },
+  {
+   "id": "s2",
+   "section": "2",
+   "heading": "Purpose of Act",
+   "role": "power",
+   "quote": "The purpose of this Act is to establish and maintain a National Health Insurance Fund in the Republic funded through mandatory prepayment that aims to achieve sustainable and affordable universal access to quality health care services by— (a) serving as the single purchaser and single payer of health care services in order to ensure the equitable and fair distribution and use of health care services; (b) ensuring the sustainability of funding for health care services within the Republic; and (c) providing for equity and efficiency in funding by pooling of funds and strategic purchasing of health care services, medicines, health goods and health related products from accredited and contracted health care service providers.",
+   "source_id": "nhi-act",
+   "ref": "section 2",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-1",
+   "section": "3(1)",
+   "heading": "Application of Act",
+   "role": "condition",
+   "quote": "This Act applies to all health establishments, excluding military health services and establishments.",
+   "source_id": "nhi-act",
+   "ref": "section 3(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-2",
+   "section": "3(2)",
+   "heading": "Application of Act",
+   "role": "limit",
+   "quote": "This Act does not apply to members of— (a) the National Defence Force; and (b) the State Security Agency.",
+   "source_id": "nhi-act",
+   "ref": "section 3(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-3",
+   "section": "3(3)",
+   "heading": "Application of Act",
+   "role": "power",
+   "quote": "If any conflict, relating to the matters dealt with in this Act, arises between this Act and the provisions of any other law, except the Constitution and the Public Finance Management Act or any Act expressly amending this Act, the provisions of this Act prevail.",
+   "source_id": "nhi-act",
+   "ref": "section 3(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s4-1",
+   "section": "4(1)",
+   "heading": "Population coverage",
+   "role": "condition",
+   "quote": "The Fund, in consultation with the Minister, must purchase health care services, determined by the Benefits Advisory Committee, on behalf of— (a) South African citizens; (b) permanent residents; (c) refugees; (d) inmates as provided for in section 12 of the Correctional Services Act, 1998 (Act No. 111 of 1998); and (e) certain categories or individual foreigners determined by the Minister of Home Affairs, after consultation with the Minister and the Minister of Finance, by notice in the Gazette.",
+   "source_id": "nhi-act",
+   "ref": "section 4(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s4-2",
+   "section": "4(2)",
+   "heading": "Population coverage",
+   "role": "limit",
+   "quote": "An asylum seeker or illegal foreigner is only entitled to— (a) emergency medical services; and (b) services for notifiable conditions of public health concern.",
+   "source_id": "nhi-act",
+   "ref": "section 4(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s4-3",
+   "section": "4(3)",
+   "heading": "Population coverage",
+   "role": "safeguard",
+   "quote": "All children, including children of asylum seekers or illegal foreigners, are entitled to basic health care services as provided for in section 28(1)(c) of the Constitution.",
+   "source_id": "nhi-act",
+   "ref": "section 4(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s5-1",
+   "section": "5(1)",
+   "heading": "Registration as users",
+   "role": "condition",
+   "quote": "A person who is eligible to receive health care services in accordance with section 4 must register as a user with the Fund at an accredited health care service provider or health establishment.",
+   "source_id": "nhi-act",
+   "ref": "section 5(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s5-2",
+   "section": "5(2)",
+   "heading": "Registration as users",
+   "role": "condition",
+   "quote": "(a) A person as contemplated in subsection (1), must register his or her child as a user with the Fund at an accredited health care service provider or health establishment. (b) A child born to a user must be regarded as having been registered automatically at birth.",
+   "source_id": "nhi-act",
+   "ref": "section 5(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s6",
+   "section": "6",
+   "heading": "Rights of users",
+   "role": "safeguard",
+   "quote": "Without derogating from any other right or entitlement granted under this Act or under any other law, a user of health care services purchased by the Fund is entitled— (a) to receive necessary quality health care services free at the point of care from an accredited health care service provider or health establishment upon proof of identity with the Fund; (b) to information relating to the Fund and health care service benefits available to users; (c) to access any information or records relating to his or her health kept by the Fund, as provided for in the Promotion of Access to Information Act, in order to exercise or protect his or her rights; (d) not to be refused access to health care services on unreasonable grounds; (e) not to be unfairly discriminated against as provided for in the Constitution and the Promotion of Equality and Prevention of Unfair Discrimination Act, 2000 (Act No. 4 of 2000); (f) to access health care services within a reasonable time period; (g) to be treated with a professional standard of care; (h) to make reasonable decisions about his or her health care; (i) to submit a complaint in accordance with section 42 regarding— (i) poor access to or quality of health care services; or (ii) fraud or other abuses by a health care service provider, a health establishment, a supplier or the Fund; (j) to request written reasons for decisions of the Fund; (k) to lodge an appeal against a decision of the Fund in accordance with section 43; (l) to institute proceedings for the judicial review of any decision of the Appeal Tribunal; (m) to the protection of his or her rights to privacy and confidentiality, in accordance with the Protection of Personal Information Act, 2013 (Act No. 4 of 2013), in so far as he or she must grant written approval for the disclosure of personal information in the possession of or accessible to the Fund, unless the information— (i) is shared among health care service providers for the lawful purpose of serving the interests of users; or (ii) is utilised by the Fund for any other lawful purpose related or incidental to the functions of the Fund; (n) to have access to information on the funding of health care services in the Republic; and (o) to purchase health care services that are not covered by the Fund through a complementary voluntary medical insurance scheme registered in terms of the Medical Schemes Act, private insurance covering an international traveller with a short-term, work or student visa or out of pocket payments, as the case may be.",
+   "source_id": "nhi-act",
+   "ref": "section 6",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-1",
+   "section": "7(1)",
+   "heading": "Health care services coverage",
+   "role": "power",
+   "quote": "Subject to the provisions of this Act, the Fund, in consultation with the Minister, must purchase health care services, determined by the Benefits Advisory Committee, for the benefit of users.",
+   "source_id": "nhi-act",
+   "ref": "section 7(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-2-ad",
+   "section": "7(2)(a)–(d)",
+   "heading": "Health care services coverage",
+   "role": "condition",
+   "quote": "Subject to subsection (4)— (a) a user must receive the health care services that he or she is entitled to under this Act from a health care service provider or health establishment at which the user had registered for the purposes of receiving those health care services; (b) should a user be unable to access the health care service provider or health establishment with whom or at which the user is registered in terms of section 5, such portability of health services as may be prescribed must be available to that user; (c) should a health care service provider or health establishment contemplated in paragraph (a) or (b) not be able to provide the necessary health care services, the health care service provider or health establishment in question must transfer the user concerned to another appropriate health care service provider or health establishment that is capable of providing the necessary health care services in such manner and on such terms as may be prescribed; (d) a user— (i) must first access health care services at a primary health care level as the entry into the health system; (ii) must adhere to the referral pathways prescribed for health care service providers or health establishments; and (iii) is not entitled to health care services purchased by the Fund if he or she fails to adhere to the prescribed referral pathways;",
+   "source_id": "nhi-act",
+   "ref": "section 7(2)(a)–(d)",
+   "label": "Proven",
+   "note": "Paragraphs (a) to (d) of section 7(2) are quoted. The subsection continues with paragraphs (e) and (f)."
+  },
+  {
+   "id": "s7-3",
+   "section": "7(3)",
+   "heading": "Health care services coverage",
+   "role": "definition",
+   "quote": "For the purpose of subsection (2)(b), ‘‘portability of health care services’’, in respect of a user, means the ability of a user to access health care services by an accredited health care service provider or at an accredited health establishment other than by the health care services provider or at the health establishment with whom or at which that user is registered in terms of section 5.",
+   "source_id": "nhi-act",
+   "ref": "section 7(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-4",
+   "section": "7(4)",
+   "heading": "Health care services coverage",
+   "role": "limit",
+   "quote": "Treatment must not be funded if a health care service provider demonstrates that— (a) no medical necessity exists for the health care service in question; (b) no cost-effective intervention exists for the health care service as determined by a health technology assessment; or (c) the health care product or treatment is not included in the Formulary, except in circumstances where a complementary list has been approved by the Minister.",
+   "source_id": "nhi-act",
+   "ref": "section 7(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-5",
+   "section": "7(5)",
+   "heading": "Health care services coverage",
+   "role": "safeguard",
+   "quote": "If the Fund refuses to fund a health care service, the Fund must— (a) provide the user concerned with a notice of the refusal; (b) provide the user with a reasonable opportunity to make representations in respect of such a refusal; (c) consider the representations made in respect of paragraph (b); and (d) provide adequate reasons for the decision to refuse the health care service to the user.",
+   "source_id": "nhi-act",
+   "ref": "section 7(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-6",
+   "section": "7(6)",
+   "heading": "Health care services coverage",
+   "role": "safeguard",
+   "quote": "A user who is dissatisfied with the reasons for the decision contemplated in subsection (5)(d) may lodge an appeal in terms of section 43.",
+   "source_id": "nhi-act",
+   "ref": "section 7(6)",
+   "label": "Proven"
+  },
+  {
+   "id": "s8-1",
+   "section": "8(1)",
+   "heading": "Cost coverage",
+   "role": "safeguard",
+   "quote": "A user of the Fund is entitled to receive the health care services purchased on his or her behalf by the Fund from an accredited health care service provider or health establishment free at the point of care.",
+   "source_id": "nhi-act",
+   "ref": "section 8(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s8-2",
+   "section": "8(2)",
+   "heading": "Cost coverage",
+   "role": "condition",
+   "quote": "A person or user, as the case may be, must pay for health care services rendered directly or through a voluntary medical insurance scheme registered under the Medical Schemes Act or through a private insurance covering an international traveller with a short-term, work or student visa or out of pocket payment, if that person or user— (a) is not entitled to health care services purchased by the Fund in terms of this Act; (b) seeks services that are not deemed medically necessary by the Benefits Advisory Committee; (c) seeks services that are not covered by the Fund as prescribed; or (d) seeks services that are not included in the comprehensive health care services as advised by the Benefits Advisory Committee.",
+   "source_id": "nhi-act",
+   "ref": "section 8(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9",
+   "section": "9",
+   "heading": "Establishment of Fund",
+   "role": "power",
+   "quote": "The National Health Insurance Fund is hereby established as an autonomous public entity, as contained in Schedule 3A to the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 9",
+   "label": "Proven"
+  },
+  {
+   "id": "s10-1-ac",
+   "section": "10(1)(a)–(c)",
+   "heading": "Functions of Fund",
+   "role": "power",
+   "quote": "To achieve the purpose of this Act, the Fund must— (a) take all reasonably necessary steps to achieve the objectives of the Fund and the attainment of universal health coverage as outlined in section 2; (b) pool the allocated resources in order to actively purchase and procure health care services, medicines, health goods and health related products from health care service providers, health establishments and suppliers that are certified and accredited in accordance with the provisions of this Act, the National Health Act and the Public Finance Management Act; (c) purchase health care services on behalf of users as advised by the Benefits Advisory Committee;",
+   "source_id": "nhi-act",
+   "ref": "section 10(1)(a)–(c)",
+   "label": "Proven",
+   "note": "Paragraphs (a) to (c) of section 10(1) are quoted."
+  },
+  {
+   "id": "s10-2",
+   "section": "10(2)",
+   "heading": "Functions of Fund",
+   "role": "limit",
+   "quote": "The Fund must perform its functions in the most cost-effective and efficient manner possible and in accordance with the values and principles mentioned in section 195 of the Constitution and the provisions of the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 10(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s11-1-ab",
+   "section": "11(1)(a)–(b)",
+   "heading": "Powers of Fund",
+   "role": "power",
+   "quote": "In order to achieve the purpose of the Act and to perform the functions contemplated in section 10, the Fund may— (a) employ personnel and must comply with all applicable labour laws; (b) purchase or otherwise acquire goods, equipment, land, buildings, and any other kind of movable and immovable property;",
+   "source_id": "nhi-act",
+   "ref": "section 11(1)(a)–(b)",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of section 11(1) are quoted."
+  },
+  {
+   "id": "s11-2",
+   "section": "11(2)",
+   "heading": "Powers of Fund",
+   "role": "power",
+   "quote": "The Fund may enter into a contract for the procurement and supply of specific health care services, medicines, health goods and health related products with an accredited health care service provider, health establishment or supplier, and must— (a) purchase such services of sufficient quantity and quality to meet the needs of users; (b) take all reasonable measures to ensure that there may be no interruption to supply for the duration of the contract; (c) conduct its business in a manner that is consistent with the best interests of users; (d) not conduct itself in a manner that contravenes this Act; and (e) negotiate the lowest possible price for goods and health care services without compromising the interests of users or violating the provisions of this Act or any other applicable law.",
+   "source_id": "nhi-act",
+   "ref": "section 11(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s12",
+   "section": "12",
+   "heading": "Establishment of Board",
+   "role": "power",
+   "quote": "A Board that is accountable to the Minister is hereby established to govern the Fund in accordance with the provisions of the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 12",
+   "label": "Proven"
+  },
+  {
+   "id": "s13-1",
+   "section": "13(1)",
+   "heading": "Constitution and composition of Board",
+   "role": "power",
+   "quote": "The Board consists of not more than 11 persons— (a) who broadly reflect the diversity of the Republic including in respect of age, race, gender and disability; and (b) who are appointed by the Minister, one of whom represents the Minister on the Board.",
+   "source_id": "nhi-act",
+   "ref": "section 13(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s13-2",
+   "section": "13(2)",
+   "heading": "Constitution and composition of Board",
+   "role": "safeguard",
+   "quote": "Before the Board members contemplated in subsection (1) are appointed, the Minister must issue in the Gazette a call for the public nomination of candidates to serve on the Board.",
+   "source_id": "nhi-act",
+   "ref": "section 13(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s13-3",
+   "section": "13(3)",
+   "heading": "Constitution and composition of Board",
+   "role": "safeguard",
+   "quote": "An ad hoc advisory panel appointed by the Minister must— (a) conduct public interviews of shortlisted candidates; and (b) forward their recommendations to the Minister for approval by Cabinet.",
+   "source_id": "nhi-act",
+   "ref": "section 13(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s14-1",
+   "section": "14(1)",
+   "heading": "Chairperson and Deputy Chairperson",
+   "role": "power",
+   "quote": "The Minister must, after consultation with Cabinet, appoint a Chairperson from amongst the members of the Board as contemplated in section 13(1).",
+   "source_id": "nhi-act",
+   "ref": "section 14(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s15-1",
+   "section": "15(1)",
+   "heading": "Functions and powers of Board",
+   "role": "limit",
+   "quote": "The Board must fulfil the functions of an accounting authority as required by the Public Finance Management Act and is accountable to the Minister.",
+   "source_id": "nhi-act",
+   "ref": "section 15(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s16-1",
+   "section": "16(1)",
+   "heading": "Conduct and disclosure of interests",
+   "role": "safeguard",
+   "quote": "A member of the Board may not engage in any paid employment that may conflict with the proper performance of his or her functions.",
+   "source_id": "nhi-act",
+   "ref": "section 16(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s17-1",
+   "section": "17(1)",
+   "heading": "Quorum, decisions and procedures",
+   "role": "condition",
+   "quote": "A majority of all the members of the Board constitutes a quorum for a meeting of the Board.",
+   "source_id": "nhi-act",
+   "ref": "section 17(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s18",
+   "section": "18",
+   "heading": "Remuneration and reimbursement",
+   "role": "power",
+   "quote": "The Fund may remunerate a Board member and compensate him or her for expenses as determined by the Minister in consultation with the Minister of Finance and in line with the provisions of the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 18",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-1",
+   "section": "19(1)",
+   "heading": "Appointment",
+   "role": "condition",
+   "quote": "A Chief Executive Officer must be appointed on the basis of his or her experience and technical competence as the administrative head of the Fund in accordance with a transparent and competitive process.",
+   "source_id": "nhi-act",
+   "ref": "section 19(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s20-1",
+   "section": "20(1)",
+   "heading": "Responsibilities",
+   "role": "safeguard",
+   "quote": "The Chief Executive Officer as administrative head of the Fund— (a) is directly accountable to the Board; (b) is responsible for the functions specifically designated by the Board; (c) takes all decisions as contemplated in terms of subsection (6); and (d) must report to the Board on a quarterly basis and to Parliament on an annual basis.",
+   "source_id": "nhi-act",
+   "ref": "section 20(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s21-1",
+   "section": "21(1)",
+   "heading": "Relationship of Chief Executive Officer with Director-General and Office of Health Standards Compliance",
+   "role": "condition",
+   "quote": "The Chief Executive Officer and the Board must meet with the Director-General of the Department and the Chief Executive Officer of the Office of Health Standards Compliance at least four times per year in order to exchange information necessary for him or her to carry out his or her responsibilities.",
+   "source_id": "nhi-act",
+   "ref": "section 21(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s22",
+   "section": "22",
+   "heading": "Staff at executive management level",
+   "role": "limit",
+   "quote": "The Chief Executive Officer may not appoint or dismiss members of staff at executive management level without the prior written approval of the Board.",
+   "source_id": "nhi-act",
+   "ref": "section 22",
+   "label": "Proven"
+  },
+  {
+   "id": "s23-1",
+   "section": "23(1)",
+   "heading": "Committees of Board",
+   "role": "power",
+   "quote": "The Board may establish a committee and, subject to such conditions as it may impose, delegate or assign any of its powers or duties to a committee so established.",
+   "source_id": "nhi-act",
+   "ref": "section 23(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s24-1",
+   "section": "24(1)",
+   "heading": "Technical committees",
+   "role": "power",
+   "quote": "(a) The Board may establish such number of technical committees as may be necessary to achieve the purpose of this Act. (b) The provisions of section 29 apply to paragraph (a) with the changes required by the context.",
+   "source_id": "nhi-act",
+   "ref": "section 24(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s25-1",
+   "section": "25(1)",
+   "heading": "Benefits Advisory Committee",
+   "role": "power",
+   "quote": "The Minister must, after consultation with the Board and by notice in the Gazette, establish a committee to be known as the Benefits Advisory Committee as one of the advisory committees of the Fund.",
+   "source_id": "nhi-act",
+   "ref": "section 25(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s25-2",
+   "section": "25(2)",
+   "heading": "Benefits Advisory Committee",
+   "role": "condition",
+   "quote": "The membership of the Benefits Advisory Committee, appointed by the Minister, must consist of persons with technical expertise in medicine, public health, health economics, epidemiology and the rights of patients, and one member must represent the Minister.",
+   "source_id": "nhi-act",
+   "ref": "section 25(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s26-1",
+   "section": "26(1)",
+   "heading": "Health Care Benefits Pricing Committee",
+   "role": "power",
+   "quote": "The Minister must, after consultation with the Board and by notice in the Gazette, establish a Health Care Benefits Pricing Committee as one of the advisory committees of the Fund, consisting of not less than 16 and not more than 24 members.",
+   "source_id": "nhi-act",
+   "ref": "section 26(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s26-2",
+   "section": "26(2)",
+   "heading": "Health Care Benefits Pricing Committee",
+   "role": "condition",
+   "quote": "The Health Care Benefits Pricing Committee consists of persons with expertise in actuarial science, medicines, epidemiology, health management, health economics, health financing, labour and rights of patients, and one member must represent the Minister.",
+   "source_id": "nhi-act",
+   "ref": "section 26(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s27",
+   "section": "27",
+   "heading": "Stakeholder Advisory Committee",
+   "role": "power",
+   "quote": "The Minister must, after consultation with the Board and by notice in the Gazette, appoint a Stakeholder Advisory Committee comprised of representatives from the statutory health professions councils, health public entities, organised labour, civil society organisations, associations of health professionals and providers as well as patient advocacy groups in such a manner as may be prescribed.",
+   "source_id": "nhi-act",
+   "ref": "section 27",
+   "label": "Proven"
+  },
+  {
+   "id": "s28-1",
+   "section": "28(1)",
+   "heading": "Conduct and disclosure of interest",
+   "role": "condition",
+   "quote": "A person appointed as a member of a committee contemplated in this Chapter must— (a) be a fit and proper person; (b) have appropriate expertise and experience; and (c) have the ability to perform effectively as a member of that committee.",
+   "source_id": "nhi-act",
+   "ref": "section 28(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s29",
+   "section": "29",
+   "heading": "Procedures and remuneration",
+   "role": "power",
+   "quote": "When establishing a committee under this Chapter, the Minister must determine by notice in the Gazette— (a) its composition, functions and working procedures; (b) in consultation with the Minister of Finance, the terms, conditions, remuneration and allowances applicable to its members; and (c) any incidental matter relating to the committee.",
+   "source_id": "nhi-act",
+   "ref": "section 29",
+   "label": "Proven"
+  },
+  {
+   "id": "s30",
+   "section": "30",
+   "heading": "Vacation of office",
+   "role": "condition",
+   "quote": "A member of a committee established in terms of this Act ceases to be a member if— (a) that person resigns from that committee; (b) the Minister terminates that person’s membership for adequate reason; or (c) the term for which the member was appointed has expired and the membership has not been renewed.",
+   "source_id": "nhi-act",
+   "ref": "section 30",
+   "label": "Proven"
+  },
+  {
+   "id": "s31-1",
+   "section": "31(1)",
+   "heading": "Role of Minister",
+   "role": "power",
+   "quote": "Without derogating from any responsibilities and powers conferred on him or her by the Constitution, the National Health Act, this Act or any other applicable law, the Minister is responsible for— (a) governance and stewardship of the national health system; and (b) governance and stewardship of the Fund in terms of the provisions of this Act.",
+   "source_id": "nhi-act",
+   "ref": "section 31(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s31-2",
+   "section": "31(2)",
+   "heading": "Role of Minister",
+   "role": "condition",
+   "quote": "The Minister must clearly delineate in appropriate legislation the respective roles and responsibilities of the Fund and the national and provincial Departments, taking into consideration the Constitution, this Act and the National Health Act, in order to prevent duplication of services and the wasting of resources and to ensure the equitable provision and financing of health services.",
+   "source_id": "nhi-act",
+   "ref": "section 31(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s32-2",
+   "section": "32(2)",
+   "heading": "Role of Department",
+   "role": "power",
+   "quote": "Subject to the transitional provisions provided for in section 57, the Minister may introduce in Parliament proposed amendments to the National Health Act for the purpose of centralising the funding of health care services as required by this Act, and in such cases the Minister may— (a) delegate to provinces as management agents, for the purposes of provision of health care services, and in those cases the Fund must contract with sections within the province such as provincial tertiary, regional and emergency medical services; (b) designate provincial tertiary and regional hospitals or groups of hospitals as autonomous legal entities accountable to the Minister through regulation; and (c) establish District Health Management Offices as government components to manage personal and non-personal health care services.",
+   "source_id": "nhi-act",
+   "ref": "section 32(2)",
+   "label": "Proven",
+   "note": "The Gazette prints \"delegate to provinces as management agents\"."
+  },
+  {
+   "id": "s33",
+   "section": "33",
+   "heading": "Role of medical schemes",
+   "role": "power",
+   "quote": "Once National Health Insurance has been fully implemented as determined by the Minister through regulations in the Gazette, medical schemes may only offer complementary cover to services not reimbursable by the Fund.",
+   "source_id": "nhi-act",
+   "ref": "section 33",
+   "label": "Proven"
+  },
+  {
+   "id": "s34-1",
+   "section": "34(1)",
+   "heading": "National Health Information System",
+   "role": "condition",
+   "quote": "The Fund must contribute to the development and maintenance of the national health information system as contemplated in section 74 of the National Health Act through the Information Platform established in terms of section 40.",
+   "source_id": "nhi-act",
+   "ref": "section 34(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s35-1",
+   "section": "35(1)",
+   "heading": "Purchasing of health care services",
+   "role": "condition",
+   "quote": "The Fund must actively and strategically purchase health care services on behalf of users in accordance with need.",
+   "source_id": "nhi-act",
+   "ref": "section 35(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s35-2",
+   "section": "35(2)",
+   "heading": "Purchasing of health care services",
+   "role": "condition",
+   "quote": "The Fund must reimburse payment directly to accredited and contracted central, provincial, regional, specialised and district hospitals based on a global budget or Diagnosis Related Groups.",
+   "source_id": "nhi-act",
+   "ref": "section 35(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s35-3",
+   "section": "35(3)",
+   "heading": "Purchasing of health care services",
+   "role": "condition",
+   "quote": "Funds for primary health care services must be reimbursed directly to accredited and contracted primary health care service providers and health establishments at the sub-district level as outlined in section 37.",
+   "source_id": "nhi-act",
+   "ref": "section 35(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s36",
+   "section": "36",
+   "heading": "Role of District Health Management Office",
+   "role": "power",
+   "quote": "A District Health Management Office established as a national government component in terms of section 31A of the National Health Act must manage, facilitate, support and coordinate the provision of primary health care services for personal health care services and non-personal health services at district level in compliance with national policy guidelines and relevant law.",
+   "source_id": "nhi-act",
+   "ref": "section 36",
+   "label": "Proven"
+  },
+  {
+   "id": "s37-1",
+   "section": "37(1)",
+   "heading": "Contracting Unit for Primary Health Care",
+   "role": "power",
+   "quote": "A Contracting Unit for Primary Health Care is hereby established.",
+   "source_id": "nhi-act",
+   "ref": "section 37(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s38-1",
+   "section": "38(1)",
+   "heading": "Health Products Procurement Unit",
+   "role": "power",
+   "quote": "The Board, after consultation with the Minister, must establish a Health Products Procurement unit which sets parameters for the public procurement of health related products.",
+   "source_id": "nhi-act",
+   "ref": "section 38(1)",
+   "label": "Proven",
+   "note": "The Gazette prints \"Health Products Procurement unit\" here."
+  },
+  {
+   "id": "s38-2",
+   "section": "38(2)",
+   "heading": "Health Products Procurement Unit",
+   "role": "power",
+   "quote": "The Health Products Procurement unit must be located within the Fund and is responsible for the centralised facilitation and coordination of functions related to the public procurement of health related products, including but not limited to medicines, medical devices and equipment.",
+   "source_id": "nhi-act",
+   "ref": "section 38(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s38-6",
+   "section": "38(6)",
+   "heading": "Health Products Procurement Unit",
+   "role": "condition",
+   "quote": "An accredited health care service provider and health establishment must procure according to the Formulary, and suppliers listed in the Formulary must deliver directly to the accredited and contracted health service provider and health establishment.",
+   "source_id": "nhi-act",
+   "ref": "section 38(6)",
+   "label": "Proven"
+  },
+  {
+   "id": "s38-7",
+   "section": "38(7)",
+   "heading": "Health Products Procurement Unit",
+   "role": "limit",
+   "quote": "The provisions of this section are subject to public procurement laws and policies of the Republic that give effect to the provisions of section 217 of the Constitution, including the Preferential Procurement Policy Framework Act, 2000 (Act No. 5 of 2000), and the Broad-Based Black Economic Empowerment Act, 2003 (Act No. 53 of 2003).",
+   "source_id": "nhi-act",
+   "ref": "section 38(7)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-1",
+   "section": "39(1)",
+   "heading": "Accreditation of service providers",
+   "role": "condition",
+   "quote": "Health care service providers and health establishments accredited by the Fund in terms of this section must deliver health care services at the appropriate level of care to users who are in need and entitled to health care service benefits that have been purchased by the Fund on their behalf.",
+   "source_id": "nhi-act",
+   "ref": "section 39(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-2",
+   "section": "39(2)",
+   "heading": "Accreditation of service providers",
+   "role": "condition",
+   "quote": "In order to be accredited by the Fund, a health care service provider or health establishment, as the case may be, must— (a) be in possession of and produce proof of registration by a recognised statutory health professional council; (b) be in possession of and produce proof of certification by the Office of Health Standards Compliance; and (c) meet the needs of users and ensure service provider compliance with prescribed specific performance criteria, accompanied by a budget impact analysis, including the— (i) provision of the minimum required range of personal health care services specified by the Minister in consultation with the Fund and published in the Gazette from time to time as required; (ii) allocation of the appropriate number and mix of health care professionals, in accordance with guidelines, to deliver the health care services specified by the Minister in consultation with the National Health Council and the Fund, and published in the Gazette from time to time as required; (iii) adherence to treatment protocols and guidelines, including prescribing medicines and procuring health products from the Formulary; (iv) adherence to health care referral pathways; (v) submission of information to the national health information system to ensure portability and continuity of health care services in the Republic and performance monitoring and evaluation; and (vi) adherence to the national pricing regimen for services delivered.",
+   "source_id": "nhi-act",
+   "ref": "section 39(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-3",
+   "section": "39(3)",
+   "heading": "Accreditation of service providers",
+   "role": "condition",
+   "quote": "The Fund must conclude a legally binding contract with a health establishment certified by the Office of Health Standards Compliance and with any other prescribed health care service provider that satisfies the requirements listed in subsection (2) to provide— (a) primary health care services through Contracting Units for Primary Health Care; (b) emergency medical services; and (c) hospital services.",
+   "source_id": "nhi-act",
+   "ref": "section 39(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-6",
+   "section": "39(6)",
+   "heading": "Accreditation of service providers",
+   "role": "condition",
+   "quote": "The performance of an accredited health care service provider or health establishment must be monitored and evaluated in accordance with this Act and appropriate sanctions must be applied where there is deviation from contractual obligations.",
+   "source_id": "nhi-act",
+   "ref": "section 39(6)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-7",
+   "section": "39(7)",
+   "heading": "Accreditation of service providers",
+   "role": "condition",
+   "quote": "The Fund must renew the accreditation of service providers every five years on the basis of compliance with the accreditation criteria as referred to in subsection (2).",
+   "source_id": "nhi-act",
+   "ref": "section 39(7)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-8",
+   "section": "39(8)",
+   "heading": "Accreditation of service providers",
+   "role": "power",
+   "quote": "The Fund may withdraw or refuse to renew the accreditation of a health care service provider or health establishment if it is proven that the health care service provider or health establishment, as the case may be— (a) has failed or is unable to deliver the required comprehensive health care service benefits to users who are entitled to such benefits; (b) is no longer in possession of, or is unable to produce proof of, certification by the Office of Health Standards Compliance and of proof of registration by the relevant statutory health professions council, as the case may be; (c) has failed or is unable to ensure the allocation of the appropriate number and mix of health care professionals to deliver the health care services specified in the Gazette; (d) has failed or is unable to adhere to treatment protocols and guidelines, including prescribing medicines and procuring health products from the Formulary; (e) has failed or is unable to comply with health care referral pathways; (f) for any reason whatsoever, does not submit to the Fund the information contemplated in section 34(3) timeously; (g) fails to adhere to the national pricing regimen for services delivered; (h) intentionally or negligently breaches any substantive terms of a legally binding contract concluded with the Fund; (i) fails or is unable to perform as required by the terms of a legally binding contract concluded with the Fund; (j) delivers services of a quality not acceptable to the Fund; or (k) infringes any code of health related ethics or relevant law applicable in the Republic.",
+   "source_id": "nhi-act",
+   "ref": "section 39(8)",
+   "label": "Proven"
+  },
+  {
+   "id": "s39-12",
+   "section": "39(12)",
+   "heading": "Accreditation of service providers",
+   "role": "power",
+   "quote": "The Fund may grant conditional accreditation to a health care service provider or health establishment as prescribed by the Minister after consultation with the Office of Health Standards Compliance.",
+   "source_id": "nhi-act",
+   "ref": "section 39(12)",
+   "label": "Proven"
+  },
+  {
+   "id": "s40-1",
+   "section": "40(1)",
+   "heading": "Information platform of Fund",
+   "role": "power",
+   "quote": "The Fund must establish an information platform to enable it to make informed decisions on population health needs assessment, financing, purchasing, patient registration, service provider contracting and reimbursement, utilisation patterns, performance management, setting the parameters for the procurement of health goods, and fraud and risk management.",
+   "source_id": "nhi-act",
+   "ref": "section 40(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s40-2",
+   "section": "40(2)",
+   "heading": "Information platform of Fund",
+   "role": "condition",
+   "quote": "Health care service providers and health establishments must submit such information as may be prescribed to the Fund, taking into consideration the provisions of the Protection of Personal Information Act, 2013 (Act No. 4 of 2013).",
+   "source_id": "nhi-act",
+   "ref": "section 40(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s40-4",
+   "section": "40(4)",
+   "heading": "Information platform of Fund",
+   "role": "safeguard",
+   "quote": "Information concerning a user, including information relating to his or her health status, treatment or stay in a health establishment is confidential and no third party may disclose information contemplated in subsection (2), unless— (a) the user consents to such disclosure in writing; (b) the information is shared among health care service providers for the lawful purpose of serving the interests of users; (c) the information is required by an accredited health care service provider, health establishment, supplier or researchers for the lawful purpose of improving health care practices and policy, but not for commercial purposes; (d) the information is utilised by the Fund for any other lawful purpose related to the efficient and effective functioning of the Fund; (e) a court order or any law requires such disclosure; or (f) failure to disclose the information represents a serious threat to public health.",
+   "source_id": "nhi-act",
+   "ref": "section 40(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s41-1",
+   "section": "41(1)",
+   "heading": "Payment of health care service providers",
+   "role": "power",
+   "quote": "The Fund, in consultation with the Minister, must determine the nature of provider payment mechanisms and adopt additional mechanisms.",
+   "source_id": "nhi-act",
+   "ref": "section 41(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s41-2",
+   "section": "41(2)",
+   "heading": "Payment of health care service providers",
+   "role": "condition",
+   "quote": "The Fund must ensure that health care service providers, health establishments and suppliers are properly accredited before they are reimbursed.",
+   "source_id": "nhi-act",
+   "ref": "section 41(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s41-3",
+   "section": "41(3)",
+   "heading": "Payment of health care service providers",
+   "role": "condition",
+   "quote": "(a) An accredited primary health care service provider or health establishment providing primary health care services must be reimbursed by the Fund in accordance with the prescribed capitation strategy. (b) In the case of specialist and hospital services, payments must be all-inclusive and based on the performance of the health care service provider, health establishment or supplier of health goods, as the case may be. (c) Emergency medical services must be reimbursed on a capped case-based fee basis with adjustments made for case severity, where necessary.",
+   "source_id": "nhi-act",
+   "ref": "section 41(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s42-1",
+   "section": "42(1)",
+   "heading": "Complaints",
+   "role": "safeguard",
+   "quote": "An affected natural or juristic person, namely a user, health care service provider, health establishment or supplier, may furnish a complaint with the Fund in terms of the procedures determined by the Fund in consultation with the Minister, and the Fund must deal with such complaints in a timeous manner and in terms of the law.",
+   "source_id": "nhi-act",
+   "ref": "section 42(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s42-2",
+   "section": "42(2)",
+   "heading": "Complaints",
+   "role": "safeguard",
+   "quote": "The Investigating Unit established by the Chief Executive Officer in terms of section 20(2)(e) must launch an investigation to establish the facts of the incident reported and must make recommendations to the Chief Executive Officer as to the way in which the matter may be resolved within 30 days of receipt of the complaint.",
+   "source_id": "nhi-act",
+   "ref": "section 42(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s42-3",
+   "section": "42(3)",
+   "heading": "Complaints",
+   "role": "safeguard",
+   "quote": "The complainant must be informed in writing of the outcome of the investigation launched in terms of subsection (2), and any decision taken by the Fund, within a reasonable period of time.",
+   "source_id": "nhi-act",
+   "ref": "section 42(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s43",
+   "section": "43",
+   "heading": "Lodging of appeals",
+   "role": "safeguard",
+   "quote": "A natural or juristic person, namely a user, health care service provider, health establishment or supplier aggrieved by a decision of the Fund delivered in terms of section 42 may, within a period of 60 days after receipt of written notification of the decision, appeal against such decision to the Appeal Tribunal.",
+   "source_id": "nhi-act",
+   "ref": "section 43",
+   "label": "Proven"
+  },
+  {
+   "id": "s44-1",
+   "section": "44(1)",
+   "heading": "Appeal Tribunal",
+   "role": "power",
+   "quote": "An Appeal Tribunal is hereby established, consisting of five persons appointed by the Minister after consultation with Cabinet: (a) One member appointed on account of his or her knowledge of the law, who must also be the chairperson of the Appeal Tribunal; (b) two members appointed on account of their medical knowledge; and (c) two members appointed on account of their financial knowledge.",
+   "source_id": "nhi-act",
+   "ref": "section 44(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s45-1",
+   "section": "45(1)",
+   "heading": "Powers of Appeal Tribunal",
+   "role": "power",
+   "quote": "The Appeal Tribunal has the same power as a High Court to— (a) summon witnesses; (b) administer an oath or affirmation; (c) examine witnesses; and (d) call for the discovery of documents and objects.",
+   "source_id": "nhi-act",
+   "ref": "section 45(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s45-2",
+   "section": "45(2)",
+   "heading": "Powers of Appeal Tribunal",
+   "role": "power",
+   "quote": "The Appeal Tribunal may after hearing the appeal— (a) confirm, set aside or vary the relevant decision of the Fund; or (b) order that the decision of the Fund be effected.",
+   "source_id": "nhi-act",
+   "ref": "section 45(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s46",
+   "section": "46",
+   "heading": "Secretariat",
+   "role": "safeguard",
+   "quote": "The Chief Executive Officer must designate a staff member of the Fund to act as secretary of the Appeal Tribunal and the Fund must keep the minutes and all records of a decision of the Appeal Tribunal for a period of at least three years after the decision has been recorded.",
+   "source_id": "nhi-act",
+   "ref": "section 46",
+   "label": "Proven"
+  },
+  {
+   "id": "s47-2",
+   "section": "47(2)",
+   "heading": "Procedure and remuneration",
+   "role": "safeguard",
+   "quote": "A member of the Appeal Tribunal must recuse himself or herself if it transpires that he or she has any direct or indirect personal interest in the outcome of the appeal and must be replaced for the duration of the hearing by another person with similar knowledge appointed by the Minister.",
+   "source_id": "nhi-act",
+   "ref": "section 47(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s48",
+   "section": "48",
+   "heading": "Sources of funding",
+   "role": "condition",
+   "quote": "The revenue sources for the Fund consist of— (a) money to which the Fund is entitled in terms of section 49; (b) any interest or return on investment made by the Fund; (c) any money paid erroneously to the Fund which, in the opinion of the Minister, cannot be refunded; (d) any bequest or donation received by the Fund; and (e) any other money to which the Fund may become legally entitled.",
+   "source_id": "nhi-act",
+   "ref": "section 48",
+   "label": "Proven"
+  },
+  {
+   "id": "s49-1",
+   "section": "49(1)",
+   "heading": "Chief source of income",
+   "role": "condition",
+   "quote": "The Fund is entitled to money appropriated annually by Parliament in order to achieve the purpose of the Act.",
+   "source_id": "nhi-act",
+   "ref": "section 49(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s49-2",
+   "section": "49(2)",
+   "heading": "Chief source of income",
+   "role": "power",
+   "quote": "The money referred to in subsection (1) must be— (a) appropriated from money collected and in accordance with social solidarity in respect of— (i) general tax revenue, including the shifting of funds from national government departments and agencies and the provincial equitable share and conditional grants into the Fund; (ii) reallocation of funding for medical scheme tax credits paid to various medical schemes towards the funding of National Health Insurance; (iii) payroll tax (employer and employee); and (iv) surcharge on personal income tax, introduced through a money Bill by the Minister of Finance and earmarked for use by the Fund, subject to section 57; and (b) calculated in accordance with the estimates of income and expenditure as contemplated in section 53 of the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 49(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s49-3",
+   "section": "49(3)",
+   "heading": "Chief source of income",
+   "role": "condition",
+   "quote": "Once appropriated, the revenue allocated to the Fund must be paid through a Budget Vote to the Fund as determined by agreement between the Fund and the Minister and subject to the provisions of the Constitution and the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 49(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s50",
+   "section": "50",
+   "heading": "Auditing",
+   "role": "safeguard",
+   "quote": "The Auditor-General must audit the accounts and financial records of the Fund annually as outlined in the Public Audit Act, 2004 (Act No. 25 of 2004).",
+   "source_id": "nhi-act",
+   "ref": "section 50",
+   "label": "Proven"
+  },
+  {
+   "id": "s51-1",
+   "section": "51(1)",
+   "heading": "Annual reports",
+   "role": "safeguard",
+   "quote": "As the accounting authority of the Fund, the Board must submit to the Minister and Parliament a report on the activities of the Fund during a financial year as determined by the Public Finance Management Act.",
+   "source_id": "nhi-act",
+   "ref": "section 51(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s52",
+   "section": "52",
+   "heading": "Assignment of duties and delegation of powers",
+   "role": "power",
+   "quote": "Subject to the Public Finance Management Act— (a) the Minister may assign any duty and delegate any power imposed or conferred upon him or her by this Act, except the power to make regulations, to any person in the employ of the Fund; and (b) the Chief Executive Officer of the Fund may assign any duty and delegate any power imposed or conferred upon him or her by this Act to any employee of the Fund.",
+   "source_id": "nhi-act",
+   "ref": "section 52",
+   "label": "Proven"
+  },
+  {
+   "id": "s53",
+   "section": "53",
+   "heading": "Protection of confidential information",
+   "role": "safeguard",
+   "quote": "Nothing in this Act affects the provisions in any other legislation or law prohibiting or regulating disclosure of personal or other sensitive information accessible to or in possession of the Fund.",
+   "source_id": "nhi-act",
+   "ref": "section 53",
+   "label": "Proven"
+  },
+  {
+   "id": "s54-1",
+   "section": "54(1)",
+   "heading": "Offences and penalties",
+   "role": "power",
+   "quote": "Any person who— (a) knowingly submits false information to the Fund or its agents; (b) makes a false representation with the intention of obtaining health care service benefits from the Fund to which he or she is not entitled; (c) utilises money paid from the Fund for a purpose other than that in respect of which it is paid; (d) obtains money or other gratification from the Fund under false pretences; or (e) sells or otherwise discloses confidential information owned by the Fund to a third party without the prior knowledge and written consent of the Fund, is guilty of an offence and liable on conviction in a court of law to a fine not exceeding R100 000.00 or imprisonment for a period not exceeding five years or to both a fine and such imprisonment.",
+   "source_id": "nhi-act",
+   "ref": "section 54(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s54-2",
+   "section": "54(2)",
+   "heading": "Offences and penalties",
+   "role": "power",
+   "quote": "Any natural or juristic person who fails to furnish the Fund or an agent of the Fund with information required by this Act or any directive issued under this Act within the prescribed or specified period or any extension thereof, irrespective of any criminal proceedings instituted under this Act, must pay a prescribed fine for every day which the failure continues, unless the Fund, on good cause shown, waives the fine or any part thereof.",
+   "source_id": "nhi-act",
+   "ref": "section 54(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s55-1-ab",
+   "section": "55(1)(a)–(b)",
+   "heading": "Regulations",
+   "role": "power",
+   "quote": "Without derogating from the powers conferred on the Minister by the Constitution and the National Health Act or any other applicable law, the Minister may, after consultation with the Fund and the National Health Council contemplated in section 22 of the National Health Act, make regulations regarding— (a) the legal relationship between the Fund and the various categories of health establishments, health care service providers or suppliers as provided for in the National Health Act; (b) payment mechanisms to be employed by the Fund in order to procure health care services from accredited and contracted health care service providers, health establishments or suppliers;",
+   "source_id": "nhi-act",
+   "ref": "section 55(1)(a)–(b)",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of section 55(1) are quoted. The subsection lists further matters on which regulations may be made."
+  },
+  {
+   "id": "s55-2",
+   "section": "55(2)",
+   "heading": "Regulations",
+   "role": "safeguard",
+   "quote": "The Minister must, not less than three months before any regulation is made under subsection (1), cause a copy of the proposed regulation to be published in the Gazette together with a notice declaring his or her intention to make that regulation and inviting interested persons to furnish him or her with their comments thereon or any representations they may wish to make in regard thereto.",
+   "source_id": "nhi-act",
+   "ref": "section 55(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s55-3",
+   "section": "55(3)",
+   "heading": "Regulations",
+   "role": "power",
+   "quote": "The provisions of subsection (2) do not apply in respect of— (a) any regulation made by the Minister which, after the provisions of that subsection have been complied with, has been amended by the Minister in consequence of comments or representations received by him or her in pursuance of a notice issued thereunder; or (b) any regulation which the Minister, after consultation with the Board, deems in the public interest to publish without delay.",
+   "source_id": "nhi-act",
+   "ref": "section 55(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s56-1",
+   "section": "56(1)",
+   "heading": "Directives",
+   "role": "power",
+   "quote": "The Fund may issue directives which must be complied with in the implementation and administration of this Act, and any directives so issued must be published in the Gazette.",
+   "source_id": "nhi-act",
+   "ref": "section 56(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s56-2",
+   "section": "56(2)",
+   "heading": "Directives",
+   "role": "power",
+   "quote": "Any directive issued under this section may be amended or withdrawn in like manner.",
+   "source_id": "nhi-act",
+   "ref": "section 56(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s57-1",
+   "section": "57(1)",
+   "heading": "Transitional arrangements",
+   "role": "condition",
+   "quote": "(a) Despite anything to the contrary in this Act, this Act must be implemented over two phases. (b) National Health Insurance must be gradually phased in using a progressive and programmatic approach based on financial resource availability.",
+   "source_id": "nhi-act",
+   "ref": "section 57(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s57-2",
+   "section": "57(2)",
+   "heading": "Transitional arrangements",
+   "role": "condition",
+   "quote": "The two phases contemplated in subsection (1)(a) are as follows: (a) Phase 1, for a period of four years from 2023 to 2026 which must— (i) continue with the implementation of health system strengthening initiatives, including alignment of human resources with that which may be required by users of the Fund; (ii) include the development of National Health Insurance legislation and amendments to other legislation; (iii) include the undertaking of initiatives which are aimed at establishing institutions that must be the foundation for a fully functional Fund; and (iv) include the purchasing of personal health care services for vulnerable groups such as children, women, people with disabilities and the elderly; and (v) prepare for the establishment of the Fund as a Schedule 3A entity contemplated in section 9, including developing and implementing administrative and personnel related arrangements. (b) Phase 2 must be for a period of three years from 2026 to 2028 and must include— (i) the continuation of health system strengthening initiatives on an on-going basis; (ii) the mobilisation of additional resources where necessary; and (iii) the selective contracting of health care services from private providers.",
+   "source_id": "nhi-act",
+   "ref": "section 57(2)",
+   "label": "Proven",
+   "note": "The Gazette prints \"and\" after paragraph (a)(iv), followed by paragraph (a)(v)."
+  },
+  {
+   "id": "s57-5",
+   "section": "57(5)",
+   "heading": "Transitional arrangements",
+   "role": "condition",
+   "quote": "Objectives that must be achieved in Phase 2 include the establishment and operationalisation of the Fund as a purchaser of health care services through a system of mandatory prepayment.",
+   "source_id": "nhi-act",
+   "ref": "section 57(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s58-1",
+   "section": "58(1)",
+   "heading": "Repeal or amendment of laws",
+   "role": "power",
+   "quote": "Subject to this section and section 57 dealing with transitional arrangements, the laws mentioned in the second column of the Schedule are hereby repealed or amended to the extent set out in the third column of the Schedule.",
+   "source_id": "nhi-act",
+   "ref": "section 58(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s58-2",
+   "section": "58(2)",
+   "heading": "Repeal or amendment of laws",
+   "role": "safeguard",
+   "quote": "The repeal or amendment of any law by this Act does not affect— (a) the previous operation of such law or anything done or permitted under such law; (b) any right, privilege, obligation or liability acquired, accrued or incurred under such law; or (c) any penalty, forfeiture or punishment incurred in respect of any offence committed in terms of such law.",
+   "source_id": "nhi-act",
+   "ref": "section 58(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s59-1",
+   "section": "59(1)",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "This Act is called the National Health Insurance Act, 2023, and takes effect on a date fixed by the President by proclamation in the Government Gazette.",
+   "source_id": "nhi-act",
+   "ref": "section 59(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s59-2",
+   "section": "59(2)",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "Subject to section 57, different dates may be fixed in respect of the coming into effect of different provisions of this Act.",
+   "source_id": "nhi-act",
+   "ref": "section 59(2)",
+   "label": "Proven"
+  }
+ ],
+ "assurances": [
+  {
+   "id": "a1",
+   "speaker": "SAnews, government news agency",
+   "date": "2023-07-05",
+   "quote": "Once the NHI Fund covers a benefit the medical schemes may not cover the same benefits.",
+   "source_id": "nhi-sanews-know",
+   "ref": "statement of 2023-07-05",
+   "label": "Proven",
+   "note": "Published while the measure was a Bill."
+  },
+  {
+   "id": "a2",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-05-15",
+   "quote": "The implementation of the NHI will be done in a phased approach, with key milestones in each phase, rather than an overnight event.",
+   "source_id": "nhi-pres-2024-05-15",
+   "ref": "statement of 2024-05-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a3",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-05-15",
+   "quote": "Through the NHI, we plan to improve the effectiveness of health care provision by requiring all health facilities to achieve minimum quality health standards and be accredited.",
+   "source_id": "nhi-pres-2024-05-15",
+   "ref": "statement of 2024-05-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a4",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-05-15",
+   "quote": "South Africa is also a country governed by the rule of law in which no person may be unduly deprived of their rights.",
+   "source_id": "nhi-pres-2024-05-15",
+   "ref": "statement of 2024-05-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a5",
+   "speaker": "Minister of Health Joe Phaahla",
+   "date": "2024-05-15",
+   "quote": "However, it is important for the public to note that the provisions of the NHI Act will be implemented in phases. Our intention has always been to have a rational, structured and phased approach implementation. The Constitution empowers the President to set different dates for the effectiveness of various provisions within the Act. Therefore, the phased implementation of the various provisions in the Act will be undertaken with due consideration of the specific sections of the Act and when they are proclaimed as law.",
+   "source_id": "nhi-moh-2024-05-15",
+   "ref": "statement of 2024-05-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a6",
+   "speaker": "Minister of Health Joe Phaahla",
+   "date": "2024-05-15",
+   "quote": "The Act empowers the Minister to appoint a Board, but the process involves multiple conditions and steps, such as conducting public interviews, public nominations, shortlisting criteria, appointment of the chairperson, and requiring Cabinet approval.",
+   "source_id": "nhi-moh-2024-05-15",
+   "ref": "statement of 2024-05-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a7",
+   "speaker": "Minister of Health Joe Phaahla",
+   "date": "2024-05-15",
+   "quote": "The Department has already been busy at work preparing Regulations as mandated by the provisions in Section 55. Accordingly, the Minister will publish these regulations for public comment, encouraging transparency and inclusivity in shaping the governance of the NHI Fund and its enabling structures.",
+   "source_id": "nhi-moh-2024-05-15",
+   "ref": "statement of 2024-05-15",
+   "label": "Proven"
+  },
+  {
+   "id": "a8",
+   "speaker": "President Cyril Ramaphosa, as reported by SAnews",
+   "date": "2024-05-20",
+   "quote": "To the contrary, the NHI aims to use the respective strengths and capabilities of both the private and public health sectors to build a single, quality health system for all,",
+   "source_id": "nhi-sanews-private",
+   "ref": "statement of 2024-05-20",
+   "label": "Proven"
+  },
+  {
+   "id": "a9",
+   "speaker": "Department of Health",
+   "date": "2025-01-13",
+   "quote": "There is no such plan from either the ANC nor from government.",
+   "source_id": "nhi-moh-2025-01-13",
+   "ref": "statement of 2025-01-13",
+   "label": "Proven",
+   "note": "Responding to a City Press report of a proposal under which the state would compete with medical schemes through the NHI."
+  },
+  {
+   "id": "a10",
+   "speaker": "Minister of Health, written reply NW753",
+   "date": "2025-03-13",
+   "quote": "The NHI Fund will develop and implement an accreditation and contracting framework that universally applies to all public and private providers. For providers that do not meet the specified accreditation criteria, section 39 (12) of the NHI Act, which pertains to granting of conditional accreditation, will apply to ensure that no public or private providers is unfairly prejudiced, underfunded or side-lined in the processes of awarding contracts.",
+   "source_id": "nhi-nw753",
+   "ref": "Reply to NW753",
+   "label": "Proven"
+  },
+  {
+   "id": "a11",
+   "speaker": "Minister of Health, written reply NW753",
+   "date": "2025-03-13",
+   "quote": "Importantly, as part of rationalising use of and access to available healthcare resources, a structured referral system will be enforced, requiring all users to first visit their nominated primary healthcare providers (public clinics or General Practitioners) before accessing specialists and/or hospital level care, except in instances of emergencies.",
+   "source_id": "nhi-nw753",
+   "ref": "Reply to NW753",
+   "label": "Proven"
+  },
+  {
+   "id": "a12",
+   "speaker": "Minister of Health, written reply NW753",
+   "date": "2025-03-13",
+   "quote": "No, there will be no distinction in how the NHI Fund reimburses public or private health facilities. The reimbursement strategies that the Fund will develop will be implemented uniformly for all providers.",
+   "source_id": "nhi-nw753",
+   "ref": "Reply to NW753",
+   "label": "Proven"
+  },
+  {
+   "id": "a13",
+   "speaker": "The Presidency",
+   "date": "2026-02-24",
+   "quote": "The litigation that has been initiated by various parties against the President and the Minister of Health has necessitated that President Cyril Ramaphosa following consultations with Minister Aaron Motsoaledi agree to delay the proclamation of any sections of the National Health Insurance (NHI) Act until the Constitutional Court has handed down its judgments in challenges due to be heard on 5-7 May 2026.",
+   "source_id": "nhi-pres-2026-02-24",
+   "ref": "statement of 2026-02-24",
+   "label": "Proven"
+  },
+  {
+   "id": "a14",
+   "speaker": "The Presidency",
+   "date": "2026-02-24",
+   "quote": "The undertaking by the President will not affect the timetable for the implementation of the NHI.",
+   "source_id": "nhi-pres-2026-02-24",
+   "ref": "statement of 2026-02-24",
+   "label": "Proven"
+  },
+  {
+   "id": "a15",
+   "speaker": "Minister of Health, written reply NW88",
+   "date": "2026-02-26",
+   "quote": "The NHI Act clearly prescribes the process for the appointment of the NHI Board and other governing bodies, including requirements for transparency, public nomination, and adherence to governance standards. The Minister’s role in this respect will be exercised strictly within the confines of the Act. The appointment of the NHI Board will follow the letter of the Act once the President proclaims relevant sections that will empower the Minister to proceed.",
+   "source_id": "nhi-nw88",
+   "ref": "Reply to NW88",
+   "label": "Proven"
+  },
+  {
+   "id": "a16",
+   "speaker": "Minister of Health, written reply NW814",
+   "date": "2026-03-16",
+   "quote": "Once the judgement of these two cases is known the Act will either revert to Parliament for amendment or proceed for implementation. In the latter instance the State will still need to defend substantive content challenges.",
+   "source_id": "nhi-nw814",
+   "ref": "Reply to NW814",
+   "label": "Proven"
+  },
+  {
+   "id": "a17",
+   "speaker": "Minister of Health, written reply CW209",
+   "date": "2026-03-16",
+   "quote": "The NHI Act establishes the NHI Fund as a Schedule 3A public entity subject to the provisions of the Public Finance Management Act (PFMA) (Act No. 1 of 1999, as amended). This ensures that the Fund operates under strict public finance management rules and applicable National Treasury prescripts, including transparent budgeting, accounting, internal controls, and regular reporting to Parliament.",
+   "source_id": "nhi-cw209",
+   "ref": "Reply to CW209",
+   "label": "Proven"
+  },
+  {
+   "id": "a18",
+   "speaker": "Minister of Health, written reply NW822",
+   "date": "2026-03-16",
+   "quote": "His Excellency the President has merely agreed to pause proclamation of the first sections of the NHI Act pending the outcome of these two challenges.",
+   "source_id": "nhi-nw822",
+   "ref": "Reply to NW822",
+   "label": "Proven"
+  },
+  {
+   "id": "a19",
+   "speaker": "Minister of Health, written reply NW653",
+   "date": "2026-03-16",
+   "quote": "The National Health Insurance (NHI) and its implementation have not been suspended. All that has happened is that the state has undertaken to pause the proclamation of any sections until the Constitutional Court has ruled on two public participation challenges.",
+   "source_id": "nhi-nw653",
+   "ref": "Reply to NW653",
+   "label": "Proven"
+  },
+  {
+   "id": "a20",
+   "speaker": "Minister of Health, written reply NW1487",
+   "date": "2026-04-16",
+   "quote": "The High Court made an order with the agreement of all parties that all High Court cases will be stayed and the proclamation of all sections of the Act plus any implementation of the Act will also be stayed (held in abeyance) until the Constitutional Court has passed judgement on two public participation challenges.",
+   "source_id": "nhi-nw1487",
+   "ref": "Reply to NW1487",
+   "label": "Proven"
+  },
+  {
+   "id": "a21",
+   "speaker": "Minister of Health, written reply NW3550",
+   "date": "2026-06-29",
+   "quote": "The NHI seeks to ensure that all people living in South Africa have access to quality health services based on their health needs rather than their ability to pay.",
+   "source_id": "nhi-nw3550",
+   "ref": "Reply to NW3550",
+   "label": "Proven"
+  },
+  {
+   "id": "a22",
+   "speaker": "Department of Health",
+   "date": "2026-11-27",
+   "quote": "The Department remains committed to a health system that is accessible, equitable, affordable and of good quality. The Department will, at a later stage, announce the next step regarding the implementation of the NHI.",
+   "source_id": "nhi-health-2026-11-27",
+   "ref": "statement of 2026-11-27",
+   "label": "Proven"
+  },
+  {
+   "id": "a23",
+   "speaker": "Ms Thoko Didiza, Speaker of the National Assembly, and Ms Refilwe Mtshweni-Tsipane, Chairperson of the NCOP",
+   "date": "2026-11-27",
+   "quote": "The Constitutional Court dismissed the BHF’s application unanimously, while the application by the Western Cape Government was dismissed by a majority of six judges to five. The majority found that Parliament had fulfilled its constitutional obligation to facilitate public involvement in the legislative process.",
+   "source_id": "nhi-parl-2026",
+   "ref": "statement of 2026-11-27",
+   "label": "Proven"
+  }
+ ],
+ "pairs": [
+  {
+   "id": "p1",
+   "title": "Role of medical schemes",
+   "clause_ids": [
+    "s33",
+    "s1-complementary-cover",
+    "s8-2"
+   ],
+   "assurance_ids": [
+    "a1",
+    "a9",
+    "a22"
+   ],
+   "power_granted": {
+    "summary": "Once National Health Insurance has been fully implemented, medical schemes may only offer complementary cover to services not reimbursable by the Fund. The Minister determines full implementation through regulations.",
+    "limits": [
+     "Once National Health Insurance has been fully implemented as determined by the Minister through regulations in the Gazette",
+     "complementary cover to services not reimbursable by the Fund"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    },
+    {
+     "fact": "A regulation determining that National Health Insurance has been fully implemented.",
+     "label": "Not established",
+     "note": "No such regulation was located."
+    }
+   ],
+   "comparison": {
+    "clause_states": "The limit on medical schemes applies once National Health Insurance has been fully implemented as determined by the Minister through regulations.",
+    "assurance_states": "A 2023 government news explainer on the Bill said that once the NHI Fund covers a benefit the medical schemes may not cover the same benefits. In November 2026 the Department of Health said the next step on implementation would be announced at a later stage.",
+    "difference_recorded": "The 2023 explainer ties the restriction to the Fund covering a benefit. Section 33 ties it to full implementation as determined by the Minister through regulations.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p2",
+   "title": "Commencement and phased implementation",
+   "clause_ids": [
+    "s59-1",
+    "s59-2",
+    "s57-1",
+    "s57-2",
+    "s57-5"
+   ],
+   "assurance_ids": [
+    "a2",
+    "a5",
+    "a13",
+    "a14",
+    "a16",
+    "a18",
+    "a19",
+    "a20",
+    "a22"
+   ],
+   "power_granted": {
+    "summary": "The Act takes effect on a date fixed by the President by proclamation and must be implemented over two phases, described in section 57(2) as 2023 to 2026 and 2026 to 2028.",
+    "limits": [
+     "on a date fixed by the President by proclamation in the Government Gazette",
+     "Subject to section 57",
+     "based on financial resource availability"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    },
+    {
+     "fact": "The Minister of Health reported that the proclamation of all sections and any implementation of the Act had been stayed until the Constitutional Court decided the two public participation challenges.",
+     "label": "Proven",
+     "source_id": "nhi-nw1487",
+     "ref": "Reply to NW1487"
+    },
+    {
+     "fact": "The Constitutional Court dismissed both public participation applications on 27 November 2026.",
+     "label": "Proven",
+     "source_id": "nhi-judgment",
+     "ref": "Order"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Population coverage and cost",
+   "clause_ids": [
+    "s2",
+    "s3-1",
+    "s3-2",
+    "s4-1",
+    "s4-2",
+    "s4-3",
+    "s5-1",
+    "s8-1"
+   ],
+   "assurance_ids": [
+    "a21"
+   ],
+   "power_granted": {
+    "summary": "The Fund purchases health care services on behalf of listed categories of people. Users are entitled to services purchased on their behalf free at the point of care.",
+    "limits": [
+     "in consultation with the Minister",
+     "determined by the Benefits Advisory Committee",
+     "An asylum seeker or illegal foreigner is only entitled to"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    }
+   ],
+   "comparison": {
+    "clause_states": "Section 4 lists the categories on whose behalf the Fund must purchase services and limits asylum seekers and illegal foreigners to emergency medical services and services for notifiable conditions of public health concern, with basic health care services for all children.",
+    "assurance_states": "The NHI seeks to ensure that all people living in South Africa have access to quality health services based on their health needs.",
+    "difference_recorded": "Section 4 sets out categories of coverage. The reply describes the aim of the NHI in general terms.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p4",
+   "title": "Referral pathways and funding refusals",
+   "clause_ids": [
+    "s7-1",
+    "s7-2-ad",
+    "s7-4",
+    "s7-5",
+    "s7-6"
+   ],
+   "assurance_ids": [
+    "a11"
+   ],
+   "power_granted": {
+    "summary": "A user must first access care at primary health care level and adhere to prescribed referral pathways, and is not entitled to services purchased by the Fund if he or she fails to adhere to them.",
+    "limits": [
+     "Subject to subsection (4)",
+     "provide the user concerned with a notice of the refusal",
+     "may lodge an appeal in terms of section 43"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    }
+   ],
+   "comparison": {
+    "clause_states": "Section 7(2)(d) requires first access at primary health care level and adherence to prescribed referral pathways.",
+    "assurance_states": "The referral system will require users to first visit nominated primary healthcare providers, except in instances of emergencies.",
+    "difference_recorded": "The reply mentions an exception for emergencies. Section 7(2)(d) itself does not mention emergencies and refers to referral pathways as prescribed.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p5",
+   "title": "Accreditation and payment of providers",
+   "clause_ids": [
+    "s39-1",
+    "s39-2",
+    "s39-3",
+    "s39-8",
+    "s39-12",
+    "s41-1",
+    "s41-3"
+   ],
+   "assurance_ids": [
+    "a3",
+    "a8",
+    "a10",
+    "a12"
+   ],
+   "power_granted": {
+    "summary": "The Fund accredits and contracts providers, may withdraw or refuse to renew accreditation on listed grounds, may grant conditional accreditation, and determines provider payment mechanisms.",
+    "limits": [
+     "if it is proven that",
+     "as prescribed by the Minister after consultation with the Office of Health Standards Compliance",
+     "in consultation with the Minister"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title": "Board, funding and oversight",
+   "clause_ids": [
+    "s9",
+    "s12",
+    "s13-1",
+    "s13-2",
+    "s13-3",
+    "s49-1",
+    "s49-2",
+    "s50",
+    "s51-1"
+   ],
+   "assurance_ids": [
+    "a6",
+    "a15",
+    "a17"
+   ],
+   "power_granted": {
+    "summary": "The Minister appoints the Board. The Fund is entitled to money appropriated annually by Parliament from listed sources, including a payroll tax and a surcharge on personal income tax introduced through a money Bill.",
+    "limits": [
+     "a call for the public nomination of candidates to serve on the Board",
+     "for approval by Cabinet",
+     "introduced through a money Bill by the Minister of Finance",
+     "subject to section 57"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title": "Regulations and directives",
+   "clause_ids": [
+    "s55-1-ab",
+    "s55-2",
+    "s55-3",
+    "s56-1"
+   ],
+   "assurance_ids": [
+    "a7"
+   ],
+   "power_granted": {
+    "summary": "The Minister may make regulations on listed matters and the Fund may issue directives that must be complied with.",
+    "limits": [
+     "after consultation with the Fund and the National Health Council",
+     "not less than three months before any regulation is made",
+     "deems in the public interest to publish without delay",
+     "must be published in the Gazette"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    },
+    {
+     "fact": "Final regulations under section 55.",
+     "label": "Not established",
+     "note": "No final section 55 regulations were located."
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "title": "Rights, complaints and appeals",
+   "clause_ids": [
+    "s6",
+    "s42-1",
+    "s43",
+    "s44-1",
+    "s45-2"
+   ],
+   "assurance_ids": [
+    "a4",
+    "a23"
+   ],
+   "power_granted": {
+    "summary": "Users have listed rights, including complaint, appeal to an Appeal Tribunal appointed by the Minister, and judicial review of Tribunal decisions.",
+    "limits": [
+     "within a period of 60 days after receipt of written notification of the decision",
+     "appointed by the Minister after consultation with Cabinet",
+     "to institute proceedings for the judicial review of any decision of the Appeal Tribunal"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed\".",
+     "label": "Proven",
+     "source_id": "nhi-page",
+     "ref": "Commencement field"
+    }
+   ]
+  }
+ ],
+ "related_instruments": [],
+ "enforcement": [
+  {
+   "fact": "The Minister of Health reported 15 cases in total and budgeted costs of R74 million for 2026/27.",
+   "label": "Proven",
+   "source_id": "nhi-nw1487",
+   "ref": "Reply to NW1487",
+   "quote": "Honourable Member, there is a total of 15 cases all in all. On average, each case cost us between R2,5 million and R3 million, and these cases have been going on for more than a year. The money has been paid to six Senior Counsels, ten Junior Counsels and Attorneys. (ii) Budgeted costs set aside in this regard for the 2026/27 financial year is R74 million."
+  },
+  {
+   "fact": "The Minister of Health described ongoing work to define and cost healthcare service benefits.",
+   "label": "Proven",
+   "source_id": "nhi-nw3550",
+   "ref": "Reply to NW3550",
+   "quote": "Ongoing work to define and cost healthcare service benefits that will be purchased under NHI, beginning with priority primary healthcare services targeted to meet the health needs of vulnerable groups, such as women, children, the elderly and disabled."
+  }
+ ],
+ "court_rulings": [
+  {
+   "id": "c1",
+   "court": "Constitutional Court of South Africa",
+   "parties": "Board of Healthcare Funders NPC v Speaker of the National Assembly and Others; Premier of the Western Cape Government v Chairperson of the National Council of Provinces and Others",
+   "case": "CCT 251/25 and CCT 269/25, [2026] ZACC 44",
+   "date": "2026-11-27",
+   "status": "Decided",
+   "outcome": "Both applications were dismissed. Majiedt J wrote unanimously on CCT 251/25 and in the minority on CCT 269/25; Kollapen J wrote for the majority on CCT 269/25. The matters were heard on 5 to 6 May 2026. Paragraph [63] states that questions on the substantive constitutional validity of the Act remain open.",
+   "source_id": "nhi-judgment",
+   "ref": "Order and paragraph [63]",
+   "label": "Proven",
+   "quote": "Nothing said in this judgment should be understood as expressing any view on the substantive constitutional validity of the NHI Act, including whether its provisions are rational, sufficiently certain, impermissibly vague or confer powers that are too broad or insufficiently constrained. Those questions do not arise for determination in these proceedings and must remain entirely open in any future challenge directed at the substance of the legislation."
+  },
+  {
+   "id": "c2",
+   "court": "High Court of South Africa, Gauteng Division, Pretoria",
+   "parties": "The Minister of Health and Another v The President of the Republic of South Africa and Others",
+   "case": "2025-125411",
+   "date": "2026-02-24",
+   "status": "Stay discharged on the terms of paragraph 8",
+   "outcome": "By agreement, the Minister undertook not to request proclamation and not to implement the Act, and the President undertook not to proclaim any provisions, until the Constitutional Court handed down judgment in both public participation challenges. Seven applications were stayed: Solidarity Trade Union (2024-057449), Hospital Association of South Africa (2025-020969), South African Medical Association NPC (2025-045340), Health Funders Association (2025-083348), South African Private Practitioners Forum (2024-11209 and 2025-134493) and Sakeliga NPC (2025-147065). The consolidation application and Sakeliga's counter-application were postponed sine die.",
+   "source_id": "nhi-stay",
+   "ref": "Paragraphs 1 to 14",
+   "label": "Proven",
+   "quote": "Upon the Constitutional Court handing down any final judgment dismissing both of the public participation challenges, the stay shall be discharged and the presiding judge case-managing the applications referred to in paragraphs 4.1 to 4.7 above will, upon request from any of the parties or mero motu, issue directions requiring the parties to make submissions on the further conduct of the applications.",
+   "note": "Transcribed from the scanned order. Paragraph 1.2 of the order prints the case number CCT 269/20; the Constitutional Court judgment uses CCT 269/25.",
+   "also": [
+    {
+     "source_id": "nhi-moon",
+     "ref": "Report of 30 November 2026"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "court": "Constitutional Court of South Africa",
+   "parties": "Minister of Health v Board of Healthcare Funders of Southern Africa and Others; President of the Republic of South Africa v Board of HealthCare Funders of Southern Africa NPC and Others; South African Private Practitioners Forum v President of the Republic of South Africa and Another",
+   "case": "CCT 128/25, CCT 129/25 and CCT 214/25",
+   "date": "2026-08-21",
+   "status": "Listed as pending",
+   "outcome": "The Constitutional Court's list of matters pending for the week ending 21 August 2026 includes these three matters. Business Day reported on 11 February 2026 that the appeal over the President's assent had been struck from the roll pending the public participation challenge, and that a May 2025 High Court ruling that the decision to sign the Act was reviewable had been suspended pending the appeal.",
+   "source_id": "cc-pending",
+   "ref": "Items 9, 10 and 23",
+   "label": "Established",
+   "note": "The pending list gives only case numbers, parties and dates received. The link to the assent challenge is drawn from the press report.",
+   "also": [
+    {
+     "source_id": "nhi-bd-defer",
+     "ref": "Report of 11 February 2026"
+    }
+   ]
+  }
+ ],
+ "discrepancies": [
+  {
+   "topic": "Case number in the stay order",
+   "text": "Paragraph 1.2 of the 24 February 2026 High Court order refers to CCT 269/20. The Constitutional Court judgment in the same matter is CCT 269/25.",
+   "sources": [
+    {
+     "source_id": "nhi-stay",
+     "ref": "Paragraph 1.2"
+    },
+    {
+     "source_id": "nhi-judgment",
+     "ref": "Cover page"
+    }
+   ],
+   "label": "Proven"
+  }
+ ],
+ "cross_links": [
+  {
+   "site": "politicianwatch",
+   "reason": "Profiles of the office-bearers who made the statements quoted here."
+  },
+  {
+   "site": "publicfunds",
+   "reason": "Public spending records for health."
+  }
+ ]
+}

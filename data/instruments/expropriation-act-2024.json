@@ -1,0 +1,975 @@
+{
+ "schema": "lawwatch.instrument/v1",
+ "as_of": "2026-12-28",
+ "id": "expropriation-act-2024",
+ "title": "Expropriation Act",
+ "number": "13 of 2024",
+ "gazette": "51964",
+ "gazette_date": "2025-01-24",
+ "assent": "2024-12-20",
+ "act_source_id": "exprop-act",
+ "page_source_id": "exprop-page",
+ "topic": "Property",
+ "summary": "Provides for the expropriation of property for a public purpose or in the public interest and repeals the Expropriation Act, 1975.",
+ "checked": "2026-12-28",
+ "commencement": {
+  "state": "Not in operation",
+  "status_as_published": "To be proclaimed.",
+  "source_id": "exprop-page",
+  "ref": "Commencement field",
+  "rule_section": "31(1)",
+  "rule_quote": "This Act is called the Expropriation Act, 2024, and comes into operation on a date determined by the President by proclamation in the Gazette.",
+  "rule_source_id": "exprop-act",
+  "label": "Proven"
+ },
+ "clauses": [
+  {
+   "id": "s1-expropriation",
+   "section": "1(1)",
+   "heading": "Definition of expropriation",
+   "role": "definition",
+   "quote": "‘‘expropriation’’ means the compulsory acquisition of property for a public purpose or in the public interest by an expropriating authority, or an organ of state upon request to an expropriating authority, and ‘‘expropriate’’ has a corresponding meaning;",
+   "source_id": "exprop-act",
+   "ref": "section 1(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s1-property",
+   "section": "1(1)",
+   "heading": "Definition of property",
+   "role": "definition",
+   "quote": "‘‘property’’ means property as contemplated in section 25 of the Constitution;",
+   "source_id": "exprop-act",
+   "ref": "section 1(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s1-public-interest",
+   "section": "1(1)",
+   "heading": "Definition of public interest",
+   "role": "definition",
+   "quote": "‘‘public interest’’ includes the nation’s commitment to land reform, and to reforms to bring about equitable access to all South Africa’s natural resources in order to redress the results of past racial discriminatory laws or practices;",
+   "source_id": "exprop-act",
+   "ref": "section 1(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s1-public-purpose",
+   "section": "1(1)",
+   "heading": "Definition of public purpose",
+   "role": "definition",
+   "quote": "‘‘public purpose’’ includes any purposes connected to the administration of any law by an organ of state, in terms of which the property concerned will be used by or for the benefit of the public;",
+   "source_id": "exprop-act",
+   "ref": "section 1(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s2-1",
+   "section": "2(1)",
+   "heading": "Application of Act",
+   "role": "limit",
+   "quote": "Despite the provisions of any law to the contrary, an expropriating authority may not expropriate property or cause it to be acquired under subsection (3) arbitrarily or for a purpose other than a public purpose or in the public interest.",
+   "source_id": "exprop-act",
+   "ref": "section 2(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s2-2",
+   "section": "2(2)",
+   "heading": "Application of Act",
+   "role": "limit",
+   "quote": "Subject to section 20, a power to expropriate property may not be exercised unless the expropriating authority has without success attempted to reach an agreement with the owner or holder of a right in property for the acquisition thereof on reasonable terms.",
+   "source_id": "exprop-act",
+   "ref": "section 2(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s2-3",
+   "section": "2(3)",
+   "heading": "Application of Act",
+   "role": "power",
+   "quote": "This Act applies, with the necessary changes, to the compulsory acquisition of property directly or indirectly by a third-party beneficiary through an expropriating authority in the public interest, including for the purposes contemplated in section 25(4) to (8) of the Constitution.",
+   "source_id": "exprop-act",
+   "ref": "section 2(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s2-4",
+   "section": "2(4)",
+   "heading": "Application of Act",
+   "role": "power",
+   "quote": "An expropriating authority may expropriate property in terms of a power conferred on it by law of general application and in accordance with sections 5 to 25 and 28.",
+   "source_id": "exprop-act",
+   "ref": "section 2(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s2-5",
+   "section": "2(5)",
+   "heading": "Application of Act",
+   "role": "power",
+   "quote": "The power to expropriate includes the power to acquire a right to use property temporarily in terms of section 20.",
+   "source_id": "exprop-act",
+   "ref": "section 2(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-1",
+   "section": "3(1)",
+   "heading": "Powers of Minister to expropriate",
+   "role": "power",
+   "quote": "Subject to the provisions of Chapter 5, the Minister may expropriate property for a public purpose or in the public interest.",
+   "source_id": "exprop-act",
+   "ref": "section 3(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-2",
+   "section": "3(2)",
+   "heading": "Powers of Minister to expropriate",
+   "role": "power",
+   "quote": "The Minister may expropriate property on behalf of an organ of state, which has been established by or under any law but is not an expropriating authority, if— (a) the member of the executive responsible for the administration of that law requests the Minister to do so in writing; and (b) the Minister is satisfied that the organ of state requires the property for a public purpose or in the public interest.",
+   "source_id": "exprop-act",
+   "ref": "section 3(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-3",
+   "section": "3(3)",
+   "heading": "Powers of Minister to expropriate",
+   "role": "power",
+   "quote": "The Minister’s power to expropriate property in terms of subsections (1) and (2) includes the power to expropriate property to be used for the provision and management of the accommodation, land and infrastructure needs of an organ of state.",
+   "source_id": "exprop-act",
+   "ref": "section 3(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s4-1",
+   "section": "4(1)",
+   "heading": "Delegation or assignment of Minister’s powers and duties",
+   "role": "power",
+   "quote": "Subject to subsection (2), the Minister may delegate or assign, either generally or in relation to a particular property or a particular case, a power or duty under this Act to an official of the Department.",
+   "source_id": "exprop-act",
+   "ref": "section 4(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s4-2",
+   "section": "4(2)",
+   "heading": "Delegation or assignment of Minister’s powers and duties",
+   "role": "limit",
+   "quote": "The Minister may not delegate or assign the powers or duties conferred by sections 3, 20(1), 21(1) and 26.",
+   "source_id": "exprop-act",
+   "ref": "section 4(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s5-1",
+   "section": "5(1)",
+   "heading": "Investigation and gathering of information for purposes of expropriation",
+   "role": "condition",
+   "quote": "The expropriating authority must consider all relevant circumstances when deciding whether to expropriate property and must ascertain— (a) the suitability of the property for the required purpose; (b) the existence of registered and unregistered rights in the property; and (c) facts relevant to calculating an amount of compensation that accords with section 12 and formulate an offer of just and equitable compensation for each person, who would be affected if the property were expropriated.",
+   "source_id": "exprop-act",
+   "ref": "section 5(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s6-1",
+   "section": "6(1)",
+   "heading": "Consultation with municipality during investigation",
+   "role": "condition",
+   "quote": "When considering whether to expropriate land, an expropriating authority must, if not already established, make a written request to the municipal manager of the municipality where the land is situated to explain how the contemplated expropriation would affect municipal planning.",
+   "source_id": "exprop-act",
+   "ref": "section 6(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-1",
+   "section": "7(1)",
+   "heading": "Notice of intention to expropriate",
+   "role": "condition",
+   "quote": "If an expropriating authority intends to expropriate property, it must— (a) serve a notice of intention to expropriate on the owner, mortgagee and holder of a right known to it at the time; and (b) publish the notice of intention to expropriate under section 22(2).",
+   "source_id": "exprop-act",
+   "ref": "section 7(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-2h",
+   "section": "7(2)(h)(i)–(ii)",
+   "heading": "Notice of intention to expropriate",
+   "role": "safeguard",
+   "quote": "an invitation to any person who may be affected by the intended expropriation to lodge with the expropriating authority within 30 days after the publication of the said notice— (i) any objections to the intended expropriation; (ii) any submissions relating to the intended expropriation;",
+   "source_id": "exprop-act",
+   "ref": "section 7(2)(h)(i)–(ii)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-2k",
+   "section": "7(2)(k)",
+   "heading": "Notice of intention to expropriate",
+   "role": "condition",
+   "quote": "an offer of compensation which the expropriating authority considers just and equitable and an explanation of how the amount was arrived at with reference to supporting information;",
+   "source_id": "exprop-act",
+   "ref": "section 7(2)(k)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-5",
+   "section": "7(5)",
+   "heading": "Notice of intention to expropriate",
+   "role": "condition",
+   "quote": "The expropriating authority must consider the statements contemplated in subsection (4), as well as any objections or submissions lodged in terms of subsection (2)(h), in deciding whether to proceed with the expropriation of the property.",
+   "source_id": "exprop-act",
+   "ref": "section 7(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-6a",
+   "section": "7(6)(a)",
+   "heading": "Notice of intention to expropriate",
+   "role": "condition",
+   "quote": "The expropriating authority may decide to expropriate the property after the compensation, the amount of which and the time and manner of payment of which have been agreed with the owner, mortgagee or holder of a right, or approved or decided by a court, subject to section 19(8).",
+   "source_id": "exprop-act",
+   "ref": "section 7(6)(a)",
+   "label": "Proven"
+  },
+  {
+   "id": "s8-1",
+   "section": "8(1)",
+   "heading": "Notice of expropriation",
+   "role": "condition",
+   "quote": "If the expropriating authority decides to expropriate the property, the expropriating authority must cause a notice of expropriation to be served upon the expropriated owner, mortgagee and expropriated holder of a right in their preferred language.",
+   "source_id": "exprop-act",
+   "ref": "section 8(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s8-3g",
+   "section": "8(3)(g)",
+   "heading": "Notice of expropriation",
+   "role": "condition",
+   "quote": "subject to section 20, the amount of compensation agreed upon or approved or decided by a court under section 19; and",
+   "source_id": "exprop-act",
+   "ref": "section 8(3)(g)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-1",
+   "section": "9(1)",
+   "heading": "Vesting and possession of expropriated property",
+   "role": "power",
+   "quote": "The effect of an expropriation of property is that— (a) subject to paragraphs (c) and (d), the ownership of the property described in the notice of expropriation vests in the expropriating authority or in the person on whose behalf the property was expropriated, as the case may be, on the date of expropriation; (b) all unregistered rights in such property are simultaneously expropriated on the date of expropriation unless— (i) the expropriation of those unregistered rights is expressly excluded in the notice of expropriation; or (ii) those rights, including permits or permissions, were granted or exist in terms of the provisions of the Mineral and Petroleum Resources Development Act, 2002 (Act No. 28 of 2002); (c) in the case of a right to use property temporarily, the expropriating authority or the person on whose behalf the property was expropriated may as from the date of expropriation exercise that right for its duration; (d) with the exception of a mortgage, the property remains subject to all registered rights in favour of third parties, with which the property was burdened prior to expropriation, unless or until such registered rights are expropriated from the holder of a right; and (e) the date of expropriation may not be before the date of service of the notice of expropriation.",
+   "source_id": "exprop-act",
+   "ref": "section 9(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s10-1",
+   "section": "10(1)",
+   "heading": "Verification of unregistered rights in expropriated property",
+   "role": "safeguard",
+   "quote": "If, after the date of expropriation, a person claims to have held an unregistered right in the expropriated property, for which that person has not been compensated, and was not served with a notice of expropriation, the expropriating authority must request that person to deliver to the expropriating authority, in the manner prescribed in the notice within 30 days of receipt and subject to section 23— (a) evidence of that person’s unregistered right in the expropriated property; or (b) a copy of any written instrument evidencing or giving effect to that person’s unregistered right, if such instrument is in the person’s possession or under the person’s control, or any other evidence to substantiate the person’s claim.",
+   "source_id": "exprop-act",
+   "ref": "section 10(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s11-1",
+   "section": "11(1)",
+   "heading": "Consequences of expropriation of unregistered rights and duties of expropriating authority",
+   "role": "safeguard",
+   "quote": "A person who becomes an expropriated holder of a right by the operation of section 9(1)(b), subject to section 10 and this section, is entitled to compensation.",
+   "source_id": "exprop-act",
+   "ref": "section 11(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s12-1",
+   "section": "12(1)",
+   "heading": "Determination of compensation",
+   "role": "condition",
+   "quote": "The amount of compensation must be just and equitable reflecting an equitable balance between the public interest, the interests of those affected, including an owner, holder of a right a morgagee, having regard to all relevant circumstances, including— (a) the current use of the property; (b) the history of the acquisition and use of the property; (c) the market value of the property; (d) the extent of direct state investment and subsidy in the acquisition and beneficial capital improvement of the property; and (e) the purpose of the expropriation.",
+   "source_id": "exprop-act",
+   "ref": "section 12(1)",
+   "label": "Proven",
+   "note": "The Gazette prints \"a morgagee\"."
+  },
+  {
+   "id": "s12-2",
+   "section": "12(2)",
+   "heading": "Determination of compensation",
+   "role": "condition",
+   "quote": "In determining the amount of compensation to be paid in terms of this Act, the expropriating authority must not, unless there are special circumstances in which it would be just and equitable to do so, take account of— (a) the fact that the property has been taken without the consent of the owner or holder of a right; (b) the special suitability or usefulness of the property for the purpose for which it is required by the expropriating authority, if it is unlikely that the property would have been purchased for that purpose in the open market; (c) any enhancement in the value of the property, if such enhancement is a consequence of the use of the property in a manner which is unlawful; (d) improvements made to the property in question after the date on which the notice of expropriation was served upon the expropriated owner or expropriated holder, as the case may be, except where the improvements were agreed to in advance by the expropriating authority or where they were undertaken in pursuance of obligations entered into before the date of expropriation; (e) anything done with the object of obtaining compensation therefor; and (f) any enhancement or depreciation, before or after the date of service of the notice of expropriation, in the value of the property in question, which can be directly attributed to the purpose in connection with which the property was expropriated.",
+   "source_id": "exprop-act",
+   "ref": "section 12(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s12-3",
+   "section": "12(3)",
+   "heading": "Determination of compensation: nil compensation",
+   "role": "power",
+   "quote": "It may be just and equitable for nil compensation to be paid where land is expropriated in the public interest, having regard to all relevant circumstances, including but not limited to— (a) where the land is not being used and the owner’s main purpose is not to develop the land or use it to generate income, but to benefit from appreciation of its market value; (b) where an organ of state holds land that it is not using for its core functions and is not reasonably likely to require the land for its future activities in that regard, and the organ of state acquired the land for no consideration; (c) notwithstanding registration of ownership in terms of the Deeds Registries Act, 1937 (Act No. 47 of 1937), where an owner has abandoned the land by failing to exercise control over it despite being reasonably capable of doing so; (d) where the market value of the land is equivalent to, or less than, the present value of direct state investment or subsidy in the acquisition and beneficial capital improvement of the land.",
+   "source_id": "exprop-act",
+   "ref": "section 12(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s12-4",
+   "section": "12(4)",
+   "heading": "Determination of compensation: labour tenants",
+   "role": "power",
+   "quote": "When a court or arbitrator determines the amount of compensation in terms of section 23 of the Land Reform (Labour Tenants) Act, 1996 (Act No. 3 of 1996), it may be just and equitable for nil compensation to be paid, having regard to all relevant circumstances.",
+   "source_id": "exprop-act",
+   "ref": "section 12(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s12-5",
+   "section": "12(5)",
+   "heading": "Determination of compensation",
+   "role": "condition",
+   "quote": "If the property is land, the expropriating authority must consider the amount of outstanding municipal property rates, taxes, levies and charges relating to the property when making an offer of just and equitable compensation.",
+   "source_id": "exprop-act",
+   "ref": "section 12(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s13",
+   "section": "13",
+   "heading": "Interest on compensation",
+   "role": "safeguard",
+   "quote": "Interest, at the rate determined from time to time in terms of section 80(1)(b) of the Public Finance Management Act, 1999 (Act No. 1 of 1999), from the date the expropriating authority, or the person on whose behalf the property was expropriated, takes possession of the expropriated property, accrues on any outstanding portion of the amount of compensation payable in accordance with section 12 and becomes payable in the manner contemplated in section 15",
+   "source_id": "exprop-act",
+   "ref": "section 13",
+   "label": "Proven",
+   "note": "The opening part of the section is quoted; the section continues with provisos (a) and (b)."
+  },
+  {
+   "id": "s14-1",
+   "section": "14(1)",
+   "heading": "Requests for particulars",
+   "role": "safeguard",
+   "quote": "The owner, mortgagee and holder of a right may request the expropriating authority, in writing, to provide reasonable particulars about the offer of compensation and particulars so requested must be furnished within 20 days of such request.",
+   "source_id": "exprop-act",
+   "ref": "section 14(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s14-2",
+   "section": "14(2)",
+   "heading": "Requests for particulars",
+   "role": "safeguard",
+   "quote": "If the expropriating authority fails to provide the requested particulars, the person making such a request in terms of subsection (1) may, on notice, apply to a court for an order directing the expropriating authority to comply with subsection (1) and the court may make such an order.",
+   "source_id": "exprop-act",
+   "ref": "section 14(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s15-1",
+   "section": "15(1)",
+   "heading": "Payment of compensation",
+   "role": "safeguard",
+   "quote": "Subject to sections 16, 17 and 18, an expropriated owner or expropriated holder of a right is entitled to payment of compensation on the date and in the manner as agreed to by the parties or as decided or approved by a court in terms of section 19.",
+   "source_id": "exprop-act",
+   "ref": "section 15(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s16-1",
+   "section": "16(1)",
+   "heading": "Property subject to mortgage or deed of sale",
+   "role": "condition",
+   "quote": "If property expropriated in terms of this Act was, immediately prior to the date of expropriation, encumbered by a registered mortgage or subject to a deed of sale, the expropriating authority may not pay out any portion of the compensation money except to such person and on such terms as may have been agreed upon between the expropriated owner or expropriated holder of a right and the mortgagee or buyer concerned, as the case may be, after the claimant has notified the expropriating authority of the agreement.",
+   "source_id": "exprop-act",
+   "ref": "section 16(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s17-1",
+   "section": "17(1)",
+   "heading": "Payment of municipal property rates, taxes and other charges out of compensation money",
+   "role": "condition",
+   "quote": "The expropriating authority must pay outstanding municipal rates, taxes, levies and other charges out of the compensation money.",
+   "source_id": "exprop-act",
+   "ref": "section 17(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s18-1",
+   "section": "18(1)",
+   "heading": "Deposit of compensation money with Master",
+   "role": "condition",
+   "quote": "The expropriating authority must deposit the amount of compensation payable in terms of this Act with the Master after which the expropriating authority ceases to be liable in respect of that amount— (a) if a property expropriated under this Act was left in terms of a will or testament to an undetermined beneficiary or beneficiaries; (b) if compensation is payable in terms of this Act to a person whose address is not readily ascertainable or who, unless otherwise agreed, fails to supply the prescribed information and documentation for electronic payment within 20 days of being given written notice to do so; or (c) if compensation is payable and the expropriating authority, after reasonable endeavours, is unable to determine to whom it must be paid.",
+   "source_id": "exprop-act",
+   "ref": "section 18(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-1",
+   "section": "19(1)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "If the expropriating authority and a disputing party do not agree on the amount, time and manner of payment of compensation, they may attempt to settle the dispute by mediation, which must be initiated and finalised without undue delay by either party.",
+   "source_id": "exprop-act",
+   "ref": "section 19(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-2",
+   "section": "19(2)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "If the expropriating authority and disputing party do not settle the dispute by consensus or mediation, either party may, within 180 days of the date of the notice of expropriation, institute proceedings in a competent court for the court to decide or approve the amount, time and manner of payment of just and equitable compensation.",
+   "source_id": "exprop-act",
+   "ref": "section 19(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-3",
+   "section": "19(3)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "The disputing party may, instead of instituting such proceedings himself or herself, within 90 days of the date of the notice of expropriation request the expropriating authority, in writing, to institute such proceedings and the expropriating authority must institute such proceedings within 180 days of receiving such request.",
+   "source_id": "exprop-act",
+   "ref": "section 19(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-4",
+   "section": "19(4)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "A court may extend the time periods in subsections (2) and (3) on good cause shown and if the interests of justice so require.",
+   "source_id": "exprop-act",
+   "ref": "section 19(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-5",
+   "section": "19(5)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "The onus or burden of proof is not affected by whether it is the expropriating authority or the disputing party which institutes the proceedings referred to in this section.",
+   "source_id": "exprop-act",
+   "ref": "section 19(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-6",
+   "section": "19(6)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "Subsection (2) does not preclude a person from approaching a court on any matter relating to the application of this Act.",
+   "source_id": "exprop-act",
+   "ref": "section 19(6)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-7",
+   "section": "19(7)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "Where a court finds that a provision of this Act has not been complied with, it may make such order as it considers just and equitable, having regard to all relevant circumstances, including— (a) the nature and extent of the interest of the person who has challenged the conduct in question; (b) the materiality of the non-compliance; (c) the stage which has been reached in the expropriation process; and (d) the interests of other persons which may be affected by the relief which is ordered.",
+   "source_id": "exprop-act",
+   "ref": "section 19(7)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-8",
+   "section": "19(8)",
+   "heading": "Mediation and determination by court",
+   "role": "power",
+   "quote": "Despite section 18 of the Superior Courts Act, 2013 (Act No. 10 of 2013), any appeal against the decision of a court on the amount of compensation will not prevent the expropriating authority from expropriating for the amount approved or decided, unless a court grants an interim interdict based on compelling prospects of success of the appeal.",
+   "source_id": "exprop-act",
+   "ref": "section 19(8)",
+   "label": "Proven"
+  },
+  {
+   "id": "s19-9",
+   "section": "19(9)",
+   "heading": "Mediation and determination by court",
+   "role": "safeguard",
+   "quote": "A court may make any order as to costs that it considers just and equitable for proceedings contemplated in subsections (2) and (3).",
+   "source_id": "exprop-act",
+   "ref": "section 19(9)",
+   "label": "Proven"
+  },
+  {
+   "id": "s20-1",
+   "section": "20(1)",
+   "heading": "Urgent expropriation",
+   "role": "power",
+   "quote": "An expropriating authority may, if a property is required on an urgent basis for public purpose or in the public interest, exercise a right to use property temporarily for so long as it is urgently required but for no longer than 12 months.",
+   "source_id": "exprop-act",
+   "ref": "section 20(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s20-2",
+   "section": "20(2)",
+   "heading": "Urgent expropriation",
+   "role": "limit",
+   "quote": "The power referred to in subsection (1) may be exercised only if suitable property held by the national, provincial or local government is not available and under the following circumstances: (a) In the case of a disaster as defined in the Disaster Management Act, 2002 (Act No. 57 of 2002); or (b) where a court grants an order that an expropriating authority is entitled to use the provisions of this section due to— (i) urgent and exceptional circumstances that justify action under sub-section (1); (ii) real and imminent danger to human life or substantial injury or damage to property; or (iii) any other ground which in the view of the court justifies action under subsection (1).",
+   "source_id": "exprop-act",
+   "ref": "section 20(2)",
+   "label": "Proven",
+   "note": "The Gazette prints \"sub-section (1)\" in paragraph (b)(i)."
+  },
+  {
+   "id": "s20-4",
+   "section": "20(4)",
+   "heading": "Urgent expropriation",
+   "role": "safeguard",
+   "quote": "The owner or the holder of a right whose right in property has been taken for temporary use in terms of this section is entitled to just and equitable compensation as calculated, agreed or decided by courts and paid in terms of this Act.",
+   "source_id": "exprop-act",
+   "ref": "section 20(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s21-1a",
+   "section": "21(1)(a)",
+   "heading": "Withdrawal of expropriation",
+   "role": "power",
+   "quote": "Notwithstanding anything to the contrary contained in any law, the expropriating authority may withdraw any expropriation from a date mentioned in a notice of withdrawal, if the withdrawal of that expropriation is in the public interest, or the reason for which the property was expropriated is no longer applicable.",
+   "source_id": "exprop-act",
+   "ref": "section 21(1)(a)",
+   "label": "Proven"
+  },
+  {
+   "id": "s22-1",
+   "section": "22(1)",
+   "heading": "Service and publication of documents and language used therein",
+   "role": "condition",
+   "quote": "Whenever a notice in terms of sections 7(1), 8(1),11(2) or 17(3)(a) or a notice of withdrawal in terms of section 21(1)(b) is required to be served in terms of this Act, the original or a certified copy thereof must— (a) be delivered or tendered to the addressee personally at his or her residential address, place of work, place of business or at such address or place as the expropriating authority and the addressee may, in writing, agree upon; (b) be posted by pre-paid registered post to the postal address of the addressee and delivered electronically to the electronic mail addess of the addressee; (c) be published in the manner contemplated in subsection (2)— (i) if the whereabouts of the person concerned are unknown to the expropriating authority and is not readily ascertainable, after taking reasonable steps; or (ii) if the identity of an heir or legatee, whose interest has passed or will pass to another person on the fulfilment of a condition, is unknown to the expropriating authority; or (d) if none of the modes of service set out in paragraphs (a) to (c) is practicable under the circumstances, be served in accordance with such directions as the court, on application, may direct.",
+   "source_id": "exprop-act",
+   "ref": "section 22(1)",
+   "label": "Proven",
+   "note": "The Gazette prints \"8(1),11(2)\" without a space and \"addess\"."
+  },
+  {
+   "id": "s23-1",
+   "section": "23(1)",
+   "heading": "Extension of time",
+   "role": "safeguard",
+   "quote": "An expropriating authority may extend any period, which is applicable to persons mentioned in paragraphs (a) and (b), in terms of this Act on written request and good cause shown: (a) The relevant owner or holder of a right or other interested or affected person for a further period or periods as may be reasonable in the circumstances. (b) by another organ of state or functionary for a further period or periods as may be reasonable in the circumstances, but not more than double the original period.",
+   "source_id": "exprop-act",
+   "ref": "section 23(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s24-1",
+   "section": "24(1)",
+   "heading": "Expropriation register",
+   "role": "safeguard",
+   "quote": "The Director-General must ensure that a register of all expropriations that are intended, effected and withdrawn, and of decisions not to proceed with a contemplated expropriation by all expropriating authorities, is opened, maintained and accessible to the public.",
+   "source_id": "exprop-act",
+   "ref": "section 24(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s25-1",
+   "section": "25(1)",
+   "heading": "Offences and fines",
+   "role": "power",
+   "quote": "An owner or holder of a right commits a breach of this Act if that person fails to— (a) comply with a directive by the expropriating authority in terms of section 7(2)(j); or (b) deliver to the expropriating authority a statement contemplated in section 7(4)(b).",
+   "source_id": "exprop-act",
+   "ref": "section 25(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s25-2",
+   "section": "25(2)",
+   "heading": "Offences and fines",
+   "role": "power",
+   "quote": "A civil court may impose a civil penalty up to a maximum prescribed amount, in favour of the National Revenue Fund, on a person referred to in subsection (1), upon application by the expropriating authority brought on notice to the affected person.",
+   "source_id": "exprop-act",
+   "ref": "section 25(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s26-1",
+   "section": "26(1)",
+   "heading": "Regulations",
+   "role": "power",
+   "quote": "The Minister may, by notice in the Gazette, make regulations regarding— (a) any matter that may or must be prescribed in terms of this Act for its proper implementation, including administrative and procedural matters; (b) any ancillary or incidental administrative or procedural matter that may be necessary for the proper implementation or administration of this Act; (c) any notice or document required in terms of this Act; and (d) any maximum civil penalty as contemplated in section 25(2).",
+   "source_id": "exprop-act",
+   "ref": "section 26(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s27-1",
+   "section": "27(1)",
+   "heading": "Regulations, legal documents and steps valid under certain circumstances",
+   "role": "power",
+   "quote": "A regulation or notice, or an authorisation, document, made or issued in terms of this Act— (a) but which does not comply with any procedural requirement of this Act, is nevertheless valid if the non-compliance is not material and does not prejudice any person; and (b) may be amended or replaced without following a procedural requirement of this Act if— (i) the purpose is to correct an error; and (ii) the correction does not change the rights or interests duties of any person materially.",
+   "source_id": "exprop-act",
+   "ref": "section 27(1)",
+   "label": "Proven",
+   "note": "The Gazette prints \"rights or interests duties\"."
+  },
+  {
+   "id": "s28-2",
+   "section": "28(2)",
+   "heading": "Interpretation of other laws dealing with expropriation",
+   "role": "power",
+   "quote": "In the event of a conflict between this Act and any other law contemplated in subsection (1) in relation to matters dealt with in this Act, this Act prevails.",
+   "source_id": "exprop-act",
+   "ref": "section 28(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s29",
+   "section": "29",
+   "heading": "Repeal",
+   "role": "power",
+   "quote": "The Expropriation Act, 1975 (Act No. 63 of 1975), is hereby repealed.",
+   "source_id": "exprop-act",
+   "ref": "section 29",
+   "label": "Proven"
+  },
+  {
+   "id": "s30-1",
+   "section": "30(1)",
+   "heading": "Transitional arrangements and savings",
+   "role": "limit",
+   "quote": "This Act does not apply to any expropriation initiated through delivery of a notice of expropriation prior to the date of commencement of this Act or to any consequences of any expropriation initiated prior to the date of commencement of this Act.",
+   "source_id": "exprop-act",
+   "ref": "section 30(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s31-1",
+   "section": "31(1)",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "This Act is called the Expropriation Act, 2024, and comes into operation on a date determined by the President by proclamation in the Gazette.",
+   "source_id": "exprop-act",
+   "ref": "section 31(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s31-2",
+   "section": "31(2)",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "Different dates may be determined in respect of different provisions of this Act.",
+   "source_id": "exprop-act",
+   "ref": "section 31(2)",
+   "label": "Proven"
+  }
+ ],
+ "assurances": [
+  {
+   "id": "a1",
+   "speaker": "The Presidency",
+   "date": "2025-01-23",
+   "quote": "In terms of this law, an expropriating authority may not expropriate property arbitrarily or for a purpose other than a public purpose or in the public interest. Expropriation may not be exercised unless the expropriating authority has without success attempted to reach an agreement with the owner or holder of a right in property for the acquisition thereof on reasonable terms.",
+   "source_id": "exprop-pres-2025-01-23",
+   "ref": "statement of 2025-01-23",
+   "label": "Proven"
+  },
+  {
+   "id": "a2",
+   "speaker": "The Presidency",
+   "date": "2025-01-23",
+   "quote": "An expropriating authority is therefore obliged to enter into negotiations with the owner of a property required for such purposes. An expropriating authority must also attempt to reach an agreement on the acquisition of the property before resorting to expropriation - except in circumstances where the right to use property temporarily is taken on an urgent basis in terms of a provision in the legislation",
+   "source_id": "exprop-pres-2025-01-23",
+   "ref": "statement of 2025-01-23",
+   "label": "Proven",
+   "note": "The published statement has no closing full stop on this sentence."
+  },
+  {
+   "id": "a3",
+   "speaker": "The Presidency",
+   "date": "2025-01-23",
+   "quote": "The law provides for disputes to be referred for mediation or to appropriate courts.",
+   "source_id": "exprop-pres-2025-01-23",
+   "ref": "statement of 2025-01-23",
+   "label": "Proven"
+  },
+  {
+   "id": "a4",
+   "speaker": "The Presidency",
+   "date": "2025-02-03",
+   "quote": "The South African government has not confiscated any land. The recently adopted Expropriation Act is not a confiscation instrument, but a constitutionally mandated legal process that ensures public access to land in an equitable and just manner as guided by the constitution.",
+   "source_id": "exprop-pres-2025-02-03",
+   "ref": "statement of 2025-02-03",
+   "label": "Proven"
+  },
+  {
+   "id": "a5",
+   "speaker": "The Presidency",
+   "date": "2025-02-03",
+   "quote": "South Africa, like the United States of America and other countries, has always had expropriation laws that balance the need for public usage of land and the protection of rights of property owners.",
+   "source_id": "exprop-pres-2025-02-03",
+   "ref": "statement of 2025-02-03",
+   "label": "Proven"
+  },
+  {
+   "id": "a6",
+   "speaker": "Mr Supra Mahumapelo, Chairperson of the Portfolio Committee on International Relations and Cooperation",
+   "date": "2026-10-19",
+   "quote": "The claim that the Expropriation Act of 2024 allows arbitrary seizure of land without compensation or judicial oversight is false. Section 25 of the Constitution and the Act itself require just and equitable compensation and court adjudication.",
+   "source_id": "exprop-parl-2026-10-19",
+   "ref": "statement of 2026-10-19",
+   "label": "Proven"
+  },
+  {
+   "id": "a7",
+   "speaker": "The President of the Republic, written reply NW7011",
+   "date": "2025-12-19",
+   "quote": "Until such time as it is repealed, the Expropriation Act 63 of 1975 remains applicable and would govern instances where expropriation is required.",
+   "source_id": "exprop-nw7011",
+   "ref": "Reply to NW7011",
+   "label": "Proven"
+  },
+  {
+   "id": "a8",
+   "speaker": "Minister of Public Works and Infrastructure, written reply CW18",
+   "date": "2026-02-26",
+   "quote": "However, it is important to note that the Expropriation Act is currently the subject of multiple constitutional legal challenge by various applicants, specifically in relation to its passing, implementation and the circumstances under which it may be applied. Until such time as all litigation has been finalised, any response would be speculation.",
+   "source_id": "exprop-cw18",
+   "ref": "Reply to CW18",
+   "label": "Proven"
+  }
+ ],
+ "pairs": [
+  {
+   "id": "p1",
+   "title": "Nil compensation",
+   "clause_ids": [
+    "s12-3",
+    "s12-1",
+    "s12-4"
+   ],
+   "assurance_ids": [
+    "a4",
+    "a6"
+   ],
+   "power_granted": {
+    "summary": "Nil compensation may be just and equitable where land is expropriated in the public interest. The circumstances listed are \"including but not limited to\" paragraphs (a) to (d).",
+    "limits": [
+     "may",
+     "just and equitable",
+     "where land is expropriated in the public interest",
+     "having regard to all relevant circumstances"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed.\"",
+     "label": "Proven",
+     "source_id": "exprop-page",
+     "ref": "Commencement field"
+    },
+    {
+     "fact": "A nil-compensation expropriation under the Expropriation Act 13 of 2024.",
+     "label": "Not established",
+     "note": "No record of such an expropriation was located. The Act has not been brought into operation."
+    }
+   ],
+   "comparison": {
+    "clause_states": "Nil compensation may be just and equitable, having regard to all relevant circumstances, including but not limited to the four listed paragraphs.",
+    "assurance_states": "The Act is not a confiscation instrument, and the claim that it allows arbitrary seizure of land without compensation or judicial oversight is false.",
+    "difference_recorded": "The assurances address confiscation, arbitrariness and judicial oversight. They do not say that nil compensation is unavailable. Section 12(3) says nil compensation may be just and equitable.",
+    "label": "Disputed",
+    "claim": "That nil compensation is permitted despite the assurances"
+   }
+  },
+  {
+   "id": "p2",
+   "title": "Limits on the power to expropriate and prior negotiation",
+   "clause_ids": [
+    "s2-1",
+    "s2-2",
+    "s3-1",
+    "s20-1",
+    "s20-2"
+   ],
+   "assurance_ids": [
+    "a1",
+    "a2",
+    "a5"
+   ],
+   "power_granted": {
+    "summary": "The Minister may expropriate property for a public purpose or in the public interest. On an urgent basis an authority may take a right to use property temporarily for no longer than 12 months.",
+    "limits": [
+     "arbitrarily or for a purpose other than a public purpose or in the public interest",
+     "Subject to section 20",
+     "has without success attempted to reach an agreement",
+     "may be exercised only if suitable property held by the national, provincial or local government is not available"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed.\"",
+     "label": "Proven",
+     "source_id": "exprop-page",
+     "ref": "Commencement field"
+    },
+    {
+     "fact": "The Expropriation Act 63 of 1975 remains applicable until repealed, according to the President.",
+     "label": "Proven",
+     "source_id": "exprop-nw7011",
+     "ref": "Reply to NW7011"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Notice, vesting and determination of compensation",
+   "clause_ids": [
+    "s7-1",
+    "s7-6a",
+    "s8-1",
+    "s8-3g",
+    "s9-1",
+    "s19-1",
+    "s19-2",
+    "s19-3",
+    "s19-6",
+    "s19-8"
+   ],
+   "assurance_ids": [
+    "a3",
+    "a6",
+    "a8"
+   ],
+   "power_granted": {
+    "summary": "Ownership vests on the date of expropriation. Disputes on compensation may go to mediation or a court. An appeal on the amount does not prevent expropriation for the amount approved or decided unless a court grants an interim interdict.",
+    "limits": [
+     "within 180 days of the date of the notice of expropriation",
+     "within 90 days",
+     "does not preclude a person from approaching a court on any matter relating to the application of this Act",
+     "unless a court grants an interim interdict based on compelling prospects of success of the appeal"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed.\"",
+     "label": "Proven",
+     "source_id": "exprop-page",
+     "ref": "Commencement field"
+    },
+    {
+     "fact": "The President states that constitutional challenges in the Western Cape High Court specifically challenge sections 19(2), (3) and (4).",
+     "label": "Proven",
+     "source_id": "exprop-nw7011",
+     "ref": "Reply to NW7011",
+     "quote": "The implementation of the Expropriation Act 13 of 2024 is the subject of Constitutional challenges in the Western Cape High Court, which specifically challenge Sections 19(2), (3) and (4) of the Act."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Repeal of the 1975 Act and commencement",
+   "clause_ids": [
+    "s29",
+    "s30-1",
+    "s31-1",
+    "s31-2"
+   ],
+   "assurance_ids": [
+    "a7"
+   ],
+   "power_granted": {
+    "summary": "The Act repeals the Expropriation Act, 1975 and comes into operation on a date determined by the President by proclamation.",
+    "limits": [
+     "This Act does not apply to any expropriation initiated through delivery of a notice of expropriation prior to the date of commencement of this Act",
+     "Different dates may be determined in respect of different provisions"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "gov.za lists commencement as \"To be proclaimed.\"",
+     "label": "Proven",
+     "source_id": "exprop-page",
+     "ref": "Commencement field"
+    }
+   ]
+  }
+ ],
+ "related_instruments": [],
+ "enforcement": [
+  {
+   "fact": "Legal fees reported by the Minister of Public Works and Infrastructure in the litigation challenging the Act: R1 661 523.90.",
+   "label": "Proven",
+   "source_id": "exprop-pmg41054",
+   "ref": "Reply to NW4678",
+   "quote": "The total amount spent to date on legal fees in relation to the litigation challenging the constitutionality of the Expropriation Act, 2024 (Act 13 of 2024), in the Western Cape High Court is R1 661 523.90."
+  }
+ ],
+ "court_rulings": [
+  {
+   "id": "c1",
+   "court": "High Court of South Africa, Western Cape Division, Cape Town",
+   "parties": "Consolidated applications challenging the Expropriation Act 13 of 2024",
+   "case": "Three consolidated applications",
+   "date": "2025-12-19",
+   "status": "Pending",
+   "outcome": "The President reported that the Act's implementation is the subject of constitutional challenges specifically to sections 19(2), (3) and (4). The Minister of Public Works and Infrastructure reported on 1 October 2026 that three applications were consolidated into one, that the Minister abided by the decision of the Court, and that R1 661 523.90 had been spent on legal fees.",
+   "source_id": "exprop-nw7011",
+   "ref": "Reply to NW7011",
+   "label": "Proven",
+   "note": "No judgment on the merits was located in the sources checked on 28 December 2026. Press reports name the DA, AfriForum, the Institute of Race Relations and Vaderlandstigting as applicants.",
+   "also": [
+    {
+     "source_id": "exprop-pmg41054",
+     "ref": "Reply to NW4678"
+    },
+    {
+     "source_id": "exprop-iol-aug",
+     "ref": "Report of 3 August 2026"
+    },
+    {
+     "source_id": "iol-exprop",
+     "ref": "Report of 22 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "court": "High Court of South Africa, Western Cape Division, Cape Town",
+   "parties": "AfriForum NPC and IRR Legal NPC v President of the Republic of South Africa and five others",
+   "case": "2025-156411",
+   "date": "2026-06-15",
+   "status": "Pending",
+   "outcome": "AfriForum's heads of argument, filed by the Registrar on 15 June 2026, challenge sections 12(3), 12(4) and 19(8), the sequencing provisions in sections 7(6)(a), 8(3)(g), 19(2) and 19(3), and section 19(7). AfriForum stated on 7 August 2026 that the hearing was postponed to a later date.",
+   "source_id": "exprop-hoa",
+   "ref": "Index to heads of argument",
+   "label": "Established",
+   "note": "The applicants' contentions are their own. The filing is published by an applicant.",
+   "also": [
+    {
+     "source_id": "exprop-afri",
+     "ref": "Statement of 7 August 2026"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "court": "High Court of South Africa, Western Cape Division, Cape Town",
+   "parties": "Liberty Fighters Network interlocutory applications in the Expropriation Act litigation",
+   "case": "Interlocutory applications",
+   "date": "2026-10-01",
+   "status": "Decided",
+   "outcome": "The Minister of Public Works and Infrastructure reported that successive interlocutory applications seeking to set aside the Minister's explanatory affidavits were dismissed with punitive costs.",
+   "source_id": "exprop-pmg41054",
+   "ref": "Reply to NW4678",
+   "label": "Established",
+   "note": "Recorded from the Minister's written reply. The court order itself was not located."
+  }
+ ],
+ "discrepancies": [],
+ "cross_links": [
+  {
+   "site": "politicianwatch",
+   "reason": "Profiles of the office-bearers who made the statements quoted here."
+  }
+ ]
+}

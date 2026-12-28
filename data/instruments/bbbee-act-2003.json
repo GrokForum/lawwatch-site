@@ -1,0 +1,1433 @@
+{
+ "schema": "lawwatch.instrument/v1",
+ "as_of": "2026-12-28",
+ "id": "bbbee-act-2003",
+ "title": "Broad-Based Black Economic Empowerment Act",
+ "number": "53 of 2003",
+ "gazette": "25899",
+ "gazette_date": "2004-01-09",
+ "assent": "2004-01-07",
+ "act_source_id": "bbbee-act",
+ "page_source_id": "bbbee-page",
+ "topic": "Classification and economic participation",
+ "summary": "Establishes a legislative framework for the promotion of black economic empowerment and empowers the Minister to issue codes of good practice.",
+ "checked": "2026-12-28",
+ "commencement": {
+  "state": "In operation",
+  "status_as_published": "21 April 2004 (Gazette 26285 of 21 April 2003)",
+  "source_id": "bbbee-page",
+  "ref": "Commencement field",
+  "rule_section": "15",
+  "rule_quote": "This Act is called the Broad-Based Black Economic Empowerment Act, 2003, and comes into operation on a date to be determined by the President by proclamation in the Gazette.",
+  "rule_source_id": "bbbee-act",
+  "label": "Proven",
+  "note": "gov.za cites Gazette 26285 of 21 April 2003, a date before the Act was assented to. That proclamation was not located."
+ },
+ "clauses": [
+  {
+   "id": "s1-black-people",
+   "section": "1 (black people)",
+   "heading": "Definition of black people",
+   "role": "definition",
+   "quote": "‘black people’ is a generic term which means Africans, Coloureds and Indians— (a) who are citizens of the Republic of South Africa by birth or descent; or (b) who became citizens of the Republic of South Africa by naturalisation— (i) before 27 April 1994; or (ii) on or after 27 April 1994 and who would have been entitled to acquire citizenship by naturalisation prior to that date;",
+   "source_id": "bbbee-amend",
+   "ref": "section 1 (black people) as amended or inserted by section 1 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s1-broad-based-black-economic-empowerment",
+   "section": "1 (broad-based black economic empowerment)",
+   "heading": "Definition of broad-based black economic empowerment",
+   "role": "definition",
+   "quote": "‘broad-based black economic empowerment’ means the viable economic empowerment of all black people [including], in particular women, workers, youth, people with disabilities and people living in rural areas, through diverse but integrated socio-economic strategies that include, but are not limited to— (a) increasing the number of black people that manage, own and control enterprises and productive assets; (b) facilitating ownership and management of enterprises and productive assets by communities, workers, co-operatives and other collective enterprises; (c) human resource and skills development; (d) achieving equitable representation in all occupational categories and levels in the workforce; (e) preferential procurement from enterprises that are owned or managed by black people;",
+   "source_id": "bbbee-amend",
+   "ref": "section 1 (broad-based black economic empowerment) as amended or inserted by section 1 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment."
+  },
+  {
+   "id": "s1-fronting-practice",
+   "section": "1 (fronting practice)",
+   "heading": "Definition of fronting practice",
+   "role": "definition",
+   "quote": "‘fronting practice’ means a transaction, arrangement or other act or conduct that directly or indirectly undermines or frustrates the achievement of the objectives of this Act or the implementation of any of the provisions of this Act, including but not limited to practices in connection with a B-BBEE initiative— (a) in terms of which black persons who are appointed to an enterprise are discouraged or inhibited from substantially participating in the core activities of that enterprise; (b) in terms of which the economic benefits received as a result of the broad-based black economic empowerment status of an enterprise do not flow to black people in the ratio specified in the relevant legal documentation; (c) involving the conclusion of a legal relationship with a black person for the purpose of that enterprise achieving a certain level of broad-based black economic empowerment compliance without granting that black person the economic benefits that would reasonably be expected to be associated with the status or position held by that black person; or (d) involving the conclusion of an agreement with another enterprise in order to achieve or enhance broad-based black economic empowerment status in circumstances in which— (i) there are significant limitations, whether implicit or explicit, on the identity of suppliers, service providers, clients or customers; (ii) the maintenance of business operations is reasonably considered to be improbable, having regard to the resources available; (iii) the terms and conditions were not negotiated at arm’s length and on a fair and reasonable basis;",
+   "source_id": "bbbee-amend",
+   "ref": "section 1 (fronting practice) as amended or inserted by section 1 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s1-knowingly",
+   "section": "1 (knowingly)",
+   "heading": "Definition of knowing, knowingly or knows",
+   "role": "definition",
+   "quote": "‘knowing’, ‘knowingly’ or ‘knows’, when used with respect to a person, and in relation to a particular matter, means that the person either— (a) had actual knowledge of that matter; or (b) was in a position in which the person reasonably ought to have— (i) had actual knowledge; (ii) investigated the matter to an extent that would have provided the person with actual knowledge; or (iii) taken other measures which, if taken, would reasonably be expected to have provided the person with actual knowledge of the matter;",
+   "source_id": "bbbee-amend",
+   "ref": "section 1 (knowingly) as amended or inserted by section 1 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s2-a-b",
+   "section": "2(a)–(b)",
+   "heading": "Objectives of Act",
+   "role": "purpose",
+   "quote": "The objectives of this Act are to facilitate broad-based black economic empowerment by— (a) promoting economic transformation in order to enable meaningful participation of black people in the economy; (b) achieving a substantial change in the racial composition of ownership and management structures and in the skilled occupations of existing and new enterprises;",
+   "source_id": "bbbee-act",
+   "ref": "section 2(a)–(b)",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of section 2 are quoted."
+  },
+  {
+   "id": "s2-h",
+   "section": "2(h)",
+   "heading": "Objectives of Act",
+   "role": "purpose",
+   "quote": "increasing effective economic participation and black owned and managed enterprises, including small, medium and micro enterprises and co-operatives and enhancing their access to financial and non-financial support.",
+   "source_id": "bbbee-amend",
+   "ref": "section 2(h) as amended or inserted by section 2 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s3-1",
+   "section": "3(1)",
+   "heading": "Interpretation of Act",
+   "role": "limit",
+   "quote": "Any person applying this Act must interpret its provisions so as— (a) to give effect to its objectives; and (b) to comply with the Constitution.",
+   "source_id": "bbbee-act",
+   "ref": "section 3(1)",
+   "label": "Proven",
+   "note": "Original 2003 text. Act 46 of 2013 substituted paragraph (a) with \"to give effect to its objectives and purposes; and\"."
+  },
+  {
+   "id": "s3-2",
+   "section": "3(2)",
+   "heading": "Interpretation of Act",
+   "role": "power",
+   "quote": "In the event of any conflict between this Act and any other law in force immediately prior to the date of commencement of the Broad-Based Black Economic Empowerment Amendment Act, 2013, this Act prevails if the conflict specifically relates to a matter dealt with in this Act.",
+   "source_id": "bbbee-amend",
+   "ref": "section 3(2) as amended or inserted by section 3 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s4",
+   "section": "4",
+   "heading": "Establishment of Black Economic Empowerment Advisory Council",
+   "role": "power",
+   "quote": "The Black Economic Empowerment Advisory Council is hereby established.",
+   "source_id": "bbbee-act",
+   "ref": "section 4",
+   "label": "Proven"
+  },
+  {
+   "id": "s5-a-c",
+   "section": "5(a)–(c)",
+   "heading": "Functions of Council",
+   "role": "condition",
+   "quote": "The Council must— (a) advise government on black economic empowerment; (b) review progress in achieving black economic empowerment; (c) advise on draft codes of good practice which the Minister intends publishing for comment in terms of section 9(5);",
+   "source_id": "bbbee-act",
+   "ref": "section 5(a)–(c)",
+   "label": "Proven",
+   "note": "Paragraphs (a) to (c) of section 5 are quoted."
+  },
+  {
+   "id": "s6-1",
+   "section": "6(1)",
+   "heading": "Composition of Council and appointment of members",
+   "role": "power",
+   "quote": "The Council consists of— (a) the President, who is the chairperson of the Council; (b) the Minister, with the Minister’s Director-General as an alternate; (c) three other Cabinet Ministers, appointed by the President, with their respective Directors-General as alternates; (d) no fewer than 10 and no more than 15 other members appointed by the President.",
+   "source_id": "bbbee-act",
+   "ref": "section 6(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s7-1",
+   "section": "7(1)",
+   "heading": "Constitution and rules of Council",
+   "role": "power",
+   "quote": "The Minister must establish a constitution for the Council.",
+   "source_id": "bbbee-act",
+   "ref": "section 7(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-1",
+   "section": "9(1)",
+   "heading": "Codes of good practice",
+   "role": "power",
+   "quote": "In order to promote the purposes of the Act, the Minister may by notice in the Gazette issue codes of good practice on black economic empowerment that may include— (a) the further interpretation and definition of broad-based black economic empowerment and the interpretation and definition of different categories of black empowerment entities; (b) qualification criteria for preferential purposes for procurement and other economic activities; (c) indicators to measure broad-based black economic empowerment; (d) the weighting to be attached to broad-based black economic empowerment indicators referred to in paragraph (c); (e) guidelines for stakeholders in the relevant sectors of the economy to draw up transformation charters for their sector; and (f) any other matter necessary to achieve the objectives of this Act.",
+   "source_id": "bbbee-act",
+   "ref": "section 9(1)",
+   "label": "Proven",
+   "note": "Original 2003 text. Act 46 of 2013 substituted paragraph (e), quoted next."
+  },
+  {
+   "id": "s9-1-e",
+   "section": "9(1)(e)",
+   "heading": "Codes of good practice",
+   "role": "power",
+   "quote": "guidelines for stakeholders in the relevant sectors of the economy to draw up transformation charters and codes of good practice for their sector; and",
+   "source_id": "bbbee-amend",
+   "ref": "section 9(1)(e) as amended or inserted by section 5 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-2",
+   "section": "9(2)",
+   "heading": "Codes of good practice",
+   "role": "condition",
+   "quote": "A strategy issued by the Minister in terms of section 11 must be taken into account in preparing any code of good practice.",
+   "source_id": "bbbee-act",
+   "ref": "section 9(2)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-3",
+   "section": "9(3)",
+   "heading": "Codes of good practice",
+   "role": "power",
+   "quote": "A code of good practice issued in terms of subsection (1) may specify— (a) targets consistent with the objectives of this Act; and (b) the period within which those targets must be achieved.",
+   "source_id": "bbbee-act",
+   "ref": "section 9(3)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-4",
+   "section": "9(4)",
+   "heading": "Codes of good practice",
+   "role": "power",
+   "quote": "In order to promote the achievement of equality of women, as provided for in section 9(2) of the Constitution, a code of good practice issued in terms of subsection (1) and any targets specified in a code of good practice in terms of subsection (3), may distinguish between black men and black women.",
+   "source_id": "bbbee-act",
+   "ref": "section 9(4)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-5",
+   "section": "9(5)",
+   "heading": "Codes of good practice",
+   "role": "safeguard",
+   "quote": "The Minister must, before issuing, replacing or amending a code of good practice in terms of subsection (1)— (a) publish the draft code of good practice or amendment in the Gazette for public comment; and (b) grant interested persons a period of at least 60 days to comment on the draft code of good practice or amendment, as the case may be.",
+   "source_id": "bbbee-act",
+   "ref": "section 9(5)",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-6",
+   "section": "9(6)",
+   "heading": "Codes of good practice",
+   "role": "power",
+   "quote": "If requested to do so, the Minister may by notice in the Gazette permit organs of state or public entities to specify qualification criteria for procurement and other economic activities which exceed those set by the Minister in terms of subsection (1).",
+   "source_id": "bbbee-amend",
+   "ref": "section 9(6) as amended or inserted by section 5 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s9-7",
+   "section": "9(7)",
+   "heading": "Codes of good practice",
+   "role": "condition",
+   "quote": "A code of good practice remains in effect until amended, replaced or repealed.",
+   "source_id": "bbbee-amend",
+   "ref": "section 9(7) as amended or inserted by section 5 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s10-1",
+   "section": "10(1)",
+   "heading": "Status of codes of good practice",
+   "role": "power",
+   "quote": "Every organ of state and public entity must [take into account and, as far as is reasonably possible,] apply any relevant code of good practice issued in terms of this Act in— (a) determining qualification criteria for the issuing of licences, concessions or other authorisations in respect of economic activity in terms of any law; (b) developing and implementing a preferential procurement policy; (c) determining qualification criteria for the sale of state-owned enterprises; [and] (d) developing criteria for entering into partnerships with the private sector; and (e) determining criteria for the awarding of incentives, grants and investment schemes in support of broad-based black economic empowerment.",
+   "source_id": "bbbee-amend",
+   "ref": "section 10(1) as amended or inserted by section 6 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment."
+  },
+  {
+   "id": "s10-2",
+   "section": "10(2)",
+   "heading": "Status of codes of good practice",
+   "role": "limit",
+   "quote": "The Minister may, after consultation with the relevant organ of state or public entity, exempt the organ of state or public entity from a requirement contained in subsection (1) or allow a deviation therefrom if particular objectively verifiable facts or circumstances applicable to the organ of state or public entity necessitate an exemption or deviation. (b) The Minister must publish the notice of exemption or deviation in the Gazette.",
+   "source_id": "bbbee-amend",
+   "ref": "section 10(2) as amended or inserted by section 6 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of section 10(2)."
+  },
+  {
+   "id": "s10-3",
+   "section": "10(3)",
+   "heading": "Status of codes of good practice",
+   "role": "condition",
+   "quote": "Subject to section 9(6), an enterprise in a sector in respect of which the Minister has issued a sector code of good practice in terms of section 9, may only be measured for compliance with the requirements of broad-based black economic empowerment in accordance with that code.",
+   "source_id": "bbbee-amend",
+   "ref": "section 10(3) as amended or inserted by section 6 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s10-4",
+   "section": "10(4)",
+   "heading": "Status of codes of good practice",
+   "role": "condition",
+   "quote": "Enterprises operating in a sector in respect of which the Minister has issued a sector code of good practice in terms of section 9, must report annually on their compliance with broad-based black economic empowerment to the sector council which may have been established for that sector.",
+   "source_id": "bbbee-amend",
+   "ref": "section 10(4) as amended or inserted by section 6 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s11-1",
+   "section": "11(1)",
+   "heading": "Strategy for broad-based black economic empowerment",
+   "role": "power",
+   "quote": "The Minister— (a) must issue a strategy for broad-based black economic empowerment; (b) may change or replace a strategy issued in terms of this section.",
+   "source_id": "bbbee-act",
+   "ref": "section 11(1)",
+   "label": "Proven"
+  },
+  {
+   "id": "s12",
+   "section": "12",
+   "heading": "Transformation charters",
+   "role": "condition",
+   "quote": "The Minister must publish in the Gazette for general information and promote a transformation charter for a particular sector of the economy, if the Minister is satisfied that the charter— (a) has been developed by major stakeholders in that sector; and (b) advances the objectives of this Act.",
+   "source_id": "bbbee-act",
+   "ref": "section 12",
+   "label": "Proven"
+  },
+  {
+   "id": "s13a",
+   "section": "13A",
+   "heading": "Cancellation of contract or authorisation",
+   "role": "power",
+   "quote": "Any contract or authorisation awarded on account of false information knowingly furnished by or on behalf of an enterprise in respect of its broad-based black economic empowerment status, may be cancelled by the organ of state or public entity without prejudice to any other remedies that the organ of state or public entity may have.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13A as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13b-1",
+   "section": "13B(1)",
+   "heading": "Establishment and status of Broad-Based Black Economic Empowerment Commission",
+   "role": "power",
+   "quote": "The Broad-Based Black Economic Empowerment Commission is hereby established as an entity within the administration of the Department.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13B(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13b-3",
+   "section": "13B(3)",
+   "heading": "Establishment and status of Broad-Based Black Economic Empowerment Commission",
+   "role": "safeguard",
+   "quote": "The Commission— (a) has jurisdiction throughout the Republic; (b) must be impartial and perform its functions without fear, favour or prejudice; and (c) must exercise the functions assigned to it in terms of this Act or any other law— (i) in the most cost-effective and efficient manner; and (ii) in accordance with the values and principles mentioned in section 195 of the Constitution.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13B(3) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13b-4",
+   "section": "13B(4)",
+   "heading": "Establishment and status of Broad-Based Black Economic Empowerment Commission",
+   "role": "power",
+   "quote": "The Minister may issue directives of a general nature, which are consistent with this Act, to the Commission concerning the performance of its functions and the Commission must comply with any such directive.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13B(4) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13c-1",
+   "section": "13C(1)",
+   "heading": "Appointment of Commissioner and Acting Commissioner",
+   "role": "condition",
+   "quote": "The Minister must appoint a person with suitable qualifications and experience to be the Commissioner for a term of not more than five years. (b) When appointing the Commissioner, the Minister must consult the relevant Portfolio Committee of the National Assembly and the relevant Select Committee of the National Council of Provinces.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13C(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of section 13C(1)."
+  },
+  {
+   "id": "s13e-2",
+   "section": "13E(2)",
+   "heading": "Finances of Commission",
+   "role": "safeguard",
+   "quote": "The Auditor-General must audit the Commission’s financial records every year.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13E(2) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13f-1-a-d",
+   "section": "13F(1)(a)–(d)",
+   "heading": "Functions of Commission",
+   "role": "power",
+   "quote": "The functions of the Commission are— (a) to oversee, supervise and promote adherence with this Act in the interest of the public; (b) to strengthen and foster collaboration between the public and private sector in order to promote and safeguard the objectives of broad-based black economic empowerment; (c) to receive complaints relating to broad-based black economic empowerment in accordance with the provisions of this Act; (d) to investigate, either of its own initiative or in response to complaints received, any matter concerning broad-based black economic empowerment;",
+   "source_id": "bbbee-amend",
+   "ref": "section 13F(1)(a)–(d) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Paragraphs (a) to (d) of section 13F(1) are quoted."
+  },
+  {
+   "id": "s13f-1-i",
+   "section": "13F(1)(i)",
+   "heading": "Functions of Commission",
+   "role": "power",
+   "quote": "to exercise such other powers which are not in conflict with this Act as may be conferred on the Commission in writing by the Minister.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13F(1)(i) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13f-2",
+   "section": "13F(2)",
+   "heading": "Functions of Commission",
+   "role": "safeguard",
+   "quote": "A complaint contemplated in subsection (1)(c) and (d) must be— (a) in the prescribed form; and (b) substantiated by evidence justifying an investigation by the Commission.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13F(2) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13g-1",
+   "section": "13G(1)",
+   "heading": "Reporting",
+   "role": "condition",
+   "quote": "All spheres of government, public entities and organs of state must report on their compliance with broad-based black economic empowerment in their audited annual financial statements and annual reports required under the Public Finance Management Act, 1999 (Act No. 1 of 1999).",
+   "source_id": "bbbee-amend",
+   "ref": "section 13G(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13g-2",
+   "section": "13G(2)",
+   "heading": "Reporting",
+   "role": "condition",
+   "quote": "All public companies listed on the Johannesburg Stock Exchange must provide to the Commission, in such manner as may be prescribed, a report on their compliance with broad-based black economic empowerment.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13G(2) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13h-1",
+   "section": "13H(1)",
+   "heading": "Delegation",
+   "role": "power",
+   "quote": "The Commissioner may delegate any power conferred on him or her or any duty assigned to him or her under this Act, to any other person with appropriate knowledge and experience who is appointed to or contracted with the Commission to assist it in the carrying out of its functions.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13H(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13i-1",
+   "section": "13I(1)",
+   "heading": "Specialist committees",
+   "role": "power",
+   "quote": "The Minister may appoint one or more specialist committees to advise the Commission on the management of its resources or the performance of its functions.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13I(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13j-1",
+   "section": "13J(1)",
+   "heading": "Investigations by Commission",
+   "role": "power",
+   "quote": "Subject to the provisions of this Act, the Commission has the power, on its own initiative or on receipt of a complaint in the prescribed form, to investigate any matter arising from the application of the Act, including any B-BBEE initiative or category of B-BBEE initiatives.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13J(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13j-3",
+   "section": "13J(3)",
+   "heading": "Investigations by Commission",
+   "role": "power",
+   "quote": "Without limiting the powers of the Commission, the Commission may make a finding as to whether any B-BBEE initiative involves a fronting practice.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13J(3) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13j-4",
+   "section": "13J(4)",
+   "heading": "Investigations by Commission",
+   "role": "power",
+   "quote": "The Commission may institute proceedings in a court to restrain any breach of this Act, including any fronting practice, or to obtain appropriate remedial relief.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13J(4) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13j-5",
+   "section": "13J(5)",
+   "heading": "Investigations by Commission",
+   "role": "condition",
+   "quote": "If the Commission is of the view that any matter it has investigated may involve the commission of a criminal offence in terms of this Act or any other law, it must refer the matter to the National Prosecuting Authority or an appropriate division of the South African Police Service.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13J(5) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13j-7",
+   "section": "13J(7)",
+   "heading": "Investigations by Commission",
+   "role": "safeguard",
+   "quote": "The Commission may publish any finding or recommendation it has made in respect of any investigation which it had conducted in such manner as it may deem fit. (b) A decision of the Commission to publish any finding or recommendation it has made may not be put into effect— (i) before proceedings for the judicial review of the decision have been completed or were not instituted within the period allowed therefor; (ii) if the Commission has referred the matter to the National Prosecuting Authority or the South African Police Service in terms of subsection (5), and no prosecution has been instituted against the person concerned; (iii) if the person concerned has been prosecuted and acquitted following the investigation of the Commission; or (iv) where the person concerned has been convicted by a court of law, following an investigation of the Commission, before such person has in respect of the conviction exhausted all recognised legal proceedings pertaining to appeal or review.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13J(7) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of section 13J(7)."
+  },
+  {
+   "id": "s13k-1",
+   "section": "13K(1)",
+   "heading": "Summonses",
+   "role": "power",
+   "quote": "At any time during an investigation being conducted by the Commission, the Commission may issue a summons to any person who is believed to be able to furnish any information on the subject of the investigation or to have possession or control of any book, document or other object that has a bearing on that subject—",
+   "source_id": "bbbee-amend",
+   "ref": "section 13K(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "The opening words of section 13K(1) are quoted."
+  },
+  {
+   "id": "s13l-1",
+   "section": "13L(1)",
+   "heading": "Confidential information",
+   "role": "safeguard",
+   "quote": "When submitting information to the Commission, a person may claim that all or part of that information is confidential.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13L(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13n-1",
+   "section": "13N(1)",
+   "heading": "Offences in connection with Commission",
+   "role": "safeguard",
+   "quote": "It is an offence to disclose any confidential information concerning the affairs of any person obtained— (a) in carrying out any function in terms of this Act; or (b) as a result of initiating a complaint with the Commission, or participating in any proceedings in terms of this Act.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13N(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13o-1",
+   "section": "13O(1)",
+   "heading": "Other offences and penalties",
+   "role": "power",
+   "quote": "A person commits an offence if that person knowingly— (a) misrepresents or attempts to misrepresent the broad-based black economic empowerment status of an enterprise; (b) provides false information or misrepresents information to a B-BBEE verification professional in order to secure a particular broad-based black economic empowerment status or any benefit associated with the compliance with this Act; (c) provides false information or misrepresents information relevant to assessing the broad-based black economic empowerment status of an enterprise to any organ of state or public entity; or (d) engages in a fronting practice.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13O(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13o-2",
+   "section": "13O(2)",
+   "heading": "Other offences and penalties",
+   "role": "power",
+   "quote": "A B-BBEE verification professional or any procurement officer or other official of an organ of state or public entity who becomes aware of the commission of, or any attempt to commit, any offence referred to in subsection (1) and fails to report it to an appropriate law enforcement agency, is guilty of an offence.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13O(2) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13o-3",
+   "section": "13O(3)",
+   "heading": "Other offences and penalties",
+   "role": "power",
+   "quote": "Any person convicted of an offence in terms of this Act, is liable— (a) in the case of a contravention of subsection (1), to a fine or to imprisonment for a period not exceeding 10 years or to both a fine and such imprisonment or, if the convicted person is not a natural person, to a fine not exceeding 10 per cent of its annual turnover; or (b) in the case of a contravention of subsection (2) or section 13N, to a fine or to imprisonment for a period not exceeding 12 months or to both a fine and such imprisonment.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13O(3) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13o-6",
+   "section": "13O(6)",
+   "heading": "Other offences and penalties",
+   "role": "power",
+   "quote": "Despite anything to the contrary contained in any other law, a magistrates’ court has jurisdiction to impose any penalty provided for in this Act.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13O(6) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13p-1",
+   "section": "13P(1)",
+   "heading": "Prohibition on business with organs of state following conviction under this Act",
+   "role": "power",
+   "quote": "Any person convicted of an offence in terms of this Act may not, for a period of 10 years from the date of conviction, contract or transact any business with any organ of state or public entity and must for that purpose be entered into the register of tender defaulters which the National Treasury may maintain for that purpose.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13P(1) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s13p-2",
+   "section": "13P(2)",
+   "heading": "Prohibition on business with organs of state following conviction under this Act",
+   "role": "limit",
+   "quote": "Where the convicted person is not a natural person, the court may in its discretion restrict the order contemplated in subsection (1) to only those members, directors or shareholders who contravened the provisions of this Act.",
+   "source_id": "bbbee-amend",
+   "ref": "section 13P(2) as amended or inserted by section 8 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s14-1",
+   "section": "14(1)",
+   "heading": "Regulations, guidelines and practice notes",
+   "role": "power",
+   "quote": "The Minister may make regulations with regard to— (a) any matter that in terms of this Act may or must be prescribed; (b) the lodging of complaints with the Commission; (c) the conducting of investigations by the Commission; (d) the information that any organ of state, public entity or private enterprise is required to provide to the Commission and the form and period of such reporting; (e) requiring all broad-based black economic empowerment transactions above a prescribed threshold to be reported to the Commission; and (f) any ancillary or incidental administrative or procedural matter that it is necessary to prescribe [in order to ensure] for the proper implementation and administration of this Act.",
+   "source_id": "bbbee-amend",
+   "ref": "section 14(1) as amended or inserted by section 9 of Act 46 of 2013",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment."
+  },
+  {
+   "id": "s14-2",
+   "section": "14(2)",
+   "heading": "Regulations, guidelines and practice notes",
+   "role": "power",
+   "quote": "The Minister may by notice in the Gazette issue guidelines and practice notes relating to the interpretation and application of this Act.",
+   "source_id": "bbbee-amend",
+   "ref": "section 14(2) as amended or inserted by section 9 of Act 46 of 2013",
+   "label": "Proven"
+  },
+  {
+   "id": "s15",
+   "section": "15",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "This Act is called the Broad-Based Black Economic Empowerment Act, 2003, and comes into operation on a date to be determined by the President by proclamation in the Gazette.",
+   "source_id": "bbbee-act",
+   "ref": "section 15",
+   "label": "Proven"
+  },
+  {
+   "id": "amend-10-2",
+   "section": "Act 46 of 2013 s 10(2)–(3)",
+   "heading": "Short title and commencement",
+   "role": "commencement",
+   "quote": "Except for section 3(b), this Act comes into operation on a date fixed by the President by proclamation in the Gazette. (3) Section 3(b) comes into operation one year after the date contemplated in subsection (2).",
+   "source_id": "bbbee-amend",
+   "ref": "Act 46 of 2013, section 10(2) and (3)",
+   "label": "Proven"
+  },
+  {
+   "id": "code000-3-1",
+   "section": "Statement 000 para 3.1",
+   "heading": "Application of the Codes",
+   "role": "condition",
+   "quote": "The following Entities are measurable under the Codes: 3.1.1 all Organs of State and Public Entities; 3.1.2 all Measured Entities that undertake any economic activity with all Organs of State and Public Entities; 3.1.3 any other Measured Entity that undertakes any economic activity, whether direct or indirect, with any other Measured Entity that is subject to measurement under paragraph 3.1.1 to 3.1.2 and which is seeking to establish its own B-BBEE compliance.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 3.1",
+   "label": "Proven"
+  },
+  {
+   "id": "code000-3-2-4",
+   "section": "Statement 000 para 3.2.4",
+   "heading": "Application of the Codes",
+   "role": "condition",
+   "quote": "A Measured Entity in a sector in respect of which a sector code has been issued in terms of Section 9 of the BBBEE Act as amended, may only be measured for compliance in accordance with that code.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 3.2.4",
+   "label": "Proven"
+  },
+  {
+   "id": "code000-3-3-2-1",
+   "section": "Statement 000 para 3.3.2.1",
+   "heading": "Compliance to priority elements",
+   "role": "condition",
+   "quote": "A Large Enterprise is required to comply with all the Priority Elements.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 3.3.2.1",
+   "label": "Proven"
+  },
+  {
+   "id": "code000-3-3-3-1",
+   "section": "Statement 000 para 3.3.3.1",
+   "heading": "Discounting principle effect",
+   "role": "condition",
+   "quote": "Qualifying Small Enterprises or Generic Enterprises that fails to meet the 40% sub-minimum requirement for any or a combination of the priority elements in terms of 3.3.1 and 3.3.2 above, will have their B-BBEE status level discounted one level.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 3.3.3.1",
+   "label": "Proven",
+   "note": "The Gazette prints \"that fails\"."
+  },
+  {
+   "id": "code000-4-1",
+   "section": "Statement 000 para 4.1",
+   "heading": "Eligibility as an Exempted Micro Enterprise (EME)",
+   "role": "limit",
+   "quote": "Any enterprise with an annual Total Revenue of R10 Million or less qualifies as an Exempted Micro-Enterprise.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 4.1",
+   "label": "Proven"
+  },
+  {
+   "id": "code000-4-3",
+   "section": "Statement 000 para 4.3",
+   "heading": "Eligibility as an Exempted Micro Enterprise (EME)",
+   "role": "condition",
+   "quote": "An Exempted Micro-Enterprise is deemed to have a B-BBEE Status of “Level Four Contributor” having a B-BBEE Recognition Level of 100% under paragraph 9.2.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 4.3",
+   "label": "Proven"
+  },
+  {
+   "id": "code000-4-4",
+   "section": "Statement 000 para 4.4",
+   "heading": "Eligibility as an Exempted Micro Enterprise (EME)",
+   "role": "condition",
+   "quote": "Enhanced B-BBEE recognition level for an Exempted Micro-Enterprise: 4.4.1 Despite paragraph 4.3 an EME which is 100% Black Owned, measured using the flow-through principle, qualifies for elevation to “Level One Contributor” having a B-BBEE recognition level of 135%. 4.4.2 Despite paragraphs 4.3 and 4.4.1, an EME which is at least 51% Black Owned, measured using the flow-through principle, qualifies for elevation to “Level Two Contributor” having a B-BBEE recognition level of 125%.",
+   "source_id": "code-2019",
+   "ref": "Statement 000, paragraph 4.4",
+   "label": "Proven"
+  },
+  {
+   "id": "code003-4-1",
+   "section": "Statement 003 para 4.1",
+   "heading": "Status of Transformation Charters and Sector Codes",
+   "role": "limit",
+   "quote": "A section 12 Transformation Charter constitutes a sectoral commitment to promote B-BBEE. It is not legally binding on the applicable sector, organs of state or public and private entities.",
+   "source_id": "code-38766",
+   "ref": "Statement 003, paragraph 4.1",
+   "label": "Proven"
+  },
+  {
+   "id": "code003-4-3",
+   "section": "Statement 003 para 4.3",
+   "heading": "Status of Transformation Charters and Sector Codes",
+   "role": "condition",
+   "quote": "A measured entity in a sector in respect of which the Minister of Trade and Industry has issued a sector code must be measured in accordance with that sector code.",
+   "source_id": "code-38766",
+   "ref": "Statement 003, paragraph 4.3",
+   "label": "Proven"
+  },
+  {
+   "id": "code003-4-4",
+   "section": "Statement 003 para 4.4",
+   "heading": "Status of Transformation Charters and Sector Codes",
+   "role": "power",
+   "quote": "A section 9 (1) Sector Code is legally binding on the applicable sector, organs of state or public and private entities.",
+   "source_id": "code-38766",
+   "ref": "Statement 003, paragraph 4.4",
+   "label": "Proven"
+  },
+  {
+   "id": "lsc-12-1",
+   "section": "Legal Sector Code para 12.1",
+   "heading": "Scope of application",
+   "role": "condition",
+   "quote": "In terms of section 10 of the B-BBEE Act, every organ of state and public entity must apply any relevant code of good practice issued under that Act. In terms paragraph 4 of Statement 003, a sector code enjoys equal status with that of any other code. In terms of paragraph 3 of Statement 000, any enterprise that undertakes any business with any organ of state or public entity and any other enterprise which undertakes any business with such enterprise, and which seeks to establish its own B-BBEE compliance, are measurable under the relevant Codes of Good Practice, including this LSC.",
+   "source_id": "bbbee-51271",
+   "ref": "Legal Sector Code, paragraph 12.1",
+   "label": "Proven",
+   "note": "The Minister's decision to issue the Legal Sector Code was reported set aside on 7 October 2026. The Gazette prints \"In terms paragraph 4\"."
+  },
+  {
+   "id": "lsc-12-2",
+   "section": "Legal Sector Code para 12.2",
+   "heading": "Scope of application",
+   "role": "power",
+   "quote": "This LSC shall accordingly be applicable to and binding on all organs of state and public entities to the extent set out in paragraph 12.5 herein.",
+   "source_id": "bbbee-51271",
+   "ref": "Legal Sector Code, paragraph 12.2",
+   "label": "Proven",
+   "note": "The Minister's decision to issue the Legal Sector Code was reported set aside on 7 October 2026."
+  },
+  {
+   "id": "lsc-19-1",
+   "section": "Legal Sector Code para 19.1",
+   "heading": "Interpretation of B-BBEE initiatives in the LSC",
+   "role": "condition",
+   "quote": "The LSC is the applicable sector code for all activities listed in section 10 of the B-BBEE Act. This means that all LSMEs who elect to the measured in in terms of the B-BBEE Act are, unless exempted, obliged to be measured in terms of this LSC.",
+   "source_id": "bbbee-51271",
+   "ref": "Legal Sector Code, paragraph 19.1",
+   "label": "Proven",
+   "note": "The Minister's decision to issue the Legal Sector Code was reported set aside on 7 October 2026. Part of paragraph 19.1. The Gazette prints \"who elect to the measured in in terms\"."
+  }
+ ],
+ "assurances": [
+  {
+   "id": "a1",
+   "speaker": "Department of Trade and Industry",
+   "date": "2014-10-26",
+   "quote": "The Commission will be responsible for overseeing, supervising and promoting adherence to the Act as well as the Monitoring and Evaluation of B-BBEE.",
+   "source_id": "bbbee-dti-2014",
+   "ref": "statement of 2014-10-26",
+   "label": "Proven"
+  },
+  {
+   "id": "a2",
+   "speaker": "Department of Trade and Industry",
+   "date": "2014-10-26",
+   "quote": "Offences, Penalties and Prohibitions: this paragraph makes specific reference to fronting practices and misrepresentation of the B-BBEE status of an enterprise. It sets clear penalties which includes a minimum penalty of 10 years imprisonment (and / or a fine), or if the offender is not a natural person, a fine of 10% of its annual turnover.",
+   "source_id": "bbbee-dti-2014",
+   "ref": "statement of 2014-10-26",
+   "label": "Proven"
+  },
+  {
+   "id": "a3",
+   "speaker": "B-BBEE Commission, as reported by SAnews",
+   "date": "2020-03-23",
+   "quote": "The Commission welcomes the decision of the Gauteng Division of the High Court to dismiss with costs the urgent application by Risc Technology Integration (Pty) Ltd to interdict the B-BBEE Commission from implementing its decision and recommendations,",
+   "source_id": "bbbee-fronting-court",
+   "ref": "statement of 2020-03-23",
+   "label": "Proven"
+  },
+  {
+   "id": "a4",
+   "speaker": "Minister of Trade, Industry and Competition Parks Tau, as reported by SAnews",
+   "date": "2024-09-13",
+   "quote": "This administration has committed itself to accelerating transformation, guided by the preamble of the Constitution of the Republic of South Africa which emphasises the need to correct the injustices of the past. This is captured in the statement of intent of the Government of National Unity (GNU),",
+   "source_id": "lsc-sanews",
+   "ref": "statement of 2024-09-13",
+   "label": "Proven"
+  },
+  {
+   "id": "a5",
+   "speaker": "President Cyril Ramaphosa, as reported by SAnews",
+   "date": "2025-06-25",
+   "quote": "The Broad-Based Black Economic Empowerment Act remains a fundamental lever for transformation, as part of our broader strategy to achieve more rapid, inclusive and sustainable economic growth in the country. As I have said before, we must dispense with the false notion that we must make a choice between growth and transformation.",
+   "source_id": "bbbee-sanews-2025",
+   "ref": "statement of 2025-06-25",
+   "label": "Proven"
+  },
+  {
+   "id": "a6",
+   "speaker": "President Cyril Ramaphosa, as reported by SAnews",
+   "date": "2025-06-30",
+   "quote": "Empowerment laws are not unique to South Africa. These laws are often referred to as indigenisation or localisation measures. They exist in various forms in other emerging market economies with similar histories of race-based economic exclusion such as India, Zambia, Indonesia, Nigeria, Malaysia and Brazil.",
+   "source_id": "bbbee-sanews-redress",
+   "ref": "statement of 2025-06-30",
+   "label": "Proven"
+  },
+  {
+   "id": "a7",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW6850",
+   "date": "2026-01-05",
+   "quote": "Therefore, Transnet National Ports Authority (TNPA) as a public entity is required to apply the relevant Codes of Good Practice as stated above.",
+   "source_id": "bbbee-nw6850",
+   "ref": "Reply to NW6850",
+   "label": "Proven"
+  },
+  {
+   "id": "a8",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW293",
+   "date": "2026-03-12",
+   "quote": "The Broad-Based Black Economic Empowerment Act (“the Act”) was promulgated as law in 2003 to give effect to Section 9 (2) of the Constitution, which aims to ensure meaningful participation of black people in the economy towards building an inclusive and prosperous economy.",
+   "source_id": "bbbee-nw293",
+   "ref": "Reply to NW293",
+   "label": "Proven"
+  },
+  {
+   "id": "a9",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW293",
+   "date": "2026-03-12",
+   "quote": "The review aims to reimagine the economic transformation and accelerate the implementation of B-BBEE to promote participation of black South Africans, women, youth and persons with disabilities in the economy, as well as broaden the base of entrepreneurship.",
+   "source_id": "bbbee-nw293",
+   "ref": "Reply to NW293",
+   "label": "Proven"
+  },
+  {
+   "id": "a10",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW1003",
+   "date": "2026-03-24",
+   "quote": "In most cases, the litigation targets how departments and public entities implement compliance with section 10(1) of the B-BBEE Act pertain to procurement of goods and services, as well as licensing, authorisations, and awarding of grants, where legal vulnerabilities are often found, also due to weakness and inconsistencies in interpretation of the B-BBEE law especially where it intersects with sector legislation.",
+   "source_id": "bbbee-nw1003",
+   "ref": "Reply to NW1003",
+   "label": "Proven"
+  },
+  {
+   "id": "a11",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW1002",
+   "date": "2026-03-24",
+   "quote": "However, as the custodian of the B-BBEE Act, the Minister is receiving reports from the B-BBEE Commission and the Financial Sector Charter Council overseeing the implementation of the financial sector code and transformation in the financial services sector.",
+   "source_id": "bbbee-nw1002",
+   "ref": "Reply to NW1002",
+   "label": "Proven"
+  },
+  {
+   "id": "a12",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW1260",
+   "date": "2026-05-05",
+   "quote": "The Information and Communication Technology Sector Charter Council has been established in line with the B-BBEE Codes of Good Practice to monitor and provide guidance on ICT sector-specific matters affecting B-BBEE. This includes compiling reports on the status of B-BBEE within the sector and sharing information with relevant authorities, as required by the B-BBEE Act.",
+   "source_id": "bbbee-nw1260",
+   "ref": "Reply to NW1260",
+   "label": "Proven"
+  },
+  {
+   "id": "a13",
+   "speaker": "The President, written reply NW2600",
+   "date": "2026-06-17",
+   "quote": "We continue to use all available policy levers to deconcentrate ownership. These include competition laws, the Broad-Based Black Economic Empowerment (B-BBEE) legislation and Sector Codes, preferential procurement and Master Plans.",
+   "source_id": "bbbee-nw2600",
+   "ref": "Reply to NW2600",
+   "label": "Proven"
+  },
+  {
+   "id": "a14",
+   "speaker": "Minister of Trade, Industry and Competition, written reply NW2408",
+   "date": "2026-06-26",
+   "quote": "The mandate is to ensure that through this reviewed B-BBEE policy, the Country is able to accelerate transformation and create an inclusive economy that benefits all South Africans in fulfilment of the Constitutional requirement.",
+   "source_id": "bbbee-nw2408",
+   "ref": "Reply to NW2408",
+   "label": "Proven"
+  },
+  {
+   "id": "a15",
+   "speaker": "Mr Supra Mahumapelo, Chairperson of the Portfolio Committee on International Relations and Cooperation",
+   "date": "2026-10-19",
+   "quote": "The claim that broad-based black economic empowerment amounts to “race-based discrimination” that justifies foreign sanctions is a deliberate distortion of a constitutionally mandated redress measure under Section 9(2).",
+   "source_id": "exprop-parl-2026-10-19",
+   "ref": "statement of 2026-10-19",
+   "label": "Proven"
+  },
+  {
+   "id": "a16",
+   "speaker": "Minister of Trade, Industry and Competition Parks Tau, as reported by SAnews",
+   "date": "2026-11-23",
+   "quote": "The B-BBEE review is how we defend transformation, not how we retreat from it.",
+   "source_id": "bbbee-tau",
+   "ref": "statement of 2026-11-23",
+   "label": "Proven"
+  },
+  {
+   "id": "a17",
+   "speaker": "Minister of Trade, Industry and Competition Parks Tau, as reported by SAnews",
+   "date": "2026-11-23",
+   "quote": "We will not trade transformation for tariff relief. We believe that this policy is rooted in our Constitution and our Human Rights policies as a country.",
+   "source_id": "bbbee-tau",
+   "ref": "statement of 2026-11-23",
+   "label": "Proven"
+  },
+  {
+   "id": "a18",
+   "speaker": "Dr Susan Mangole, Acting Deputy Director-General of Transformation and Competition, as reported by SAnews",
+   "date": "2026-11-25",
+   "quote": "Mangole also reiterated the commitment made by Minister Parks Tau, that the department will work with Statistics South Africa and other key stakeholders to shape the future framework for B-BBEE.",
+   "source_id": "bbbee-sanews-2026",
+   "ref": "statement of 2026-11-25",
+   "label": "Proven",
+   "note": "SAnews's report of the remarks."
+  }
+ ],
+ "pairs": [
+  {
+   "id": "p1",
+   "title": "Purpose and classification",
+   "clause_ids": [
+    "s1-black-people",
+    "s1-broad-based-black-economic-empowerment",
+    "s2-a-b",
+    "s2-h",
+    "s3-1",
+    "s3-2"
+   ],
+   "assurance_ids": [
+    "a5",
+    "a6",
+    "a8",
+    "a15",
+    "a17"
+   ],
+   "power_granted": {
+    "summary": "The Act defines black people and broad-based black economic empowerment and sets objectives including a substantial change in the racial composition of ownership and management structures. It prevails over earlier conflicting law on matters it deals with.",
+    "limits": [
+     "who are citizens of the Republic of South Africa by birth or descent",
+     "to comply with the Constitution",
+     "if the conflict specifically relates to a matter dealt with in this Act"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Minister reported that the B-BBEE Commission monitors implementation through scorecards and reports.",
+     "label": "Proven",
+     "source_id": "bbbee-nw293",
+     "ref": "Reply to NW293",
+     "quote": "The B-BBEE Commission has been monitoring the implementation of the B-BBEE Act, drawing from B-BBEE scorecards and reports of private sector and public entities."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Codes of good practice and their application by the state",
+   "clause_ids": [
+    "s9-1",
+    "s9-3",
+    "s9-5",
+    "s9-6",
+    "s10-1",
+    "s10-2",
+    "code000-3-1"
+   ],
+   "assurance_ids": [
+    "a7",
+    "a10",
+    "a13"
+   ],
+   "power_granted": {
+    "summary": "The Minister may issue codes of good practice. Every organ of state and public entity must apply any relevant code in licensing, preferential procurement, sales of state-owned enterprises, partnerships and incentives.",
+    "limits": [
+     "a period of at least 60 days to comment",
+     "exempt the organ of state or public entity from a requirement contained in subsection (1) or allow a deviation therefrom",
+     "The Minister must publish the notice of exemption or deviation in the Gazette"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Minister stated that Transnet National Ports Authority is required to apply the relevant codes.",
+     "label": "Proven",
+     "source_id": "bbbee-nw6850",
+     "ref": "Reply to NW6850"
+    },
+    {
+     "fact": "A draft Code Series 600 was published for 60 days of public comment on 29 January 2026.",
+     "label": "Proven",
+     "source_id": "bbbee-54032",
+     "ref": "GN 3746"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Sector codes",
+   "clause_ids": [
+    "s10-3",
+    "s10-4",
+    "code003-4-1",
+    "code003-4-3",
+    "code003-4-4",
+    "code000-3-2-4"
+   ],
+   "assurance_ids": [
+    "a11",
+    "a12"
+   ],
+   "power_granted": {
+    "summary": "Where the Minister has issued a sector code, an enterprise in that sector may only be measured in accordance with that code. Statement 003 describes a section 9(1) sector code as legally binding.",
+    "limits": [
+     "Subject to section 9(6)",
+     "It is not legally binding on the applicable sector, organs of state or public and private entities"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Department lists 11 sector codes gazetted under section 9(1).",
+     "label": "Proven",
+     "source_id": "dtic-charters",
+     "ref": "Sector Codes gazetted under Section 9(1)"
+    },
+    {
+     "fact": "The Minister reported that the banking sector achieved 17 of 23 points for black ownership under the Financial Sector Code.",
+     "label": "Proven",
+     "source_id": "bbbee-nw1002",
+     "ref": "Reply to NW1002",
+     "quote": "The Financial Sector Code target for black ownership by the banks is 23 points and according to the recently published Amalgamated 2023/24 State of Transformation Annual Report in the Financial Sector, the banking sector achieved 17 points, relatively 73% towards the target."
+    },
+    {
+     "fact": "The Minister reported that about 30% of ICT sector entities were at Level 8 (non-compliance) between 2018 and 2023.",
+     "label": "Proven",
+     "source_id": "bbbee-nw1260",
+     "ref": "Reply to NW1260",
+     "quote": "The latest B-BBEE Commission report shows that the ICT sector had a sizeable share of Level 8 (non-compliance) of around 30% between 2018 and 2023, but a decent share of Level 1-4 of around 60% over the period."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Legal Sector Code",
+   "clause_ids": [
+    "lsc-12-1",
+    "lsc-12-2",
+    "lsc-19-1"
+   ],
+   "assurance_ids": [
+    "a4"
+   ],
+   "power_granted": {
+    "summary": "As gazetted, the Legal Sector Code applied to organs of state and public entities to the extent set out in paragraph 12.5 and required legal sector entities electing to be measured to use it.",
+    "limits": [
+     "to the extent set out in paragraph 12.5 herein",
+     "unless exempted"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "On 7 October 2026 the Gauteng High Court was reported to have set aside the Minister's decision to issue the Code and remitted it for reconsideration.",
+     "label": "Established",
+     "source_id": "bbbee-bowmans",
+     "ref": "Statement of 8 October 2026"
+    },
+    {
+     "fact": "The Department's charters page still listed the Legal Sector Code among sector codes gazetted under section 9(1) when checked on 28 December 2026.",
+     "label": "Proven",
+     "source_id": "dtic-charters",
+     "ref": "Sector Codes gazetted under Section 9(1)"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "Commission, fronting and penalties",
+   "clause_ids": [
+    "s1-fronting-practice",
+    "s13a",
+    "s13b-1",
+    "s13f-1-a-d",
+    "s13j-1",
+    "s13j-3",
+    "s13j-7",
+    "s13o-1",
+    "s13o-3",
+    "s13p-1"
+   ],
+   "assurance_ids": [
+    "a1",
+    "a2",
+    "a3"
+   ],
+   "power_granted": {
+    "summary": "The Commission may investigate and make findings on fronting. Knowing misrepresentation or fronting is an offence punishable by a fine or up to 10 years' imprisonment, or a fine of up to 10 per cent of annual turnover for a juristic person, and a conviction bars business with the state for 10 years.",
+    "limits": [
+     "knowingly",
+     "not exceeding 10 years",
+     "not exceeding 10 per cent of its annual turnover",
+     "may not be put into effect"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Commission reported that the Gauteng High Court dismissed an urgent application to interdict implementation of its findings in a fronting matter.",
+     "label": "Established",
+     "source_id": "bbbee-fronting-court",
+     "ref": "Report of 23 March 2020"
+    }
+   ],
+   "comparison": {
+    "clause_states": "Section 13O(3)(a) provides for imprisonment for a period not exceeding 10 years or, for a person that is not a natural person, a fine not exceeding 10 per cent of annual turnover.",
+    "assurance_states": "The penalties include a minimum penalty of 10 years imprisonment (and / or a fine), or a fine of 10% of annual turnover.",
+    "difference_recorded": "The Act sets maximum penalties. The Department's 2014 statement describes a minimum penalty.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p6",
+   "title": "Regulations and the B-BBEE review",
+   "clause_ids": [
+    "s14-1",
+    "s14-2",
+    "s13g-1",
+    "s13g-2"
+   ],
+   "assurance_ids": [
+    "a9",
+    "a14",
+    "a16",
+    "a18"
+   ],
+   "power_granted": {
+    "summary": "The Minister may make regulations and issue guidelines and practice notes. Organs of state and listed public companies must report on compliance.",
+    "limits": [
+     "any matter that in terms of this Act may or must be prescribed",
+     "by notice in the Gazette"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "Draft amended B-BBEE regulations were published on 13 November 2026 for 30 days of comment, closing on 13 December 2026.",
+     "label": "Proven",
+     "source_id": "bbbee-draftnotice",
+     "ref": "Notice 4259 of 2026"
+    }
+   ]
+  }
+ ],
+ "related_instruments": [
+  {
+   "title": "Broad-Based Black Economic Empowerment Amendment Act 46 of 2013",
+   "gazette": "37271",
+   "date": "2014-01-27",
+   "status": "In operation from 24 October 2014; section 3(b) one year later",
+   "source_id": "bbbee-amend-page",
+   "ref": "Commencement field",
+   "label": "Proven"
+  },
+  {
+   "title": "Notice 1019 of 2013: Codes of Good Practice",
+   "gazette": "36928",
+   "date": "2013-10-11",
+   "status": "Issued under section 9(1); Statement 000 replaced in 2019",
+   "source_id": "code-2013",
+   "ref": "Notice 1019 of 2013",
+   "label": "Proven"
+  },
+  {
+   "title": "Notice 408 of 2015: Statement 003 on sector codes",
+   "gazette": "38766",
+   "date": "2015-05-06",
+   "status": "Issued under section 9(1)",
+   "source_id": "code-38766",
+   "ref": "Notice 408 of 2015",
+   "label": "Proven"
+  },
+  {
+   "title": "Notice 306 of 2019: Amended Code Series 000, Statement 000",
+   "gazette": "42496",
+   "date": "2019-05-31",
+   "status": "Published for implementation within 6 months of the Gazette",
+   "source_id": "code-2019",
+   "ref": "Notice 306 of 2019",
+   "label": "Proven"
+  },
+  {
+   "title": "GN 3746: Draft Code Series 600 of 2026",
+   "gazette": "54032",
+   "date": "2026-01-29",
+   "status": "Draft published for public comment",
+   "source_id": "bbbee-54032",
+   "ref": "GN 3746",
+   "label": "Proven"
+  },
+  {
+   "title": "Notice 4259 of 2026: Draft Amended B-BBEE Regulations",
+   "gazette": "55718",
+   "date": "2026-11-13",
+   "status": "Draft; comment period closed 13 December 2026",
+   "source_id": "bbbee-draftnotice",
+   "ref": "Notice 4259 of 2026",
+   "label": "Proven"
+  },
+  {
+   "title": "Legal Sector Code (GN 5221)",
+   "gazette": "51271",
+   "date": "2024-09-20",
+   "status": "Decision to issue reported set aside on 7 October 2026",
+   "source_id": "bbbee-51271",
+   "ref": "GN 5221",
+   "label": "Proven"
+  },
+  {
+   "title": "Defence Sector Code (Notice 567)",
+   "gazette": "42391",
+   "date": "2019-04-12",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-def",
+   "ref": "Notice 567",
+   "label": "Proven"
+  },
+  {
+   "title": "Amended AgriBEE Sector Code (Notice 1354)",
+   "gazette": "41306",
+   "date": "2017-12-08",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-agri",
+   "ref": "Notice 1354",
+   "label": "Proven"
+  },
+  {
+   "title": "Amended Construction Sector Code (Notice 931)",
+   "gazette": "41287",
+   "date": "2017-12-01",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-con",
+   "ref": "Notice 931",
+   "label": "Proven"
+  },
+  {
+   "title": "Amended Financial Services Sector Code (Notice 1325)",
+   "gazette": "41287",
+   "date": "2017-12-01",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-fin",
+   "ref": "Notice 1325",
+   "label": "Proven"
+  },
+  {
+   "title": "Amended Property Sector Code (Notice 560)",
+   "gazette": "40910",
+   "date": "2017-06-09",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-prop",
+   "ref": "Notice 560",
+   "label": "Proven",
+   "note": "The Department's charters page gives an effective date of 07 June 2017; the Gazette is dated 9 June 2017."
+  },
+  {
+   "title": "Forest Sector Code (Notice 378)",
+   "gazette": "40803",
+   "date": "2017-04-21",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-for",
+   "ref": "Notice 378",
+   "label": "Proven"
+  },
+  {
+   "title": "Amended Information and Communication Technology Sector Code (Notice 1387)",
+   "gazette": "40407",
+   "date": "2016-11-07",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-ict",
+   "ref": "Notice 1387",
+   "label": "Proven"
+  },
+  {
+   "title": "Marketing, Advertising and Communication Sector Code (Notice 387)",
+   "gazette": "39887",
+   "date": "2016-04-01",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-mac",
+   "ref": "Notice 387",
+   "label": "Proven"
+  },
+  {
+   "title": "Amended Tourism Sector Code (Notice 1149)",
+   "gazette": "39430",
+   "date": "2015-11-20",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-tour",
+   "ref": "Notice 1149",
+   "label": "Proven"
+  },
+  {
+   "title": "Integrated Transport Sector Codes (Notice 1162)",
+   "gazette": "32511",
+   "date": "2009-08-21",
+   "status": "Listed by the Department as a section 9(1) sector code",
+   "source_id": "code-trans1",
+   "ref": "Notice 1162",
+   "label": "Proven"
+  }
+ ],
+ "enforcement": [
+  {
+   "fact": "Proclamation No. 72, 2014 brought the 2013 Amendment Act into operation on publication.",
+   "label": "Proven",
+   "source_id": "bbbee-proc72",
+   "ref": "Proclamation No. 72, 2014",
+   "quote": "In terms of section 10 (2) of the Broad-Based Black Economic Empowerment Amendment Act, 2013 (Act No. 46 of 2013), I hereby determine that the Act shall come into operation on the date of publication of this proclamation."
+  },
+  {
+   "fact": "The comment period on the draft amended regulations closed on 13 December 2026.",
+   "label": "Established",
+   "source_id": "bbbee-draftregs",
+   "ref": "Call for comments"
+  }
+ ],
+ "court_rulings": [
+  {
+   "id": "c1",
+   "court": "Constitutional Court of South Africa",
+   "parties": "Minister of Tourism and Others v Afriforum NPC and Another",
+   "case": "CCT 318/21, [2023] ZACC 7",
+   "date": "2023-02-08",
+   "status": "Decided",
+   "outcome": "Leave to appeal was refused with costs. The matter concerned B-BBEE selection criteria for beneficiaries of the Tourism Relief Fund, and the Court held that it was not in the interests of justice to determine the appeal, which was moot.",
+   "source_id": "tourism-judgment",
+   "ref": "Order and paragraph [27]",
+   "label": "Proven",
+   "quote": "Leave to appeal is refused with costs including the costs of two counsel."
+  },
+  {
+   "id": "c2",
+   "court": "High Court of South Africa, Gauteng Division, Pretoria",
+   "parties": "Deneys Reitz Inc, Bowman Gilfillan Inc, Webber Wentzel and Werksmans Inc, and separately Solidarity Trade Union, v Minister of Trade, Industry and Competition and Others",
+   "case": "Legal Sector Code review",
+   "date": "2026-10-07",
+   "status": "Decided",
+   "outcome": "The Court set aside the Minister's decision to issue the Legal Sector Code, finding that the Minister had not exercised his own judgment, and sent the matter back for reconsideration. Moneyweb reported that the Court made no ruling on whether the Code itself is consistent with the Constitution or B-BBEE legislation.",
+   "source_id": "bbbee-bowmans",
+   "ref": "Statement of 8 October 2026",
+   "label": "Established",
+   "note": "Recorded from an applicant's statement and press reports. The judgment on SAFLII could not be retrieved.",
+   "also": [
+    {
+     "source_id": "lsc-conviction",
+     "ref": "Report of 8 October 2026"
+    },
+    {
+     "source_id": "lsc-moneyweb",
+     "ref": "Report of 8 October 2026"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "court": "High Court of South Africa, Gauteng Division",
+   "parties": "Risc Technology Integration (Pty) Ltd v B-BBEE Commission",
+   "case": "Urgent application",
+   "date": "2020-03-23",
+   "status": "Decided",
+   "outcome": "The Commission reported that the Court dismissed with costs an urgent application to interdict the Commission from implementing its decision and recommendations.",
+   "source_id": "bbbee-fronting-court",
+   "ref": "Report of 23 March 2020",
+   "label": "Established",
+   "note": "Recorded from the Commission's statement as reported by SAnews. The date shown is the date of that report."
+  }
+ ],
+ "discrepancies": [
+  {
+   "topic": "Gazette date cited for commencement",
+   "text": "gov.za publishes commencement as 21 April 2004 and cites Gazette 26285 of 21 April 2003. The Act was assented to on 7 January 2004 and published on 9 January 2004.",
+   "sources": [
+    {
+     "source_id": "bbbee-page",
+     "ref": "Commencement field"
+    },
+    {
+     "source_id": "bbbee-act",
+     "ref": "Cover page"
+    }
+   ],
+   "label": "Disputed"
+  },
+  {
+   "topic": "Property Sector Code date",
+   "text": "The Department's charters page gives 07 June 2017 as the effective date. Government Gazette No. 40910, Notice 560, is dated 9 June 2017.",
+   "sources": [
+    {
+     "source_id": "dtic-charters",
+     "ref": "Property Sector Charter"
+    },
+    {
+     "source_id": "code-prop",
+     "ref": "Notice 560"
+    }
+   ],
+   "label": "Disputed"
+  },
+  {
+   "topic": "Legal Sector Code listing",
+   "text": "The Department's charters page lists the Legal Sector Code as a section 9(1) sector code. An applicant and press reports state that the decision to issue it was set aside on 7 October 2026.",
+   "sources": [
+    {
+     "source_id": "dtic-charters",
+     "ref": "Legal Sector Code"
+    },
+    {
+     "source_id": "bbbee-bowmans",
+     "ref": "Statement of 8 October 2026"
+    },
+    {
+     "source_id": "lsc-moneyweb",
+     "ref": "Report of 8 October 2026"
+    }
+   ],
+   "label": "Established"
+  }
+ ],
+ "cross_links": [
+  {
+   "site": "politicianwatch",
+   "reason": "Profiles of the office-bearers who made the statements quoted here."
+  },
+  {
+   "site": "tenderwatch",
+   "reason": "Tender records, where codes of good practice are applied in procurement."
+  },
+  {
+   "site": "publicfunds",
+   "reason": "Public spending records."
+  }
+ ]
+}

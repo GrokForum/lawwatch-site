@@ -1,0 +1,94 @@
+{
+ "schema": "lawwatch.cross_check/v1",
+ "as_of": "2026-12-28",
+ "index": "Index of Race Law (racelaw.co.za)",
+ "publisher": "South African Institute of Race Relations",
+ "latest_update": "2025-06-11",
+ "latest_update_source": {
+  "source_id": "racelaw",
+  "ref": "Latest Index Update"
+ },
+ "counts": [
+  {
+   "value": 324,
+   "description": "racial Acts of Parliament adopted since 1910",
+   "source_id": "racelaw",
+   "ref": "Home page headline counts"
+  },
+  {
+   "value": 122,
+   "description": "of those racial Acts of Parliament adopted since 1994",
+   "source_id": "racelaw",
+   "ref": "Home page headline counts"
+  },
+  {
+   "value": 145,
+   "description": "racial Acts of Parliament operative today",
+   "source_id": "racelaw",
+   "ref": "Home page headline counts"
+  }
+ ],
+ "coverage": {
+  "quote": "Acts of the Parliament of South Africa containing original, free-standing provisions",
+  "source_id": "racelaw-method",
+  "ref": "Inclusions and exclusions from the Index",
+  "label": "Proven"
+ },
+ "rows": [
+  {
+   "instrument_id": "expropriation-act-2024",
+   "entry": "Expropriation Act 63 of 1975",
+   "index_status": "Repealed 13/2024",
+   "primary_status": "The Expropriation Act 13 of 2024 is listed by gov.za as “To be proclaimed.”",
+   "source_id": "racelaw-index",
+   "ref": "Index row 63 of 1975",
+   "primary_source_id": "exprop-page",
+   "primary_ref": "Commencement field",
+   "label": "Established"
+  },
+  {
+   "instrument_id": "employment-equity-amendment-act-2022",
+   "entry": "Employment Equity Act 55 of 1998",
+   "index_status": "Operative",
+   "primary_status": "The Employment Equity Amendment Act 4 of 2022 came into operation on 1 January 2025.",
+   "source_id": "racelaw-index",
+   "ref": "Index row 55 of 1998",
+   "primary_source_id": "ee-page",
+   "primary_ref": "Commencement field",
+   "label": "Established"
+  },
+  {
+   "instrument_id": "bbbee-act-2003",
+   "entry": "Broad-Based Black Economic Empowerment Act 53 of 2003",
+   "index_status": "Operative",
+   "primary_status": "gov.za publishes commencement as 21 April 2004.",
+   "source_id": "racelaw-index",
+   "ref": "Index row 53 of 2003",
+   "primary_source_id": "bbbee-page",
+   "primary_ref": "Commencement field",
+   "label": "Established"
+  },
+  {
+   "instrument_id": "public-procurement-act-2024",
+   "entry": "Preferential Procurement Policy Framework Act 5 of 2000",
+   "index_status": "Repealed 28/2024",
+   "primary_status": "The Public Procurement Act 28 of 2024 was never brought into operation and was declared invalid on 17 September 2026. Existing legislation governs.",
+   "source_id": "racelaw-index",
+   "ref": "Index row 5 of 2000",
+   "primary_source_id": "ppa-judgment",
+   "primary_ref": "Paragraph [116]",
+   "label": "Established"
+  },
+  {
+   "instrument_id": "public-procurement-act-2024",
+   "entry": "Public Procurement Act 28 of 2024",
+   "index_status": "Operative",
+   "primary_status": "Declared invalid on 17 September 2026. The Act was never brought into operation.",
+   "source_id": "racelaw-index",
+   "ref": "Index row 28 of 2024",
+   "primary_source_id": "ppa-judgment",
+   "primary_ref": "Order and paragraph [116]",
+   "label": "Established"
+  }
+ ]
+}

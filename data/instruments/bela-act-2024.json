@@ -1,0 +1,1495 @@
+{
+ "schema": "lawwatch.instrument/v1",
+ "as_of": "2026-12-28",
+ "id": "bela-act-2024",
+ "title": "Basic Education Laws Amendment Act",
+ "number": "32 of 2024",
+ "gazette": "51258",
+ "gazette_date": "2024-09-16",
+ "assent": "2024-09-13",
+ "act_source_id": "bela-act",
+ "page_source_id": "bela-page",
+ "topic": "Schooling",
+ "summary": "Amends the South African Schools Act, 1996 and the Employment of Educators Act, 1998.",
+ "checked": "2026-12-28",
+ "commencement": {
+  "state": "In operation",
+  "status_as_published": "29 December 2024 (Gazette 51836 of 24 December 2024)",
+  "source_id": "bela-page",
+  "ref": "Commencement field",
+  "rule_section": "54",
+  "rule_quote": "This Act is called the Basic Education Laws Amendment Act, 2024, and comes into operation on a date fixed by the President by proclamation in the Gazette.",
+  "rule_source_id": "bela-act",
+  "label": "Proven",
+  "proclamation": {
+   "title": "Proclamation Notice 237 of 2024",
+   "gazette": "51836",
+   "date": "2024-12-24",
+   "quote": "In terms of Section 54 of the Basic Education Laws Amendment Act, 2024 (Act No.32 of 2024) (the Act), I hereby determine the date of publication of this Proclamation in the Government Gazette as the date on which the Act shall come into operation.",
+   "source_id": "bela-proc",
+   "ref": "Proclamation Notice 237 of 2024",
+   "label": "Proven"
+  },
+  "note": "The proclamation fixes the date of its publication in the Gazette, 24 December 2024. gov.za publishes 29 December 2024. Both are recorded."
+ },
+ "clauses": [
+  {
+   "id": "s1-1",
+   "section": "1",
+   "heading": "Amends section 1 of the South African Schools Act",
+   "role": "definition",
+   "quote": "‘basic education’ includes grade R to grade 12, as evidenced in the National Curriculum Statement;",
+   "source_id": "bela-act",
+   "ref": "section 1 (amending SASA section 1)",
+   "label": "Proven",
+   "amends": "SASA section 1"
+  },
+  {
+   "id": "s2-3-1",
+   "section": "2",
+   "heading": "Amends section 3(1) of the South African Schools Act",
+   "role": "condition",
+   "quote": "Subject to this Act and any applicable provincial law, every parent must cause every learner for whom he or she is responsible to attend [a] school, [from] starting from grade R on the first school day of the year in which such learner reaches the age of [seven] six years and not leaving school until the last school day of the year in which such learner reaches the age of [fifteen] 15 years or [the ninth] will complete grade nine, whichever occurs first.",
+   "source_id": "bela-act",
+   "ref": "section 2 (amending SASA section 3(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 3(1)"
+  },
+  {
+   "id": "s2-3-6-a",
+   "section": "2",
+   "heading": "Amends section 3(6)(a) of the South African Schools Act",
+   "role": "power",
+   "quote": "any parent who, without just cause and after a written notice from the Head of Department, fails to comply with subsection (1)[,] is guilty of an offence and liable, on conviction, to a fine or to imprisonment for a period not exceeding [six] 12 months, or to both a fine and such imprisonment, alternatively a court may impose a sentence within the court’s discretion as contemplated in terms of the Criminal Procedure Act;",
+   "source_id": "bela-act",
+   "ref": "section 2 (amending SASA section 3(6)(a))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 3(6)(a)"
+  },
+  {
+   "id": "s2-3-7",
+   "section": "2",
+   "heading": "Amends section 3(7) of the South African Schools Act",
+   "role": "power",
+   "quote": "Any person who, unlawfully and intentionally interrupts, disturbs or hinders any official educational activity of a school, or hinders or obstructs any school in the performance of the school’s official educational activities, is guilty of an offence and liable, on conviction, to a fine or to imprisonment for a period not exceeding 12 months, or to both a fine and such imprisonment.",
+   "source_id": "bela-act",
+   "ref": "section 2 (amending SASA section 3(7))",
+   "label": "Proven",
+   "amends": "SASA section 3(7)"
+  },
+  {
+   "id": "s3-4a-1",
+   "section": "3",
+   "heading": "Amends section 4A(1) of the South African Schools Act",
+   "role": "condition",
+   "quote": "The educator, principal and governing body are responsible for promoting and monitoring the attendance of learners at school.",
+   "source_id": "bela-act",
+   "ref": "section 3 (amending SASA section 4A(1))",
+   "label": "Proven",
+   "amends": "SASA section 4A(1)"
+  },
+  {
+   "id": "s4-5-1",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "condition",
+   "quote": "A public school must admit, and provide education to, learners and must serve their educational requirements for the duration of their school attendance without unfairly discriminating in any way.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(1))",
+   "label": "Proven",
+   "amends": "SASA section 5(1)"
+  },
+  {
+   "id": "s4-5-1a",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "Any learner whose parent or guardian has not provided any required documents, whether of the learner or such adult person acting on behalf of the learner, during the application for admission, shall nonetheless be allowed to attend school.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(1A))",
+   "label": "Proven",
+   "amends": "SASA section 5(1A)"
+  },
+  {
+   "id": "s4-5-1b",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "condition",
+   "quote": "The principal of the school must advise the parent or guardian to secure the required documents.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(1B))",
+   "label": "Proven",
+   "amends": "SASA section 5(1B)"
+  },
+  {
+   "id": "sasa-5-2",
+   "section": "SASA 5(2)",
+   "heading": "Admission to public schools",
+   "role": "limit",
+   "quote": "The governing body of a public school may not administer any test related to the admission of a learner to a public school, or direct or authorise the principal of the school or any other person to administer such test.",
+   "source_id": "bela-sasa",
+   "ref": "South African Schools Act section 5(2)",
+   "label": "Proven",
+   "note": "Unamended text from the consolidated South African Schools Act."
+  },
+  {
+   "id": "s4-5-4-a",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "condition",
+   "quote": "The admission age of a learner to a public school to grade R is age four turning five by 30 June in the year of admission: Provided that, if a school has limited capacity for admission in grade R, preference must be given to learners who are subject to compulsory attendance.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(4)(a))",
+   "label": "Proven",
+   "amends": "SASA section 5(4)(a)"
+  },
+  {
+   "id": "s4-5-5",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "power",
+   "quote": "Subject to this Act and any applicable provincial law, the admission policy of a public school is determined by the governing body of such school in line with the Constitution and relevant legislation: Provided that— (a) the governing body, when considering the admission policy or any amendment thereof for approval, must be satisfied that the policy or the amendment thereof takes into account the needs, in general, of the broader community in the education district in which the public school is situated, and must take into account factors including, but not limited to— (i) the best interests of the child, with emphasis on equality as provided for in section 9 of the Constitution, and equity; (ii) whether there are other schools in the community that are accessible to learners; (iii) the available resources of the school and the efficient and effective use of state resources; and (iv) the space available at the school for learners; and (b) the Head of Department, after consultation with the governing body of the school, has the final authority, subject to subsection (9), to admit a learner to a public school; and (c) the governing body must review the admission policy determined in terms of this section every three years or whenever the factors referred to in paragraph (a) have changed when circumstances so require, or at the request of the Head of Department.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(5))",
+   "label": "Proven",
+   "amends": "SASA section 5(5)"
+  },
+  {
+   "id": "sasa-5-6",
+   "section": "SASA 5(6)",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "In determining the placement of a learner with special education needs, the Head of Department and principal must take into account the rights and wishes of the parents of such learner.",
+   "source_id": "bela-sasa",
+   "ref": "South African Schools Act section 5(6)",
+   "label": "Proven",
+   "note": "Unamended text from the consolidated South African Schools Act."
+  },
+  {
+   "id": "sasa-5-7",
+   "section": "SASA 5(7)",
+   "heading": "Admission to public schools",
+   "role": "power",
+   "quote": "An application for the admission of a learner to a public school must be made to the education department in a manner determined by the Head of Department.",
+   "source_id": "bela-sasa",
+   "ref": "South African Schools Act section 5(7)",
+   "label": "Proven",
+   "note": "Unamended text from the consolidated South African Schools Act."
+  },
+  {
+   "id": "sasa-5-8",
+   "section": "SASA 5(8)",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "If an application in terms of subsection (7) is refused, the Head of Department must inform the parent in writing of such refusal and the reason therefor.",
+   "source_id": "bela-sasa",
+   "ref": "South African Schools Act section 5(8)",
+   "label": "Proven",
+   "note": "Unamended text from the consolidated South African Schools Act."
+  },
+  {
+   "id": "s4-5-9",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "Any learner or parent of a learner who has been refused admission to a public school may appeal against the decision to the Member of the Executive Council within 14 days of receiving the notification of the refusal of admission to the public school.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(9))",
+   "label": "Proven",
+   "amends": "SASA section 5(9)"
+  },
+  {
+   "id": "s4-5-10",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "If an appeal contemplated in subsection (9) has been received, the Member of the Executive Council must, within 14 days after receiving such an appeal, consider and decide on the matter and inform the learner or the parent of the learner of the outcome of the appeal.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(10))",
+   "label": "Proven",
+   "amends": "SASA section 5(10)"
+  },
+  {
+   "id": "s4-5-11",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "If the governing body is not satisfied with the decision of the Head of Department as contemplated in subsection (5)(b), the governing body may appeal against the decision to the Member of the Executive Council within 14 days after receiving the decision of the Head of Department.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(11))",
+   "label": "Proven",
+   "amends": "SASA section 5(11)"
+  },
+  {
+   "id": "s4-5-12",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "If an appeal contemplated in subsection (11) has been received, the Member of the Executive Council must, within 14 days after receiving such appeal, consider and decide on the matter and inform the governing body of the outcome of the appeal.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(12))",
+   "label": "Proven",
+   "amends": "SASA section 5(12)"
+  },
+  {
+   "id": "s4-5-13",
+   "section": "4",
+   "heading": "Admission to public schools",
+   "role": "safeguard",
+   "quote": "While the Member of the Executive Council considers the appeal, the admission policy shall remain valid and applicable, and only the provisions that are the subject of the appeal shall be suspended pending the finalisation of the appeal process.",
+   "source_id": "bela-act",
+   "ref": "section 4 (amending SASA section 5(13))",
+   "label": "Proven",
+   "amends": "SASA section 5(13)"
+  },
+  {
+   "id": "sasa-6-1",
+   "section": "SASA 6(1)",
+   "heading": "Language policy of public schools",
+   "role": "power",
+   "quote": "Subject to the Constitution and this Act, the Minister may, by notice in the Government Gazette, after consultation with the Council of Education Ministers, determine norms and standards for language policy in public schools.",
+   "source_id": "bela-sasa",
+   "ref": "South African Schools Act section 6(1)",
+   "label": "Proven",
+   "note": "Unamended text from the consolidated South African Schools Act."
+  },
+  {
+   "id": "s5-6-2",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "power",
+   "quote": "The governing body of a public school may, subject to subsection (7), determine the language policy of the school subject to the Constitution, this Act and any applicable provincial law: Provided that the language policy of a public school must be limited to one or more of the official languages of the Republic as provided in section 6(1) of the Constitution.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(2))",
+   "label": "Proven",
+   "amends": "SASA section 6(2)"
+  },
+  {
+   "id": "sasa-6-3",
+   "section": "SASA 6(3)",
+   "heading": "Language policy of public schools",
+   "role": "limit",
+   "quote": "No form of racial discrimination may be practised in implementing policy determined under this section.",
+   "source_id": "bela-sasa",
+   "ref": "South African Schools Act section 6(3)",
+   "label": "Proven",
+   "note": "Unamended text from the consolidated South African Schools Act."
+  },
+  {
+   "id": "s5-6-4",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "condition",
+   "quote": "[A recognised] South African Sign Language has the status of an official language for purposes of learning at a public school.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(4))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 6(4)"
+  },
+  {
+   "id": "s5-6-5",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "condition",
+   "quote": "The governing body of a public school, when determining the language policy of the school or any amendment thereof, must be satisfied that the policy or the amendment thereof takes into account the language needs, in general, of the broader community in the education district in which the public school is situated, and must take into account factors including, but not limited to— (a) the best interests of the child, with emphasis on equality as provided for in section 9 of the Constitution and equity; (b) section 6(2) of the Constitution; (c) section 29(2) of the Constitution; (d) the changing number of learners who speak the language of learning and teaching at the public school; (e) the need for effective use of classroom space and resources of the public school; and (f) the enrolment trends of the public school.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(5))",
+   "label": "Proven",
+   "amends": "SASA section 6(5)"
+  },
+  {
+   "id": "s5-6-6",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "condition",
+   "quote": "The governing body must review the language policy determined in terms of this section every three years or whenever the factors referred to in subsection (5) have changed, when circumstances so require, or at the request of the Head of Department.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(6))",
+   "label": "Proven",
+   "amends": "SASA section 6(6)"
+  },
+  {
+   "id": "s5-6-7",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "power",
+   "quote": "Notwithstanding the provisions of subsection (2), the Head of Department may, where it is practicable to do so and subject to subsection (5), direct a public school to adopt more than one language of instruction.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(7))",
+   "label": "Proven",
+   "amends": "SASA section 6(7)"
+  },
+  {
+   "id": "s5-6-8",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "condition",
+   "quote": "The Head of Department, in determining whether it is practicable for a public school to have more than one language of instruction, must take into account factors including, but not limited to— (a) the best interests of the child, with emphasis on equality as provided for in section 9 of the Constitution and equity; (b) the changing number of learners who speak the language of learning and teaching at the public school; (c) the need for effective use of classroom space and resources of the public school; and (d) the language needs, in general, of the broader community in the education district in which the public school is situated.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(8))",
+   "label": "Proven",
+   "amends": "SASA section 6(8)"
+  },
+  {
+   "id": "s5-6-9",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "safeguard",
+   "quote": "The Head of Department may not act in terms of subsection (7) unless he or she has— (a) in writing, informed the school and the governing body of his or her intention to act as contemplated in subsection (7) and his or her reasons therefor; (b) notified the parents associated with the school, and the community in which the school is situated, of his or her intention so to act and the reasons therefor— (i) by means of a notice in at least one newspaper circulating in the area where the school is situated, if any newspapers circulate in that area; (ii) by causing the principal of the school to— (aa) hand to every learner a notice containing the relevant information; and (bb) instruct the learners to hand the notice to their parents; and (iii) by means of any other acceptable form of communication that will ensure that the information is spread as widely as possible; (c) granted the school, the governing body, the parents associated with the school, and the community in which the school is situated, a reasonable opportunity to make representations to him or her in relation to such action; (d) conducted a public hearing, on reasonable notice, to enable the community to make representations to him or her in relation to such action; and (e) given due consideration to any such representations received.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(9))",
+   "label": "Proven",
+   "amends": "SASA section 6(9)"
+  },
+  {
+   "id": "s5-6-10",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "safeguard",
+   "quote": "The Head of Department must— (a) inform the school and the governing body of his or her decision contemplated in subsection (7) and his or her reasons therefor; and (b) by means of the methods listed in subsection (9)(b), notify the parents associated with the schools, and the communities in which the schools are situated, of the decision.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(10))",
+   "label": "Proven",
+   "amends": "SASA section 6(10)"
+  },
+  {
+   "id": "s5-6-11",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "safeguard",
+   "quote": "If the Head of Department acts in terms of subsection (7), he or she must, before his or her directive is implemented, take all necessary steps to ensure that the public school concerned receives the necessary resources, including, but not limited to— (a) educators; and (b) learning and teaching support material, to enable that public school to provide adequate tuition in the additional language or languages of instruction.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(11))",
+   "label": "Proven",
+   "amends": "SASA section 6(11)"
+  },
+  {
+   "id": "s5-6-12",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "safeguard",
+   "quote": "If the governing body is not satisfied with the directive of the Head of Department as contemplated in subsection (7), the governing body may appeal against the directive to the Member of the Executive Council within 14 days after receiving the directive.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(12))",
+   "label": "Proven",
+   "amends": "SASA section 6(12)"
+  },
+  {
+   "id": "s5-6-13",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "safeguard",
+   "quote": "If an appeal contemplated in subsection (12) has been received, the Member of the Executive Council must, within 14 days after receiving such appeal, consider and decide the matter and inform the governing body of the outcome of the appeal.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(13))",
+   "label": "Proven",
+   "amends": "SASA section 6(13)"
+  },
+  {
+   "id": "s5-6-14",
+   "section": "5",
+   "heading": "Language policy of public schools",
+   "role": "safeguard",
+   "quote": "While the Member of the Executive Council considers the appeal, the language policy of the public school shall remain valid and applicable, and only the provisions that are the subject of the appeal shall be suspended pending the finalisation of the appeal process.",
+   "source_id": "bela-act",
+   "ref": "section 5 (amending SASA section 6(14))",
+   "label": "Proven",
+   "amends": "SASA section 6(14)"
+  },
+  {
+   "id": "s6-6a-3",
+   "section": "6",
+   "heading": "Amends section 6A(3) of the South African Schools Act",
+   "role": "power",
+   "quote": "The Minister may, in writing, appoint a person, an organisation or a group of persons to advise him or her in regard to the determination contemplated in subsection (1).",
+   "source_id": "bela-act",
+   "ref": "section 6 (amending SASA section 6A(3))",
+   "label": "Proven",
+   "amends": "SASA section 6A(3)"
+  },
+  {
+   "id": "s7-8-1",
+   "section": "7",
+   "heading": "Amends section 8(1) of the South African Schools Act",
+   "role": "condition",
+   "quote": "Subject to the Constitution, this Act and any applicable provincial law, a governing body of a public school must adopt a code of conduct for the learners after consultation with the learners, parents and educators of the school.",
+   "source_id": "bela-act",
+   "ref": "section 7 (amending SASA section 8(1))",
+   "label": "Proven",
+   "amends": "SASA section 8(1)"
+  },
+  {
+   "id": "s7-8-4-b",
+   "section": "7",
+   "heading": "Amends section 8(4)(b) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "Despite paragraph (a), the code of conduct must contain an exemption provision in terms of which a learner, or the parent of a learner, may apply to the governing body for exemption of that learner from complying with certain provisions of the code of conduct on account of, but not limited to, the following circumstances that a learner may bring to the attention of the principal or governing body of the school: (i) Cultural beliefs; (ii) religious observances; and (iii) medical grounds.",
+   "source_id": "bela-act",
+   "ref": "section 7 (amending SASA section 8(4)(b))",
+   "label": "Proven",
+   "amends": "SASA section 8(4)(b)"
+  },
+  {
+   "id": "s8-8a-2",
+   "section": "8",
+   "heading": "Amends section 8A(2) of the South African Schools Act",
+   "role": "power",
+   "quote": "Subject to subsection (3), the principal or his or her delegate may, at random, search a learner or any group of learners, or the property of a learner or group of learners, for any liquor, dangerous object or [illegal] drug, if a fair and reasonable suspicion has been established— (a) that liquor, a dangerous object or [an illegal] a drug may be found on school premises or during a school activity; or (b) that one or more learners on school premises or [during] at a school activity are in possession of liquor, dangerous objects or [illegal] drugs.",
+   "source_id": "bela-act",
+   "ref": "section 8 (amending SASA section 8A(2))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 8A(2)"
+  },
+  {
+   "id": "s9-9-1-b",
+   "section": "9",
+   "heading": "Amends section 9(1)(b) of the South African Schools Act",
+   "role": "power",
+   "quote": "where a learner is accused of committing the following acts of serious misconduct— (i) murder and attempted murder; (ii) culpable homicide; (iii) any sexual offence including rape; (iv) robbery; (v) theft; (vi) assault with intent to do grievous bodily harm; (vii) breaking or entering any premises with an intent to harm a person; (viii) any offence under any law relating to the illicit possession of any dependence-producing drugs; or (ix) the conveyance or supply of dependence-producing drugs at school and to learners, which occurs on a school premises or at a school activity, and the learner has been formally charged by the South African Police Service, the governing body must suspend such learner immediately without granting the learner an opportunity to make representations in relation to the accusation of such serious misconduct.",
+   "source_id": "bela-act",
+   "ref": "section 9 (amending SASA section 9(1)(b))",
+   "label": "Proven",
+   "note": "Paragraph (b) of the substituted subsection (1).",
+   "amends": "SASA section 9(1)(b)"
+  },
+  {
+   "id": "s10-10-1",
+   "section": "10",
+   "heading": "Amends section 10(1) of the South African Schools Act",
+   "role": "limit",
+   "quote": "[No] Corporal punishment is abolished and no person may [administer] inflict or impose corporal punishment [at a school] to a learner at a school, during a school activity, or in a hostel accommodating learners of a school.",
+   "source_id": "bela-act",
+   "ref": "section 10 (amending SASA section 10(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 10(1)"
+  },
+  {
+   "id": "s10-10-2",
+   "section": "10",
+   "heading": "Amends section 10(2) of the South African Schools Act",
+   "role": "power",
+   "quote": "Any person who contravenes subsection (1) is guilty of an offence and liable on conviction to a [sentence which could be imposed for assault] fine or to imprisonment, or to both such fine and imprisonment, which a court may, in its discretion, determine after considering the circumstances of each case.",
+   "source_id": "bela-act",
+   "ref": "section 10 (amending SASA section 10(2))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 10(2)"
+  },
+  {
+   "id": "s11-10a-1",
+   "section": "11",
+   "heading": "Amends section 10A(1) of the South African Schools Act",
+   "role": "limit",
+   "quote": "A person may not conduct or participate in any initiation practices against a learner at a school, during a school activity, or in a hostel accommodating learners of a school.",
+   "source_id": "bela-act",
+   "ref": "section 11 (amending SASA section 10A(1))",
+   "label": "Proven",
+   "amends": "SASA section 10A(1)"
+  },
+  {
+   "id": "s12-12-3b",
+   "section": "12",
+   "heading": "Amends section 12(3B) of the South African Schools Act",
+   "role": "power",
+   "quote": "The Head of Department may, after consultation with the governing body of a public school, identify the school and recommend to the Member of the Executive Council that the school should be designated as a public school with a specialised focus on talent as contemplated in subsection (3)(a)(iii).",
+   "source_id": "bela-act",
+   "ref": "section 12 (amending SASA section 12(3B))",
+   "label": "Proven",
+   "amends": "SASA section 12(3B)"
+  },
+  {
+   "id": "s13-12a-2a-a",
+   "section": "13",
+   "heading": "Amends section 12A(2A)(a) of the South African Schools Act",
+   "role": "condition",
+   "quote": "The Member of the Executive Council must, within 30 days after receiving the representations referred to in subsection (2)(c), take a decision on whether or not to go ahead with the merger, and— (i) in writing, inform the schools in question, and their governing bodies, of the decision; and (ii) by means of the methods listed in subsection (2)(b), notify the parents associated with the schools, and the communities in which the schools are situated, of the decision.",
+   "source_id": "bela-act",
+   "ref": "section 13 (amending SASA section 12A(2A)(a))",
+   "label": "Proven",
+   "amends": "SASA section 12A(2A)(a)"
+  },
+  {
+   "id": "s14-21-3a",
+   "section": "14",
+   "heading": "Amends section 21(3A) of the South African Schools Act",
+   "role": "power",
+   "quote": "Notwithstanding the provisions of subsections (1)(c) and (3) and section 22, the Head of Department may, in consultation with the governing body, centrally procure identified learning and teaching support material for public schools on the basis of efficient, effective and economic utilisation of public funds or uniform norms and standards: Provided that the governing body— (a) may, subject to paragraph (b), procure identified learning and teaching support material from a supplier where such procurement will be more cost effective than the central procurement of such material by the Head of Department; and (b) must provide the Head of Department with documentary proof that the procurement of the identified learning and teaching support material from the supplier referred to in paragraph (a) will be more cost effective than the central procurement thereof by the Head of Department.",
+   "source_id": "bela-act",
+   "ref": "section 14 (amending SASA section 21(3A))",
+   "label": "Proven",
+   "amends": "SASA section 21(3A)"
+  },
+  {
+   "id": "s15-22-1",
+   "section": "15",
+   "heading": "Amends section 22(1) of the South African Schools Act",
+   "role": "power",
+   "quote": "The Head of Department may, on reasonable grounds, withdraw [a function] one or more functions of a governing body.",
+   "source_id": "bela-act",
+   "ref": "section 15 (amending SASA section 22(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 22(1)"
+  },
+  {
+   "id": "s15-22-2",
+   "section": "15",
+   "heading": "Amends section 22(2) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "The Head of Department may not take action [under] in terms of subsection (1) unless he or she has— (a) in writing, informed the governing body of his or her intention so to act and the reasons therefor; (b) granted the governing body a reasonable opportunity to make representations to him or her relating to such intention; [and] (c) given due consideration to any such representations received; and (d) informed the governing body of his or her final decision, in writing.",
+   "source_id": "bela-act",
+   "ref": "section 15 (amending SASA section 22(2))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 22(2)"
+  },
+  {
+   "id": "s15-22-3",
+   "section": "15",
+   "heading": "Amends section 22(3) of the South African Schools Act",
+   "role": "power",
+   "quote": "In cases of urgency, the Head of Department may act in terms of subsection (1) without prior communication to such governing body, if the Head of Department immediately thereafter— (a) furnishes the governing body with written reasons for his or her actions; (b) [gives] grants the governing body a reasonable opportunity to make representations to him or her relating to such actions; [and] (c) duly considers any such representations received; and (d) informs the governing body of his or her final decision, in writing.",
+   "source_id": "bela-act",
+   "ref": "section 15 (amending SASA section 22(3))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 22(3)"
+  },
+  {
+   "id": "s15-22-9",
+   "section": "15",
+   "heading": "Amends section 22(9) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "Any person aggrieved by a decision of the Head of Department in terms of this section may appeal against the decision to the Member of the Executive Council, and the Member of the Executive Council must communicate his or her decision to the aggrieved person within 30 days after receiving the appeal and must provide written reasons for his or her decision.",
+   "source_id": "bela-act",
+   "ref": "section 15 (amending SASA section 22(9))",
+   "label": "Proven",
+   "amends": "SASA section 22(9)"
+  },
+  {
+   "id": "s19-25-1",
+   "section": "19",
+   "heading": "Amends section 25(1) of the South African Schools Act",
+   "role": "power",
+   "quote": "The Head of Department may, on reasonable grounds, dissolve a governing body that has ceased to perform its functions in terms of this Act or any provincial law.",
+   "source_id": "bela-act",
+   "ref": "section 19 (amending SASA section 25(1))",
+   "label": "Proven",
+   "amends": "SASA section 25(1)"
+  },
+  {
+   "id": "s19-25-2",
+   "section": "19",
+   "heading": "Amends section 25(2) of the South African Schools Act",
+   "role": "limit",
+   "quote": "If the Head of Department acts in terms of subsection (1), he or she must appoint sufficiently qualified persons to perform all the functions of the governing body for a period not exceeding three months.",
+   "source_id": "bela-act",
+   "ref": "section 19 (amending SASA section 25(2))",
+   "label": "Proven",
+   "amends": "SASA section 25(2)"
+  },
+  {
+   "id": "s19-25-5",
+   "section": "19",
+   "heading": "Amends section 25(5) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "The Head of Department may not take action in terms of subsection (1) unless he or she has— (a) in writing, informed the governing body of his or her intention so to act and the reasons therefor; (b) granted the governing body a reasonable opportunity to make representations to him or her relating to such intention; (c) given due consideration to any such representations received; and (d) informed the governing body of his or her final decision, in writing.",
+   "source_id": "bela-act",
+   "ref": "section 19 (amending SASA section 25(5))",
+   "label": "Proven",
+   "amends": "SASA section 25(5)"
+  },
+  {
+   "id": "s19-25-7",
+   "section": "19",
+   "heading": "Amends section 25(7) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "Any person aggrieved by a decision of the Head of Department in terms of this section may appeal against the decision to the Member of the Executive Council, and the Member of the Executive Council must communicate his or her decision to the aggrieved person within 14 days after receiving the appeal and must provide written reasons for his or her decision.",
+   "source_id": "bela-act",
+   "ref": "section 19 (amending SASA section 25(7))",
+   "label": "Proven",
+   "amends": "SASA section 25(7)"
+  },
+  {
+   "id": "s20-26-1",
+   "section": "20",
+   "heading": "Amends section 26(1) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "Before a governing body discusses, or decides on, the recruitment or employment of staff, or the procurement of goods and services for a public school, a member must declare to the governing body any direct or indirect personal and financial interest that the member or any of his or her family members or close friends or business partners has, including— (a) a personal interest— (i) in an entity conducting business with the school; or (ii) in a business or a commercial or financial activity undertaken by the governing body of the school; (b) a financial or other obligation to an entity conducting business with the school; and (c) a gift, hospitality, sponsorship or other benefit received from an entity conducting business with the school.",
+   "source_id": "bela-act",
+   "ref": "section 20 (amending SASA section 26(1))",
+   "label": "Proven",
+   "amends": "SASA section 26(1)"
+  },
+  {
+   "id": "s21-27-2",
+   "section": "21",
+   "heading": "Amends section 27(2) of the South African Schools Act",
+   "role": "limit",
+   "quote": "No member of a governing body may be remunerated in any way for the performance of his or her duties or for the attendance of meetings and school activities.",
+   "source_id": "bela-act",
+   "ref": "section 21 (amending SASA section 27(2))",
+   "label": "Proven",
+   "amends": "SASA section 27(2)"
+  },
+  {
+   "id": "s22-28",
+   "section": "22",
+   "heading": "Amends section 28 of the South African Schools Act",
+   "role": "power",
+   "quote": "Subject to this Act, [and any applicable provincial law, the Member of the Executive Council] the Minister must, by notice in the [Provincial] Gazette, determine—",
+   "source_id": "bela-act",
+   "ref": "section 22 (amending SASA section 28)",
+   "label": "Proven",
+   "note": "Substitutes the words preceding paragraph (a) of section 28, which concerns the election of members of a governing body. Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 28"
+  },
+  {
+   "id": "s25-33-1",
+   "section": "25",
+   "heading": "Amends section 33(1) of the South African Schools Act",
+   "role": "power",
+   "quote": "The Member of the Executive Council may, by notice in the Provincial Gazette, close a public school.",
+   "source_id": "bela-act",
+   "ref": "section 25 (amending SASA section 33(1))",
+   "label": "Proven",
+   "amends": "SASA section 33(1)"
+  },
+  {
+   "id": "s26-36-2",
+   "section": "26",
+   "heading": "Amends section 36(2) of the South African Schools Act",
+   "role": "power",
+   "quote": "Despite subsection (1), a governing body may not, without the written approval of the Head of Department, enter into any loan, lease or overdraft agreement [so as to supplement the school fund, without the written approval of the Member of the Executive Council] for any purpose.",
+   "source_id": "bela-act",
+   "ref": "section 26 (amending SASA section 36(2))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 36(2)"
+  },
+  {
+   "id": "s27-37-1",
+   "section": "27",
+   "heading": "Amends section 37(1) of the South African Schools Act",
+   "role": "power",
+   "quote": "The governing body of a public school must establish a school fund and administer it in accordance with [directions] directives issued by the Head of Department.",
+   "source_id": "bela-act",
+   "ref": "section 27 (amending SASA section 37(1))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 37(1)"
+  },
+  {
+   "id": "s32-43-4",
+   "section": "32",
+   "heading": "Amends section 43(4) of the South African Schools Act",
+   "role": "power",
+   "quote": "If the [Member of the Executive Council] Head of Department deems it necessary, on just cause shown, he or she may— (a) authorise suitably qualified officers to conduct an investigation into the financial affairs of a public school and, where necessary, after consultation with the governing body, access documents relevant for the purposes of the investigation; (b) request the Auditor-General to undertake an audit of the records and financial statements of a public school; or (c) appoint forensic auditors or forensic investigators to conduct a forensic investigation into the financial affairs of a public school.",
+   "source_id": "bela-act",
+   "ref": "section 32 (amending SASA section 43(4))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 43(4)"
+  },
+  {
+   "id": "s33-46-4",
+   "section": "33",
+   "heading": "Amends section 46(4) of the South African Schools Act",
+   "role": "power",
+   "quote": "Any person who contravenes subsection (1) is guilty of an offence and liable, upon conviction, [liable] to a fine or to imprisonment for a period [of three] not exceeding 12 months, or to both a fine and such imprisonment.",
+   "source_id": "bela-act",
+   "ref": "section 33 (amending SASA section 46(4))",
+   "label": "Proven",
+   "note": "Section 46(1) of the South African Schools Act prohibits establishing or maintaining an independent school unless it is registered by the Head of Department. Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 46(4)"
+  },
+  {
+   "id": "s34-48-2",
+   "section": "34",
+   "heading": "Amends section 48(2) of the South African Schools Act",
+   "role": "power",
+   "quote": "The Member of the Executive Council may, out of funds appropriated by the provincial legislature for that purpose, grant a subsidy to an independent school, subject to conditions determined by the Member of the Executive Council.",
+   "source_id": "bela-act",
+   "ref": "section 34 (amending SASA section 48(2))",
+   "label": "Proven",
+   "amends": "SASA section 48(2)"
+  },
+  {
+   "id": "s35-51-1",
+   "section": "35",
+   "heading": "Home education",
+   "role": "condition",
+   "quote": "If the parent of a learner who is subject to compulsory attendance as contemplated in section 3(1) chooses to educate the learner at home, such parent must apply to the Head of Department for the registration of the learner to receive home education.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(1))",
+   "label": "Proven",
+   "amends": "SASA section 51(1)"
+  },
+  {
+   "id": "s35-51-2",
+   "section": "35",
+   "heading": "Home education",
+   "role": "condition",
+   "quote": "The Head of Department must approve the application and register the learner as contemplated in subsection (1)— (a) if he or she is satisfied that— (i) education at home, as provided for in this Act, is in the best interests of the learner; (ii) the parent understands what home education entails and accepts full responsibility for the implementation of home education for the learner; and (iii) the proposed home education programme is suitable for the learner’s age, grade level and ability and predominantly covers the acquisition of content and skills at least comparable to the relevant national curriculum determined by the Minister; and (b) if the parent undertakes to— (i) make suitable educational resources available to support the learner’s learning; (ii) monitor the learner’s academic progress; (iii) arrange for the learner’s educational attainment to be assessed by a competent assessor— (aa) at the end of each phase, up to the end of the year in which the learner reaches the age of 15 years or completes grade 9, whichever occurs first; and (bb) against a standard that is not inferior to the standard determined in the National Curriculum Statement; and (iv) submit to the Head of Department, at the end of each phase and as evidence of the learner’s educational attainment, the learner’s assessment report, signed by the competent assessor.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(2))",
+   "label": "Proven",
+   "amends": "SASA section 51(2)"
+  },
+  {
+   "id": "s35-51-3",
+   "section": "35",
+   "heading": "Home education",
+   "role": "power",
+   "quote": "In considering the application, the Head of Department may, on just cause shown and after notification to the parent, require a delegated official to conduct a pre-registration consultation with the parents and learner to verify the information supplied in the application documentation and to provide support, where necessary, with the application process.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(3))",
+   "label": "Proven",
+   "amends": "SASA section 51(3)"
+  },
+  {
+   "id": "s35-51-4",
+   "section": "35",
+   "heading": "Home education",
+   "role": "power",
+   "quote": "If the Head of Department is satisfied that the parent does not meet the requirements set out in subsection (2), or if the outcome of the process set out in subsection (3) fails to satisfy the Head of Department that home education is in the best interests of the learner, the Head of Department must decline to register a learner to receive home education.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(4))",
+   "label": "Proven",
+   "amends": "SASA section 51(4)"
+  },
+  {
+   "id": "s35-51-5",
+   "section": "35",
+   "heading": "Home education",
+   "role": "condition",
+   "quote": "If a parent educates a learner at home, and that learner has, at the time of the commencement of this section, not been registered as contemplated in this section, the parent must, within 30 days after the commencement of this section, apply to the Head of Department for the registration of the learner to receive home education.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(5))",
+   "label": "Proven",
+   "amends": "SASA section 51(5)"
+  },
+  {
+   "id": "s35-51-6",
+   "section": "35",
+   "heading": "Home education",
+   "role": "safeguard",
+   "quote": "If the Head of Department does not respond within 60 days of receipt of an application for home education as contemplated in subsections (1) and (5), the application shall be deemed to have been approved, on condition that the applicant must be able, on request, to produce proof that an application for registration to receive home education was submitted.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(6))",
+   "label": "Proven",
+   "amends": "SASA section 51(6)"
+  },
+  {
+   "id": "s35-51-9",
+   "section": "35",
+   "heading": "Home education",
+   "role": "limit",
+   "quote": "A parent who wishes to continue educating a learner at home after the learner has reached the age of 15 years or has completed grade 9, whichever occurs first, or who wishes to start educating such learner at home at such time, is not required to apply for registration, as contemplated in subsections (1) and (5), or to notify the Head of Department, as contemplated in subsection (8).",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(9))",
+   "label": "Proven",
+   "amends": "SASA section 51(9)"
+  },
+  {
+   "id": "s35-51-12",
+   "section": "35",
+   "heading": "Home education",
+   "role": "power",
+   "quote": "The Head of Department must cancel a learner’s registration to receive home education if, after investigation, the Head of Department is satisfied that home education is no longer in the best interests of the learner.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(12))",
+   "label": "Proven",
+   "amends": "SASA section 51(12)"
+  },
+  {
+   "id": "s35-51-13",
+   "section": "35",
+   "heading": "Home education",
+   "role": "safeguard",
+   "quote": "The Head of Department may not decline to register a learner, as contemplated in subsection (4), or cancel the registration of a learner, as contemplated in subsection (12), before— (a) informing the parent, in writing, of his or her intention so to act and the reasons therefor; (b) granting the parent a reasonable opportunity to make representations to him or her, which opportunity must include discussions relating to such intention; (c) giving due consideration to any such representations received; and (d) providing the parent with written reasons for his or her decision.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(13))",
+   "label": "Proven",
+   "amends": "SASA section 51(13)"
+  },
+  {
+   "id": "s35-51-14",
+   "section": "35",
+   "heading": "Home education",
+   "role": "safeguard",
+   "quote": "The parent of a learner may appeal to the Member of the Executive Council, within 30 days of receiving notice— (i) that the Head of Department has declined the application to register the learner to receive home education; or (ii) that the Head of Department has cancelled the learner’s registration to receive home education. (b) If the parent of a learner is of the opinion that any decision of the Head of Department in relation to the home education of the learner in question is unreasonable, such parent may appeal to the Member of the Executive Council within 30 days of receiving notice of such decision.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(14))",
+   "label": "Proven",
+   "note": "Paragraphs (a) and (b) of subsection (14).",
+   "amends": "SASA section 51(14)"
+  },
+  {
+   "id": "s35-51-16",
+   "section": "35",
+   "heading": "Home education",
+   "role": "power",
+   "quote": "The Minister may make regulations relating to registration for, and the administration of, home education.",
+   "source_id": "bela-act",
+   "ref": "section 35 (amending SASA section 51(16))",
+   "label": "Proven",
+   "amends": "SASA section 51(16)"
+  },
+  {
+   "id": "s36-59-2",
+   "section": "36",
+   "heading": "Amends section 59(2) of the South African Schools Act",
+   "role": "power",
+   "quote": "Every school must provide such information about the school as is reasonably required by the Head of Department, or by the Director-General of the [national] Department of Basic Education in consultation with the Head of Department.",
+   "source_id": "bela-act",
+   "ref": "section 36 (amending SASA section 59(2))",
+   "label": "Proven",
+   "note": "Words in square brackets are omissions from the existing enactment.",
+   "amends": "SASA section 59(2)"
+  },
+  {
+   "id": "s36-59-3",
+   "section": "36",
+   "heading": "Amends section 59(3) of the South African Schools Act",
+   "role": "power",
+   "quote": "If, when applying for admission to a public school or for exemption from the payment of school fees, the parent of a learner, or any other person— (a) submits or provides information which he or she knows to be false or misleading; (b) submits a document which he or she knows to be forged; or (c) submits a document and claims that it is a true copy of the original when in fact it is not a true copy, such person is guilty of an offence and liable, upon conviction, to a fine or to imprisonment for a period not exceeding 12 months, or to both a fine and such imprisonment.",
+   "source_id": "bela-act",
+   "ref": "section 36 (amending SASA section 59(3))",
+   "label": "Proven",
+   "amends": "SASA section 59(3)"
+  },
+  {
+   "id": "s37-59a-1",
+   "section": "37",
+   "heading": "Amends section 59A(1) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "If a dispute arises between the Head of Department and a governing body, the following procedure must be followed: (a) All attempts must be made by the parties to resolve the dispute informally. (b) If the parties are unable to resolve the dispute informally as referred to in paragraph (a), the following steps must be taken: (i) The aggrieved party must give the other party written notice of the dispute; and (ii) such notice must include a description of the issues involved in the dispute and a proposed resolution thereof. (c) If the dispute has not been resolved within 14 days after the issuing of the written notice contemplated in paragraph (b), each party must nominate a representative within seven days, and those representatives must meet within 14 days after their nomination in order to resolve the dispute. (d) If the parties cannot resolve the dispute as contemplated in paragraphs (a), (b) and (c), the governing body may appeal to the Member of the Executive Council against the decision that gave rise to the dispute. (e) If an appeal contemplated in paragraph (d) has been received, the Member of the Executive Council must, within 30 days after receiving such appeal, consider and decide on the matter and, in writing, inform the governing body of the outcome of the appeal.",
+   "source_id": "bela-act",
+   "ref": "section 37 (amending SASA section 59A(1))",
+   "label": "Proven",
+   "amends": "SASA section 59A(1)"
+  },
+  {
+   "id": "s39-61-1-aa-af",
+   "section": "39",
+   "heading": "Amends section 61(1)(aA)–(aF) of the South African Schools Act",
+   "role": "power",
+   "quote": "(aA) on the management of learner pregnancy; (aB) on the admission of learners to public schools; (aC) on the prohibition of the payment of unauthorised remuneration or the giving of other financial benefits, or benefits in kind to certain employees; (aD) on the minimum norms and standards for provincial educator development institutes and district educator development centres; (aE) on the organisation, roles and responsibilities of education districts; (aF) on a national education information system;",
+   "source_id": "bela-act",
+   "ref": "section 39 (amending SASA section 61(1)(aA)–(aF))",
+   "label": "Proven",
+   "note": "Paragraphs inserted into section 61(1), which begins \"The Minister may make regulations—\".",
+   "amends": "SASA section 61(1)(aA)–(aF)"
+  },
+  {
+   "id": "s39-61-2",
+   "section": "39",
+   "heading": "Amends section 61(2) of the South African Schools Act",
+   "role": "power",
+   "quote": "The regulations contemplated in subsection (1) may provide that any person who contravenes a provision thereof or fails to comply therewith is guilty of an offence and liable, on conviction, to a fine or to imprisonment for a period not exceeding six months, or to both a fine and such imprisonment.",
+   "source_id": "bela-act",
+   "ref": "section 39 (amending SASA section 61(2))",
+   "label": "Proven",
+   "amends": "SASA section 61(2)"
+  },
+  {
+   "id": "s39-61-3",
+   "section": "39",
+   "heading": "Amends section 61(3) of the South African Schools Act",
+   "role": "safeguard",
+   "quote": "Any regulation made under subsection (1)(aA) and (aB) must, before publication in the Gazette, be tabled in Parliament.",
+   "source_id": "bela-act",
+   "ref": "section 39 (amending SASA section 61(3))",
+   "label": "Proven",
+   "amends": "SASA section 61(3)"
+  },
+  {
+   "id": "s43-7-1",
+   "section": "43",
+   "heading": "Amends section 7(1) of the Employment of Educators Act",
+   "role": "condition",
+   "quote": "In the making of any appointment, [or] in any promotion, and in the filling of any post on any educator establishment under this Act, due regard shall be had to equality, equity and the other democratic values and principles which are contemplated in section 195(1) of the Constitution of the Republic of South Africa, 1996 [(Act No. 108 of 1996)], and which include the following factors[, namely—]:",
+   "source_id": "bela-act",
+   "ref": "section 43 (amending EoEA section 7(1))",
+   "label": "Proven",
+   "note": "Substitutes the opening words of section 7(1) of the Employment of Educators Act. Words in square brackets are omissions from the existing enactment.",
+   "amends": "EoEA section 7(1)"
+  },
+  {
+   "id": "s49-19-1",
+   "section": "49",
+   "heading": "Amends section 19(1) of the Employment of Educators Act",
+   "role": "limit",
+   "quote": "An educator may not— (a) conduct business with the State; or (b) be a director of a public or private company conducting business with the State.",
+   "source_id": "bela-act",
+   "ref": "section 49 (amending EoEA section 19(1))",
+   "label": "Proven",
+   "amends": "EoEA section 19(1)"
+  },
+  {
+   "id": "s49-19-2",
+   "section": "49",
+   "heading": "Amends section 19(2) of the Employment of Educators Act",
+   "role": "power",
+   "quote": "A contravention of subsection (1)— (a) is an offence, and any person found guilty of such offence is liable, on conviction, to a fine or to imprisonment for a period not exceeding five years, or to both a fine and such imprisonment; and (b) constitutes serious misconduct, and the employer must terminate the employment of any person who is alleged to have contravened the subsection and who, during a disciplinary process, is found guilty of such misconduct.",
+   "source_id": "bela-act",
+   "ref": "section 49 (amending EoEA section 19(2))",
+   "label": "Proven",
+   "amends": "EoEA section 19(2)"
+  },
+  {
+   "id": "s54",
+   "section": "54",
+   "heading": "Short title",
+   "role": "commencement",
+   "quote": "This Act is called the Basic Education Laws Amendment Act, 2024, and comes into operation on a date fixed by the President by proclamation in the Gazette.",
+   "source_id": "bela-act",
+   "ref": "section 54",
+   "label": "Proven"
+  }
+ ],
+ "assurances": [
+  {
+   "id": "a1",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-12-20",
+   "quote": "Importantly, the Constitution says that every person has the right to receive education in the official language or languages of their choice where reasonably practicable.",
+   "source_id": "bela-pres-2024-12-20",
+   "ref": "statement of 2024-12-20",
+   "label": "Proven"
+  },
+  {
+   "id": "a2",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-12-20",
+   "quote": "In the application of this law, we must ensure that no language is diminished. Rather, we must work to ensure that all official languages are valued and promoted.",
+   "source_id": "bela-pres-2024-12-20",
+   "ref": "statement of 2024-12-20",
+   "label": "Proven"
+  },
+  {
+   "id": "a3",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-12-20",
+   "quote": "I accordingly advised them that I would proceed to sign a Presidential Proclamation to bring the Basic Education Laws Amendment Act into operation from today.",
+   "source_id": "bela-pres-2024-12-20",
+   "ref": "statement of 2024-12-20",
+   "label": "Proven"
+  },
+  {
+   "id": "a4",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-12-20",
+   "quote": "I have also instructed the Minister to do what is necessary, as is customary with any law, to ensure that the timeframe of implementation – particularly with regard to the preparedness of the system for universal Grade R access – and the consequential regulations setting out the norms and standards are prepared.",
+   "source_id": "bela-pres-2024-12-20",
+   "ref": "statement of 2024-12-20",
+   "label": "Proven"
+  },
+  {
+   "id": "a5",
+   "speaker": "President Cyril Ramaphosa",
+   "date": "2024-12-20",
+   "quote": "All bodies and all officials responsible for the implementation of this Act are required at all times to act in accordance with the Constitution, the law and the relevant policies and regulations.",
+   "source_id": "bela-pres-2024-12-20",
+   "ref": "statement of 2024-12-20",
+   "label": "Proven"
+  },
+  {
+   "id": "a6",
+   "speaker": "Minister of Basic Education, written reply NW2916",
+   "date": "2025-06-10",
+   "quote": "It must be emphasised, however, that the implementation of the BELA Act itself commenced on 24 December 2024, as proclaimed by the President in terms of section 54 of the Act (Proclamation Notice 237 of 2024, published in Government Gazette No. 51836 of 24 December 2024). While the development of national regulations, norms and standards and policy will support implementation, the absence of regulations does not delay or suspend implementation of the 2024 amendments to the South African Schools Act and Employment of Educators Act, which have been in force and effect since 24 December 2025.",
+   "source_id": "bela-nw2916",
+   "ref": "Reply to NW2916",
+   "label": "Proven",
+   "note": "The reply gives both 24 December 2024 and 24 December 2025."
+  },
+  {
+   "id": "a7",
+   "speaker": "Minister of Basic Education, written reply NW2916",
+   "date": "2025-06-10",
+   "quote": "Following the public comment period and internal revision processes, the Minister of Basic Education hopes to gazette the finalised regulations before the end of the 2025 calendar year with these taking effect from the beginning of the 2026 school year.",
+   "source_id": "bela-nw2916",
+   "ref": "Reply to NW2916",
+   "label": "Proven"
+  },
+  {
+   "id": "a8",
+   "speaker": "Ms Joy Maimela, Chairperson of the Portfolio Committee on Basic Education",
+   "date": "2025-12-02",
+   "quote": "The implementation of the Act and the swift finalisation of the regulations are key focus areas for the committee,",
+   "source_id": "bela-parl-2025-12-02",
+   "ref": "statement of 2025-12-02",
+   "label": "Proven"
+  },
+  {
+   "id": "a9",
+   "speaker": "Minister of Basic Education, written reply CW1612",
+   "date": "2026-01-06",
+   "quote": "Since commencement of the Basic Education Laws Amendment Act, 2024 (BELA Act), the Department of Basic Education (DBE) has conducted training for provincial and district officials to ensure a common understanding of the Act and its implications, and this training has been cascaded to school principals and School Governing Bodies (SGBs).",
+   "source_id": "bela-cw1612",
+   "ref": "Reply to CW1612",
+   "label": "Proven"
+  },
+  {
+   "id": "a10",
+   "speaker": "Minister of Basic Education, written reply NW6541",
+   "date": "2026-01-07",
+   "quote": "The Department of Basic Education (DBE) is implementing a structured, legally compliant and system-wide set of support measures and safeguards to secure Mother Tongue-based Bilingual Education (MTbBE) and multilingualism, while ensuring that language policies of public schools respond to changing language needs in communities, in line with the South African Schools Act, 1996 (SASA), as amended by the Basic Education Laws Amendment Act, 2024 (BELA Act), read with the Norms and Standards for Language Policy in Public Schools.",
+   "source_id": "bela-nw6541",
+   "ref": "Reply to NW6541",
+   "label": "Proven"
+  },
+  {
+   "id": "a11",
+   "speaker": "Minister of Basic Education, written reply NW6802",
+   "date": "2026-01-07",
+   "quote": "South African courts have consistently confirmed that these constitutional rights apply to all children in South Africa, and are not limited by citizenship, immigration status or the possession of identity or birth documentation.",
+   "source_id": "bela-nw6802",
+   "ref": "Reply to NW6802",
+   "label": "Proven"
+  },
+  {
+   "id": "a12",
+   "speaker": "Minister of Basic Education, written reply NW975",
+   "date": "2026-03-18",
+   "quote": "In terms of SASA, public schools must admit learners and serve their educational requirements without unfair discrimination, while language policies must be developed and applied within the framework of the law and with due regard to the best interests of learners, equality, equity, available capacity and the needs of the broader community.",
+   "source_id": "bela-nw975",
+   "ref": "Reply to NW975",
+   "label": "Proven"
+  },
+  {
+   "id": "a13",
+   "speaker": "Minister of Basic Education, written reply NW2496",
+   "date": "2026-07-22",
+   "quote": "In terms of section 51(6) of the South African Schools Act, 1996, as amended, if the Head of Department does not respond within 60 days of receipt of an application for home education, the application is deemed to have been approved, provided that the applicant is able, on request, to produce proof that an application was submitted.",
+   "source_id": "bela-nw2496",
+   "ref": "Reply to NW2496",
+   "label": "Proven"
+  },
+  {
+   "id": "a14",
+   "speaker": "Minister of Basic Education Siviwe Gwarube",
+   "date": "2026-08-18",
+   "quote": "The BELA Act is law and its implementation is continuing. Our responsibility is to ensure that implementation is lawful, responsible and workable, and that the schools, governing bodies and education officials who must give effect to the law have clear and practical guidance.",
+   "source_id": "bela-regs-2026",
+   "ref": "statement of 2026-08-18",
+   "label": "Proven"
+  },
+  {
+   "id": "a15",
+   "speaker": "Minister of Basic Education, written reply NW4469",
+   "date": "2026-09-08",
+   "quote": "The continued development of supporting instruments does not, in itself, defer statutory obligations that are already applicable. Implementation and enforcement must nevertheless comply with the conditions, timeframes and procedural safeguards contained in the relevant provisions.",
+   "source_id": "bela-nw4469",
+   "ref": "Reply to NW4469",
+   "label": "Proven"
+  },
+  {
+   "id": "a16",
+   "speaker": "Minister of Basic Education, written reply NW4328",
+   "date": "2026-09-16",
+   "quote": "The President subsequently brought the Basic Education Laws Amendment Act into operation in full on 24 December 2024.",
+   "source_id": "bela-nw4328",
+   "ref": "Reply to NW4328",
+   "label": "Proven"
+  },
+  {
+   "id": "a17",
+   "speaker": "Ms Joy Maimela, Chairperson of the Portfolio Committee on Basic Education",
+   "date": "2026-11-10",
+   "quote": "We are not satisfied with the fact that there are still a considerable number of schools that have not finalised the process of reviewing their admission and language policies. This is a critical time when parents are applying for admission for their children, and if these admission and language policies are not reviewed and are not aligned to the current tenets of the legislation, parents may be prejudiced by the previous policies,",
+   "source_id": "bela-parl-2026-11-10",
+   "ref": "statement of 2026-11-10",
+   "label": "Proven"
+  },
+  {
+   "id": "a18",
+   "speaker": "Minister of Basic Education, written reply NW6274",
+   "date": "2026-12-03",
+   "quote": "The Basic Education Laws Amendment Act, Act 32 of 2024, came fully into operation on 24 December 2024. Its implementation is not solely dependent on the promulgation of the supporting regulations.",
+   "source_id": "bela-nw6274",
+   "ref": "Reply to NW6274",
+   "label": "Proven"
+  },
+  {
+   "id": "a19",
+   "speaker": "Minister of Basic Education, written reply NW6274",
+   "date": "2026-12-03",
+   "quote": "Significant progress has been made in developing the eight sets of supporting regulations. Seven sets of draft regulations have been published for public comment, while work continues on finalising the draft Home Education Regulations for consultation. These processes are at different stages of completion. While I recognise the importance of finalising the regulations expeditiously, it would be irresponsible to prescribe a definitive promulgation date before the applicable consultation, legal vetting and other statutory processes have been concluded.",
+   "source_id": "bela-nw6274",
+   "ref": "Reply to NW6274",
+   "label": "Proven"
+  }
+ ],
+ "pairs": [
+  {
+   "id": "p1",
+   "title": "Admission policy and final authority to admit",
+   "clause_ids": [
+    "s4-5-5",
+    "s4-5-9",
+    "s4-5-10",
+    "s4-5-11",
+    "s4-5-12",
+    "s4-5-13"
+   ],
+   "assurance_ids": [
+    "a12",
+    "a5",
+    "a17"
+   ],
+   "power_granted": {
+    "summary": "The governing body determines the admission policy, taking into account listed and other factors. The Head of Department, after consultation with the governing body, has the final authority to admit a learner, subject to appeal to the Member of the Executive Council.",
+    "limits": [
+     "after consultation with the governing body of the school",
+     "subject to subsection (9)",
+     "within 14 days after receiving the decision of the Head of Department",
+     "the admission policy shall remain valid and applicable"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "As at 31 August 2026, 11 732 schools had updated their admissions policies and 11 600 had reviewed their language policies.",
+     "label": "Proven",
+     "source_id": "bela-nw6274",
+     "ref": "Reply to NW6274",
+     "quote": "As at 31 August 2026, the Department reported that 11 732 schools had updated their admissions policies and 11 600 schools had reviewed their language policies."
+    },
+    {
+     "fact": "On 10 November 2026 the Department reported that 11 715 admission-policy reviews and 11 657 language-policy reviews remained outstanding.",
+     "label": "Proven",
+     "source_id": "bela-parl-2026-11-10",
+     "ref": "Statement of 10 November 2026",
+     "quote": "According to the department, 11 715 admission-policy reviews and 11 657 language-policy reviews remained outstanding."
+    },
+    {
+     "fact": "A High Court granted interim relief concerning a Head of Department's placement of 78 learners at a North West school.",
+     "label": "Established",
+     "source_id": "swart-sheria",
+     "ref": "Order, paragraph [72]"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Language policy and directions to adopt more than one language of instruction",
+   "clause_ids": [
+    "s5-6-2",
+    "s5-6-5",
+    "s5-6-7",
+    "s5-6-8",
+    "s5-6-9",
+    "s5-6-11",
+    "s5-6-12",
+    "s5-6-14"
+   ],
+   "assurance_ids": [
+    "a1",
+    "a2",
+    "a10",
+    "a12"
+   ],
+   "power_granted": {
+    "summary": "The governing body may determine the language policy subject to subsection (7). The Head of Department may, where practicable, direct a public school to adopt more than one language of instruction.",
+    "limits": [
+     "where it is practicable to do so and subject to subsection (5)",
+     "The Head of Department may not act in terms of subsection (7) unless",
+     "conducted a public hearing, on reasonable notice",
+     "before his or her directive is implemented, take all necessary steps to ensure that the public school concerned receives the necessary resources",
+     "within 14 days after receiving the directive"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "As at 31 August 2026, 11 732 schools had updated their admissions policies and 11 600 had reviewed their language policies.",
+     "label": "Proven",
+     "source_id": "bela-nw6274",
+     "ref": "Reply to NW6274",
+     "quote": "As at 31 August 2026, the Department reported that 11 732 schools had updated their admissions policies and 11 600 schools had reviewed their language policies."
+    },
+    {
+     "fact": "On 10 November 2026 the Department reported that 11 715 admission-policy reviews and 11 657 language-policy reviews remained outstanding.",
+     "label": "Proven",
+     "source_id": "bela-parl-2026-11-10",
+     "ref": "Statement of 10 November 2026",
+     "quote": "According to the department, 11 715 admission-policy reviews and 11 657 language-policy reviews remained outstanding."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Admission without required documents",
+   "clause_ids": [
+    "s4-5-1",
+    "s4-5-1a",
+    "s4-5-1b"
+   ],
+   "assurance_ids": [
+    "a11"
+   ],
+   "power_granted": {
+    "summary": "A learner whose parent or guardian has not provided required documents shall nonetheless be allowed to attend school.",
+    "limits": [
+     "without unfairly discriminating in any way",
+     "The principal of the school must advise the parent or guardian to secure the required documents"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "The Minister reported 253 618 foreign learners in the public school sector in 2025.",
+     "label": "Proven",
+     "source_id": "bela-nw6802",
+     "ref": "Reply to NW6802",
+     "quote": "Table 1 indicates that there are 253 618 foreign learners and 3 240 foreign educators in the public school sector in 2025."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Commencement and supporting regulations",
+   "clause_ids": [
+    "s54",
+    "s39-61-1-aa-af",
+    "s39-61-2",
+    "s39-61-3"
+   ],
+   "assurance_ids": [
+    "a3",
+    "a4",
+    "a6",
+    "a7",
+    "a8",
+    "a9",
+    "a14",
+    "a15",
+    "a16",
+    "a18",
+    "a19"
+   ],
+   "power_granted": {
+    "summary": "The Act comes into operation on a date fixed by the President by proclamation. It adds matters on which the Minister may make regulations, which may create offences punishable by up to six months' imprisonment.",
+    "limits": [
+     "on a date fixed by the President by proclamation in the Gazette",
+     "not exceeding six months",
+     "must, before publication in the Gazette, be tabled in Parliament"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "Proclamation Notice 237 of 2024 was published in Government Gazette No. 51836 on 24 December 2024.",
+     "label": "Proven",
+     "source_id": "bela-proc",
+     "ref": "Proclamation Notice 237 of 2024"
+    },
+    {
+     "fact": "On 3 December 2026 seven of eight sets of draft supporting regulations had been published for public comment, and the Minister declined to give a definitive promulgation date.",
+     "label": "Proven",
+     "source_id": "bela-nw6274",
+     "ref": "Reply to NW6274"
+    },
+    {
+     "fact": "PMG recorded that the Department had missed a court-ordered deadline of 10 October 2026 for the school capacity regulations.",
+     "label": "Established",
+     "source_id": "bela-pmg43984",
+     "ref": "Meeting summary, 10 November 2026",
+     "note": "The same record notes that a committee member referred to a deadline of 9 October 2026. The court order itself was not located."
+    }
+   ],
+   "comparison": {
+    "clause_states": "Regulations under section 61(1)(aA) and (aB) must be tabled in Parliament before publication.",
+    "assurance_states": "In June 2025 the Minister hoped to gazette finalised regulations before the end of 2025. In December 2026 the Minister said it would be irresponsible to prescribe a definitive promulgation date.",
+    "difference_recorded": "The Minister's stated position on timing changed between the two replies. Both replies say the absence of regulations does not suspend the Act.",
+    "label": "Established"
+   }
+  },
+  {
+   "id": "p5",
+   "title": "Home education registration",
+   "clause_ids": [
+    "s35-51-1",
+    "s35-51-2",
+    "s35-51-3",
+    "s35-51-4",
+    "s35-51-6",
+    "s35-51-12",
+    "s35-51-13",
+    "s35-51-14"
+   ],
+   "assurance_ids": [
+    "a13"
+   ],
+   "power_granted": {
+    "summary": "A parent choosing home education for a learner subject to compulsory attendance must apply for registration. The Head of Department must approve if listed conditions are met and may decline or cancel registration after a stated procedure.",
+    "limits": [
+     "on just cause shown and after notification to the parent",
+     "the application shall be deemed to have been approved",
+     "after investigation",
+     "within 30 days of receiving notice"
+    ],
+    "label": "Proven"
+   },
+   "enforcement": [
+    {
+     "fact": "6 426 learners were registered for home education between 25 December 2024 and 24 March 2026.",
+     "label": "Proven",
+     "source_id": "bela-nw2496",
+     "ref": "Reply to NW2496",
+     "quote": "The Department of Basic Education has advised that, based on information received from Provincial Education Departments, 6 426 learners were registered for home education during the period 25 December 2024 to 24 March 2026."
+    }
+   ]
+  }
+ ],
+ "related_instruments": [
+  {
+   "title": "South African Schools Act 84 of 1996, consolidated as amended",
+   "gazette": "Updated to 51836",
+   "date": "2024-12-24",
+   "status": "In operation",
+   "source_id": "bela-sasa",
+   "ref": "Cover page",
+   "label": "Proven"
+  },
+  {
+   "title": "Draft regulations supporting the BELA Act",
+   "gazette": "Various",
+   "date": "2026-12-03",
+   "status": "Seven of eight sets published in draft for public comment",
+   "source_id": "bela-nw6274",
+   "ref": "Reply to NW6274",
+   "label": "Proven"
+  }
+ ],
+ "enforcement": [
+  {
+   "fact": "The Minister reported 442 405 outstanding placements in November 2025 and 78 704 in November 2026, and cautioned that the difference cannot be attributed solely to the amendments.",
+   "label": "Proven",
+   "source_id": "bela-nw6274",
+   "ref": "Reply to NW6274",
+   "quote": "The Department's national admissions statistics for November 2025 recorded 442 405 outstanding placements, compared with 78 704 reported in November 2026. While encouraging, this difference must be interpreted with due regard to the comparability of the data and cannot be attributed solely to the legislative amendments."
+  }
+ ],
+ "court_rulings": [
+  {
+   "id": "c1",
+   "court": "Constitutional Court of South Africa",
+   "parties": "Pestalozzi Trust v Speaker of the National Assembly and Others",
+   "case": "CCT 179/25",
+   "date": "2026-08-04",
+   "status": "Pending",
+   "outcome": "Parliament's Constitutional and Legal Services Office told an NCOP committee that the Pestalozzi Trust alleges Parliament and the nine provincial legislatures failed to fulfil their public participation obligations, that the application is opposed, and that no hearing date had been allocated. The Constitutional Court's pending list for the week ending 21 August 2026 records the matter as received on 1 July 2025.",
+   "source_id": "cc-pending",
+   "ref": "Item 20",
+   "label": "Established",
+   "note": "The applicant's allegations are its own. The status is recorded from PMG's meeting summary.",
+   "also": [
+    {
+     "source_id": "bela-pmg43430",
+     "ref": "Meeting summary, 4 August 2026"
+    },
+    {
+     "source_id": "bela-pest",
+     "ref": "Statement of 10 July 2026"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "court": "High Court of South Africa, North West Division, Mahikeng",
+   "parties": "Swartruggens Gekombineerde Skool and Another v Head of Department for Education in North West Province and Others",
+   "case": "2026-015857",
+   "date": "2026-04-08",
+   "status": "Interim order",
+   "outcome": "The Court suspended and interdicted enforcement of the Head of Department's decision to place 78 learners at the school pending Part B, ordered that the learners remain at the school in the meantime, and granted a supervisory order (structural interdict). The judgment discusses section 5(5) of the South African Schools Act as amended by the BELA Act.",
+   "source_id": "swart-sheria",
+   "ref": "Paragraphs [30] and [72]",
+   "label": "Established",
+   "quote": "The enforcement of the decision of the first respondent to place 78 learners for admission with the first applicant is suspended and interdicted pending the final determination of Part B of this application.",
+   "note": "Read from a copy on a third-party case-law site. That site cites the judgment as [2026] ZANWHC 305; the neutral citation could not be confirmed on SAFLII."
+  },
+  {
+   "id": "c3",
+   "court": "High Court of South Africa, North West Division",
+   "parties": "Swartruggens school governing body contempt application against the North West education department",
+   "case": "Contempt application",
+   "date": "2026-09-07",
+   "status": "Reported settlement",
+   "outcome": "FEDSAS stated that on 7 September 2026 the Court ordered the provincial department and its head to submit remaining reports and documentation within five calendar days and to explain non-compliance on 29 October 2026. News24 reported on 7 November 2026 that the department had reached an out-of-court settlement.",
+   "source_id": "bela-fedsas",
+   "ref": "Statement of 8 September 2026",
+   "label": "Alleged",
+   "note": "Recorded from a supporting organisation's statement and a press headline and summary. The court order and settlement were not located.",
+   "also": [
+    {
+     "source_id": "bela-n24",
+     "ref": "Report of 7 November 2026"
+    }
+   ]
+  }
+ ],
+ "discrepancies": [
+  {
+   "topic": "Commencement date",
+   "text": "gov.za publishes 29 December 2024. Proclamation Notice 237 of 2024, published in Government Gazette No. 51836 of 24 December 2024, determines the date of publication of the proclamation as the date of operation. The President's statement of 20 December 2024 said the Act would come into operation \"from today\". The consolidated South African Schools Act and ministerial replies NW4469, NW4328 and NW6274 give 24 December 2024. Reply NW2916 gives 24 December 2024 and then 24 December 2025.",
+   "sources": [
+    {
+     "source_id": "bela-page",
+     "ref": "Commencement field"
+    },
+    {
+     "source_id": "bela-proc",
+     "ref": "Proclamation Notice 237 of 2024"
+    },
+    {
+     "source_id": "bela-pres-2024-12-20",
+     "ref": "Statement of 20 December 2024"
+    },
+    {
+     "source_id": "bela-sasa",
+     "ref": "Cover page"
+    },
+    {
+     "source_id": "bela-nw2916",
+     "ref": "Reply to NW2916"
+    },
+    {
+     "source_id": "bela-nw4469",
+     "ref": "Reply to NW4469"
+    },
+    {
+     "source_id": "bela-nw4328",
+     "ref": "Reply to NW4328"
+    },
+    {
+     "source_id": "bela-nw6274",
+     "ref": "Reply to NW6274"
+    }
+   ],
+   "label": "Disputed"
+  }
+ ],
+ "cross_links": [
+  {
+   "site": "politicianwatch",
+   "reason": "Profiles of the office-bearers who made the statements quoted here."
+  },
+  {
+   "site": "publicfunds",
+   "reason": "Public spending records for basic education."
+  },
+  {
+   "site": "tenderwatch",
+   "reason": "Tender records, where central procurement of learning material is applied."
+  }
+ ]
+}

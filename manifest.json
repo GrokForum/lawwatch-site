@@ -1,0 +1,82 @@
+{
+  "schema": "lawwatch.manifest/v1",
+  "site_id": "lawwatch-sa",
+  "name": "LawWatch SA",
+  "status": "DRAFT",
+  "data_as_of": "2026-12-28",
+  "indexable": false,
+  "methodology_url": "https://lawwatch.grokforum.site/method/",
+  "privacy_url": "https://lawwatch.grokforum.site/privacy/",
+  "sitemap_url": "https://lawwatch.grokforum.site/sitemap.xml",
+  "llms_url": "https://lawwatch.grokforum.site/llms.txt",
+  "licence_code": "AGPL-3.0",
+  "licence_data": "CC BY-SA 4.0",
+  "contact": "privacy@grokforum.site",
+  "pages": [
+    "/",
+    "/instruments/",
+    "/clauses/",
+    "/assurances/",
+    "/commencement/",
+    "/courts/",
+    "/sources/",
+    "/method/",
+    "/privacy/",
+    "/instruments/expropriation-act-2024/",
+    "/instruments/nhi-act-2023/",
+    "/instruments/bela-act-2024/",
+    "/instruments/employment-equity-amendment-act-2022/",
+    "/instruments/bbbee-act-2003/",
+    "/instruments/public-procurement-act-2024/"
+  ],
+  "datasets": [
+    {
+      "id": "sources",
+      "file": "data/sources.json",
+      "sha256": "bb5415c9664cdaf4128a3467d74769098e7f81660d95e21868627041559c384d",
+      "published_in_site": true
+    },
+    {
+      "id": "cross_check",
+      "file": "data/cross_check.json",
+      "sha256": "30a504d71613b79a61ff0a9d8d06c035d06e5ce90f25862ad2f70ffc2e0ce080",
+      "published_in_site": true
+    },
+    {
+      "id": "instruments/expropriation-act-2024",
+      "file": "data/instruments/expropriation-act-2024.json",
+      "sha256": "96c0d065159c029d6f761940f4cebd662c4a5e95e0699f0eee7727571427c494",
+      "published_in_site": true
+    },
+    {
+      "id": "instruments/nhi-act-2023",
+      "file": "data/instruments/nhi-act-2023.json",
+      "sha256": "9cbb0da505fb64db7be3ad2d9a847057f6e43ff9aadc409dabb53e7a45bdf4ff",
+      "published_in_site": true
+    },
+    {
+      "id": "instruments/bela-act-2024",
+      "file": "data/instruments/bela-act-2024.json",
+      "sha256": "dfacbde020131125b261395856054f3067fb5be690a79c22e0c59625e0183313",
+      "published_in_site": true
+    },
+    {
+      "id": "instruments/employment-equity-amendment-act-2022",
+      "file": "data/instruments/employment-equity-amendment-act-2022.json",
+      "sha256": "444731dcbc7e60f7bcbbed3cd024db421f55307c4bf28d914a5b018cc42c63d8",
+      "published_in_site": true
+    },
+    {
+      "id": "instruments/bbbee-act-2003",
+      "file": "data/instruments/bbbee-act-2003.json",
+      "sha256": "22482b2ef000e6f21fa2ee192363876a7f446c97c5cfddb323584cfe9d81d89f",
+      "published_in_site": true
+    },
+    {
+      "id": "instruments/public-procurement-act-2024",
+      "file": "data/instruments/public-procurement-act-2024.json",
+      "sha256": "4898aba4adcc67bcfa5d0bbd5a972e67b7a0d487eadc6af1aed8d26e02fffb1e",
+      "published_in_site": true
+    }
+  ]
+}
