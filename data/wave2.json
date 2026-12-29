@@ -219,6 +219,8 @@
    "source_id": "bela-cap-draft",
    "label": "Proven",
    "note": "A draft. The comment period was extended to 5 January 2026 by GN 6912 in Government Gazette No. 53810 of 8 December 2025. No final version was located in the gov.za notices listing checked on 29 December 2026.",
+   "note_source_id": "bela-cap-ext",
+   "note_ref": "GN 6912, Government Gazette No. 53810, 8 December 2025",
    "provisions": [
     {
      "id": "cap-2",
@@ -387,7 +389,7 @@
    "source_id": "cc-orders-2027",
    "ref": "Item 36",
    "label": "Proven",
-   "reported_outcome": "The Minister of Employment and Labour stated on 28 May 2026 that the Court dismissed Part A of the application, which sought to interdict the implementation of the EE Regulations and the 5-year sector numerical EE targets.",
+   "reported_outcome": "The Minister of Employment and Labour's statement of 28 May 2026 describes the Constitutional Court as having dismissed Part A of the application. The same statement later says that on 22 May 2026 the Constitutional Court ruled that the application must be dismissed with costs, as no case was made out for urgency and the appeal against the application for an interim interdict bears no reasonable prospects of success. The High Court had dismissed Part A on 28 August 2025.",
    "reported_source_id": "ee-meth-cc",
    "reported_ref": "Statement of 28 May 2026",
    "note": "The list prints the first respondent as \"Minister of Employment & Laboure\". The parties are shown here as the Minister's statement of 28 May 2026 names the case, between NEASA and Sakeliga and the Minister. The order itself was not located in the Constitutional Court repository on 29 December 2026, so the terms of the order are not quoted. Wave 1 records this matter as court record c2 on the Employment Equity instrument page, from the 26th CEE Annual Report."

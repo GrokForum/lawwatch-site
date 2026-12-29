@@ -36,7 +36,7 @@
     {
       "id": "sources",
       "file": "data/sources.json",
-      "sha256": "ba3bd19f629dd6158e492999a3d0fa28ba619c0730954faff0305fd592326fcd",
+      "sha256": "9dcbe35fc2bf4c8b4f465ff2b2f6b9f77c675a62d56520c7b43c57c107e45923",
       "published_in_site": true
     },
     {
@@ -48,7 +48,7 @@
     {
       "id": "wave2",
       "file": "data/wave2.json",
-      "sha256": "43c9f6342a2ec999e3e649bc127f19ad61ffefc68f7c914459ad3860d538dd0e",
+      "sha256": "abceb86055403639e0469904e754660975bb4e323d1d5b152331cdae87d50459",
       "published_in_site": true
     },
     {

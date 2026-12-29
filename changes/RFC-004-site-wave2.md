@@ -12,12 +12,16 @@ Put the Wave 2 first slice built in `GrokForum/lawwatch-sa` (RFC-004) into the s
 
 ## Changes
 
-1. The generated site is rebuilt from `GrokForum/lawwatch-sa` branch `rfc/004-wave2-regulations` at `720ca9954c3c41a1abc593236fd6f095aa1d35b9` and copied in with `pipeline/sync_site.py`, which keeps `.git`, `CNAME`, `LICENSE`, `DATA-LICENSE`, `COMMERCIAL.md`, `README.md`, `_config.yml` and `changes/`.
+1. The generated site is rebuilt from `GrokForum/lawwatch-sa` branch `rfc/004-wave2-regulations` at `e779e8f7b727c482ed7e66372a06c526ccc2d62b` and copied in with `pipeline/sync_site.py`, which keeps `.git`, `CNAME`, `LICENSE`, `DATA-LICENSE`, `COMMERCIAL.md`, `README.md`, `_config.yml` and `changes/`.
 2. New page `regulations/index.html` (`/regulations/`): 5 regulations and draft regulations with 27 quoted provisions, linked to the recorded Acts, and 1 Constitutional Court record (CCT 86/26). Every page's navigation gains "Regulations".
 3. New `data/wave2.json`, the Wave 2 register.
 4. `data/sources.json` gains 6 reachable primary sources; the home page and sources page now count 144 reachable sources (was 138).
 5. `sitemap.xml`, `llms.txt` and `manifest.json` list the new page and dataset.
 6. `README.md` names the build source. `changes/RFC-004-site-wave2.md` is added.
+
+## Fix round after review (29 Dec 2026)
+
+Rebuilt from the forward-only fix round in `GrokForum/lawwatch-sa`: the CCT 86/26 outcome wording is clarified from the Minister's statement, and GN 6912 (Government Gazette No. 53810) is registered and linked from the capacity draft's note. Reachable sources become 145.
 
 ## What stays
 
