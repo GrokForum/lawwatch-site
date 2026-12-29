@@ -1,0 +1,398 @@
+{
+ "schema": "lawwatch.wave2/v1",
+ "as_of": "2026-12-28",
+ "checked": "2026-12-29",
+ "scope": "Wave 2, first slice: national regulations and draft regulations made under the Acts recorded on this site, or under the South African Schools Act as amended by the BELA Act, quoted from the Government Gazette; and a Constitutional Court order on the Employment Equity regulations and sectoral targets, recorded from the Court's own case-flow list.",
+ "regulations": [
+  {
+   "id": "ee-regulations-2025",
+   "instrument_id": "employment-equity-amendment-act-2022",
+   "title": "Employment Equity Regulations, 2025",
+   "notice": "GN 6125",
+   "gazette": "52515",
+   "date": "2025-04-15",
+   "kind": "Regulation",
+   "status": "In force",
+   "status_quote": "which regulations will be effective from the date of publication.",
+   "status_source_id": "ee-regs",
+   "status_ref": "GN 6125, notice",
+   "made_under": "Section 55(1) of the Employment Equity Act 55 of 1998, as amended",
+   "source_id": "ee-regs",
+   "label": "Proven",
+   "note": "Wave 1 quoted regulations 9(1), 9(13), 9(14) and 10(6) on the Employment Equity instrument page. This record adds the notices and the provisions on sectoral targets and the compliance certificate.",
+   "provisions": [
+    {
+     "id": "ee-regs-repeal",
+     "section": "GN 6125, repeal notice",
+     "heading": "Repeal of Employment Equity Regulations, 2014",
+     "role": "commencement",
+     "quote": "I, Nomakhosazana Meth, Minister of Employment and Labour, in terms of Section 55(1) of the Employment Equity Act, 1998 (Act No. 55 of 1998 as amended), and on the advice of the Commission for Employment Equity, hereby repeal the Regulations made in terms of the Employment Equity Act, 55 of 1998, published under Government Notice No. 37873 of 1 August 2014. This Notice will be effective from the date of publication.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, repeal notice",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-notice",
+     "section": "GN 6125, notice",
+     "heading": "Employment Equity Regulations, 2025",
+     "role": "commencement",
+     "quote": "I, Nomakhosazana Meth, Minister of Employment and Labour, hereby under section 55(1) of the Employment Equity Act, 1998 (Act 55 of 1998 as amended), and on the advice of the Commission for Employment Equity, publish the Employment Equity Regulations in the Schedule, which regulations will be effective from the date of publication.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, notice",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-9-7",
+     "section": "reg 9(7)",
+     "heading": "Duty to prepare and implement an Employment Equity Plan (EE Plan)",
+     "role": "power",
+     "quote": "A designated employer must – (a) comply with the numerical targets set in terms of section 15A(3) for the economic sector in which they operate; (b) refer to the Ministerial notice issued in terms of section 15A and EEA17 to the regulations to determine the sector they operate in; and (c) if it operates in more than one sector, apply the numerical targets for the sector in which the majority of their employees are engaged.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 9(7)",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-9-10",
+     "section": "reg 9(10)",
+     "heading": "Duty to prepare and implement an Employment Equity Plan (EE Plan)",
+     "role": "limit",
+     "quote": "A designated employer must avoid perpetuating the over-representation of any group if their representation exceeds the applicable EAP in a particular occupational level.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 9(10)",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-16-4",
+     "section": "reg 16(4)",
+     "heading": "EE Compliance Certificate in terms of section 53",
+     "role": "condition",
+     "quote": "A designated employer must specify in its application on the EEA15 form any grounds that it seeks to rely upon to justify its failure to comply with – (a) any requirement for the issuing of a certificate as contemplated by section 42(4) of the Act; or (b) in the case of non-compliance with a sectoral target, any grounds contemplated by section 53(6)(b).",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 16(4)",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-16-5",
+     "section": "reg 16(5)",
+     "heading": "EE Compliance Certificate in terms of section 53",
+     "role": "safeguard",
+     "quote": "Justifiable reasonable grounds for not complying with the targets are - (a) insufficient recruitment opportunities; (b) insufficient promotion opportunities; (c) insufficient target individuals from designated groups with relevant formal qualifications, prior learning, relevant experience or capacity to acquire, within a reasonable time, the ability to do the job, as contemplated by sections 20(3) to (5) of the Act; (d) the impact of a CCMA award or court order; (e) a transfer of a business; (f) mergers or acquisitions; and (g) the impact of economic conditions on the business.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 16(5)",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-16-7",
+     "section": "reg 16(7)",
+     "heading": "EE Compliance Certificate in terms of section 53",
+     "role": "condition",
+     "quote": "A certificate issued in terms of section 53 of the Act is valid for twelve months from the date on which it is issued.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 16(7)",
+     "label": "Proven"
+    },
+    {
+     "id": "ee-regs-17-2",
+     "section": "reg 17(2)",
+     "heading": "Withdrawal of the EE Compliance Certificate",
+     "role": "power",
+     "quote": "A person contemplated in sub-regulation (1) may withdraw a certificate issued in terms of section 53(2) if they are satisfied that – (a) the certificate was issued as a result of any misrepresentation or the provision of any fraudulent or inaccurate information; or (b) any condition necessary for issuing the certificate no longer exists.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 17(2)",
+     "label": "Proven",
+     "note": "Regulation 17(1) names the Minister, a labour inspector and a delegated departmental official as the persons who may issue a notice withdrawing a certificate."
+    },
+    {
+     "id": "ee-regs-17-3",
+     "section": "reg 17(3)",
+     "heading": "Withdrawal of the EE Compliance Certificate",
+     "role": "safeguard",
+     "quote": "A certificate issued in terms of section 53(2) may not be withdrawn unless – (a) the employer has been given 14 days to make representations upon being served with an EEA16C notice; and (b) any representations by the employer have been considered.",
+     "source_id": "ee-regs",
+     "ref": "GN 6125, regulation 17(3)",
+     "label": "Proven"
+    }
+   ]
+  },
+  {
+   "id": "sasa-admission-regulations-draft-2025",
+   "instrument_id": "bela-act-2024",
+   "title": "Draft Admission of Learners to Public Schools Regulations",
+   "notice": "Notice 3415 of 2025",
+   "gazette": "53119",
+   "date": "2025-08-06",
+   "kind": "Draft regulation",
+   "status": "Draft",
+   "status_quote": "The Minister of Basic Education, intends, in terms of section 61(1)(aB) of the South African Schools Act, 1996 (Act No. 84 of 1996), to make the regulations set out in the Schedule hereto.",
+   "status_source_id": "bela-adm-draft",
+   "status_ref": "Notice 3415 of 2025",
+   "made_under": "Section 61(1)(aB) of the South African Schools Act 84 of 1996",
+   "source_id": "bela-adm-draft",
+   "label": "Proven",
+   "note": "A draft. No final version was located in the gov.za notices listing checked on 29 December 2026.",
+   "provisions": [
+    {
+     "id": "adm-2",
+     "section": "draft reg 2",
+     "heading": "Scope",
+     "role": "power",
+     "quote": "2.(a) These Regulations apply uniformly to all Departments and all public schools. (b) Where a provincial directive on learner admissions is inconsistent with these Regulations, the provisions of these Regulations take precedence. (c) A public school’s admission policy, as determined by the governing body, must be consistent with the Constitution, the Act and these Regulations.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 2",
+     "label": "Proven"
+    },
+    {
+     "id": "adm-6-1",
+     "section": "draft reg 6(1)",
+     "heading": "Authority to admit learners by HOD",
+     "role": "power",
+     "quote": "The HOD has final authority to admit a learner to a public school, after consultation with the governing body of the school but such authority does not override any appeal decision taken by the Member of the Executive Council in terms of section 5(9) of the Act.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 6(1)",
+     "label": "Proven"
+    },
+    {
+     "id": "adm-6-5",
+     "section": "draft reg 6(5)",
+     "heading": "Authority to admit learners by HOD",
+     "role": "limit",
+     "quote": "The HOD may only place a learner in a public school if— (a) the school has space to accommodate the learner; (b) the school can meet the learner’s education needs; (c) the necessary resources are available or can be provided; and (d) there is no pending appeal by the parent or learner under section 5(9) of the Act.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 6(5)",
+     "label": "Proven"
+    },
+    {
+     "id": "adm-9",
+     "section": "draft reg 9",
+     "heading": "Refusal of learner admission",
+     "role": "safeguard",
+     "quote": "A learner may not be refused admission on grounds that constitute unfair discrimination, including grounds such as race, ethnic or social origin, nationality, colour, gender, sex, age, disability, sexual orientation, religion, conscience, belief, culture, language, pregnancy, HIV and AIDS status, or any other illness.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 9",
+     "label": "Proven"
+    },
+    {
+     "id": "adm-17-1",
+     "section": "draft reg 17(1)",
+     "heading": "Admission of undocumented learners",
+     "role": "safeguard",
+     "quote": "The right to basic education extends to everyone within the boundaries of South Africa, regardless of their nationality and immigration status.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 17(1)",
+     "label": "Proven"
+    },
+    {
+     "id": "adm-17-2",
+     "section": "draft reg 17(2)",
+     "heading": "Admission of undocumented learners",
+     "role": "safeguard",
+     "quote": "Learners without valid documentation are equally entitled to admission to public schools as documented learners: Provided that their parents submit, within the time frames contemplated in regulation 13, their admission applications in the ordinary course, together with all the required documents that are available to them or a sworn affidavit explaining why they are unable to provide such documents.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 17(2)",
+     "label": "Proven"
+    },
+    {
+     "id": "adm-21-1",
+     "section": "draft reg 21(1)",
+     "heading": "School zoning",
+     "role": "power",
+     "quote": "A HOD may, after consultation with the governing bodies, determine feeder zones for public schools, in order to control the learner numbers of schools and co-ordinate parental preferences.",
+     "source_id": "bela-adm-draft",
+     "ref": "Notice 3415 of 2025, draft regulation 21(1)",
+     "label": "Proven"
+    }
+   ]
+  },
+  {
+   "id": "sasa-capacity-regulations-draft-2025",
+   "instrument_id": "bela-act-2024",
+   "title": "Draft Regulations on Minimum Uniform Norms and Standards for Capacity of Ordinary Public Schools, 2025",
+   "notice": "Notice 3416 of 2025",
+   "gazette": "53120",
+   "date": "2025-08-06",
+   "kind": "Draft regulation",
+   "status": "Draft",
+   "status_quote": "The Minister of Basic Education intends, in terms of section 61(1)(b) of the South African Schools Act, 1996 (Act No. 84 of 1996), read with section 5A(1)(b) of the Act, and after consultation with the Minister of Finance and the Council of Education Ministers, to make the regulations set out in the Schedule hereto.",
+   "status_source_id": "bela-cap-draft",
+   "status_ref": "Notice 3416 of 2025",
+   "made_under": "Section 61(1)(b), read with section 5A(1)(b), of the South African Schools Act 84 of 1996",
+   "source_id": "bela-cap-draft",
+   "label": "Proven",
+   "note": "A draft. The comment period was extended to 5 January 2026 by GN 6912 in Government Gazette No. 53810 of 8 December 2025. No final version was located in the gov.za notices listing checked on 29 December 2026.",
+   "note_source_id": "bela-cap-ext",
+   "note_ref": "GN 6912, Government Gazette No. 53810, 8 December 2025",
+   "provisions": [
+    {
+     "id": "cap-2",
+     "section": "draft reg 2",
+     "heading": "Objectives of Regulations",
+     "role": "purpose",
+     "quote": "The objectives of these Regulations are to— (a) maximise the use of learning spaces in ordinary public schools; and (b) ensure that all classrooms in schools are used effectively and thus safeguarding against overcrowding, by providing for the minimum uniform norms and standards for the capacity of an ordinary public school in respect of the number of leaners a school can admit.",
+     "source_id": "bela-cap-draft",
+     "ref": "Notice 3416 of 2025, draft regulation 2",
+     "label": "Proven",
+     "note": "The draft prints \"leaners\"."
+    },
+    {
+     "id": "cap-6",
+     "section": "draft reg 6",
+     "heading": "Number of teachers and class size",
+     "role": "condition",
+     "quote": "The minimum norm and standard ratio for the number of teachers and class size, is— (a) in the case of Grade R, one teacher to a maximum of 30 learners; and (b) in the case of Grades 1 to 12, one teacher to a maximum of 40 learners.",
+     "source_id": "bela-cap-draft",
+     "ref": "Notice 3416 of 2025, draft regulation 6",
+     "label": "Proven"
+    },
+    {
+     "id": "cap-11",
+     "section": "draft reg 11",
+     "heading": "Short title",
+     "role": "definition",
+     "quote": "These Regulations are called the Regulations relating to the Minimum Norms and Standards to Determine the Capacity of an Ordinary Public School, 2025.",
+     "source_id": "bela-cap-draft",
+     "ref": "Notice 3416 of 2025, draft regulation 11",
+     "label": "Proven"
+    }
+   ]
+  },
+  {
+   "id": "sasa-neis-regulations-draft-2026",
+   "instrument_id": "bela-act-2024",
+   "title": "Draft Regulations on the National Education Information System, 2026",
+   "notice": "GN 7801",
+   "gazette": "55171",
+   "date": "2026-08-11",
+   "kind": "Draft regulation",
+   "status": "Draft",
+   "status_quote": "The Minister of Basic Education intends, in terms of section 61(1)(aF) of the South African Schools Act, 1996 (Act No. 84 of 1996), to make the Regulations set out in the Schedule hereto.",
+   "status_source_id": "bela-neis-draft",
+   "status_ref": "GN 7801, notice",
+   "made_under": "Section 61(1) of the South African Schools Act 84 of 1996, printed as section 61(1)(aF)",
+   "source_id": "bela-neis-draft",
+   "label": "Proven",
+   "note": "A draft. Notice 4250 of 2026 (Government Gazette No. 55707 of 9 November 2026) invited comments for a further 30 days from its publication.",
+   "provisions": [
+    {
+     "id": "neis-4",
+     "section": "draft reg 4",
+     "heading": "Duties of Head of Department",
+     "role": "power",
+     "quote": "A Head of Department must— (a) ensure that all education data identified for collection and submission is provided to the Department of Basic Education in accordance with these Regulations; and (b) sign off all education data before submitting it to the Department of Basic Education.",
+     "source_id": "bela-neis-draft",
+     "ref": "GN 7801, draft regulation 4",
+     "label": "Proven"
+    },
+    {
+     "id": "neis-13-1",
+     "section": "draft reg 13(1)",
+     "heading": "Compliance and access control",
+     "role": "safeguard",
+     "quote": "Education departments and education institutions must ensure that measures are established and maintained to protect the integrity and confidentiality of personal information collected by such education institutions and education departments.",
+     "source_id": "bela-neis-draft",
+     "ref": "GN 7801, draft regulation 13(1)",
+     "label": "Proven"
+    },
+    {
+     "id": "neis-14",
+     "section": "draft reg 14",
+     "heading": "Short title and commencement",
+     "role": "commencement",
+     "quote": "These Regulations are called the National Education Information System Regulations, 2026, and come into operation on a date determined by the Minister by notice in the Gazette.",
+     "source_id": "bela-neis-draft",
+     "ref": "GN 7801, draft regulation 14",
+     "label": "Proven"
+    },
+    {
+     "id": "neis-ext",
+     "section": "Notice 4250 of 2026",
+     "heading": "Extension of the period for public comment",
+     "role": "condition",
+     "quote": "I, Siviwe Gwarube, Minister of Basic Education, hereby invite interested persons and organisations to submit written comments on the following draft regulations for a further period of 30 days from the date of publication of this notice in the Government Gazette: (a) Regulations on the National Education Information System, 2026; and (b) Regulations on the Minimum Norms and Standards for Provincial Teacher Development Institutes and District Teacher Development Centres, 2026.",
+     "source_id": "bela-neis-ext",
+     "ref": "Notice 4250 of 2026",
+     "label": "Proven"
+    }
+   ]
+  },
+  {
+   "id": "bbbee-regulations-draft-amended-2026",
+   "instrument_id": "bbbee-act-2003",
+   "title": "Draft Amended B-BBEE Regulations",
+   "notice": "Notice 4259 of 2026",
+   "gazette": "55718",
+   "date": "2026-11-13",
+   "kind": "Draft regulation",
+   "status": "Draft",
+   "status_quote": "Publish the following Amended B-BBEE Regulations for public commentary",
+   "status_source_id": "bbbee-draft-regs-gg",
+   "status_ref": "Notice 4259 of 2026, paragraph (a)",
+   "made_under": "Section 14(1) of the Broad-Based Black Economic Empowerment Act 53 of 2003, as amended",
+   "source_id": "bbbee-draft-regs-gg",
+   "label": "Proven",
+   "note": "A draft. The schedule is headed \"Broad-Based Black Economic Empowerment Regulations, 2025\" and marks deletions in bold square brackets and insertions by underlining. The comment period closed on 13 December 2026, as recorded on the B-BBEE instrument page.",
+   "provisions": [
+    {
+     "id": "bbbee-draft-notice",
+     "section": "Notice 4259 of 2026",
+     "heading": "Draft Amended B-BBEE Regulations for 30 day public commentary",
+     "role": "purpose",
+     "quote": "I, Mr. Parks Tau, Minister of Trade, Industry and Competition, in accordance with Section 14 (1) of the Broad-Based Black Economic Empowerment Act 53 of 2003 as amended by Act 46 of 2013 (The Act), hereby: (a) Publish the following Amended B-BBEE Regulations for public commentary; and (b) Invite interested persons to submit inputs and comments on the Amended B-BBEE Regulations within 30 days from the date of this publication.",
+     "source_id": "bbbee-draft-regs-gg",
+     "ref": "Notice 4259 of 2026",
+     "label": "Proven",
+     "note": "In the Gazette, \"B-BBEE\" in paragraph (b) is split across a line as \"B-\" and \"BBEE\"."
+    },
+    {
+     "id": "bbbee-draft-1",
+     "section": "draft reg 1",
+     "heading": "Short title",
+     "role": "definition",
+     "quote": "These Regulations may be cited as the B-BBEE Regulations.",
+     "source_id": "bbbee-draft-regs-gg",
+     "ref": "Notice 4259 of 2026, draft regulation 1",
+     "label": "Proven"
+    },
+    {
+     "id": "bbbee-draft-12-1-b",
+     "section": "draft reg 12(1)(b)",
+     "heading": "Reporting duties",
+     "role": "limit",
+     "quote": "Verification by an accredited B-BBEE Verification Agency is optional for spheres of government, public entities, and organs of state. Entities may choose to rely solely on their audited financial statements and internal reporting mechanisms to demonstrate compliance, unless a formal B-BBEE certificate is required.",
+     "source_id": "bbbee-draft-regs-gg",
+     "ref": "Notice 4259 of 2026, draft regulation 12(1)(b)",
+     "label": "Proven",
+     "note": "The draft marks this paragraph as an insertion."
+    },
+    {
+     "id": "bbbee-draft-20-1",
+     "section": "draft reg 20(1)",
+     "heading": "Process for the application for exemption or deviation",
+     "role": "condition",
+     "quote": "The organ of state or public entity may, in terms of the Act, apply for exemption or deviation from applying the Codes of Good Practice, in writing, by - (a) lodging an application with the Minister in the prescribed FORM B-BBEE 17; and (b) providing a motivation setting out reasons or facts peculiar to the organ of state or public entity which necessitate an exemption or deviation as contemplated in section 10(2)(a) of the Act.",
+     "source_id": "bbbee-draft-regs-gg",
+     "ref": "Notice 4259 of 2026, draft regulation 20(1)",
+     "label": "Proven"
+    }
+   ]
+  }
+ ],
+ "court_records": [
+  {
+   "id": "ee-cct-86-26",
+   "instrument_id": "employment-equity-amendment-act-2022",
+   "court": "Constitutional Court of South Africa",
+   "parties": "National Employers’ Association of South Africa v Minister of Employment and Labour and Others",
+   "case": "CCT 86/26",
+   "date": "2026-05-22",
+   "status": "Listed among orders issued",
+   "record": "The Constitutional Court's list of orders issued from April 2026 to March 2027, for the week ending 21 August 2026, lists CCT 86/26 with the date 22.05.26.",
+   "source_id": "cc-orders-2027",
+   "ref": "Item 36",
+   "label": "Proven",
+   "reported_outcome": "The Minister of Employment and Labour's statement of 28 May 2026 describes the Constitutional Court as having dismissed Part A of the application. The same statement later says that on 22 May 2026 the Constitutional Court ruled that the application must be dismissed with costs, as no case was made out for urgency and the appeal against the application for an interim interdict bears no reasonable prospects of success. The High Court had dismissed Part A on 28 August 2025.",
+   "reported_source_id": "ee-meth-cc",
+   "reported_ref": "Statement of 28 May 2026",
+   "note": "The list prints the first respondent as \"Minister of Employment & Laboure\". The parties are shown here as the Minister's statement of 28 May 2026 names the case, between NEASA and Sakeliga and the Minister. The order itself was not located in the Constitutional Court repository on 29 December 2026, so the terms of the order are not quoted. Wave 1 records this matter as court record c2 on the Employment Equity instrument page, from the 26th CEE Annual Report."
+  }
+ ]
+}

@@ -4,7 +4,7 @@ Published static draft site for LawWatch SA, served by GitHub Pages at https://l
 
 The pages are generated from the code and data repository [GrokForum/lawwatch-sa](https://github.com/GrokForum/lawwatch-sa). Do not edit the generated pages here; change the builder there and publish again.
 
-This version was built from `GrokForum/lawwatch-sa` branch `rfc/003-pre-directory-tidy-up` at `9c3cf17304663f4db0f54353a37baddeeef7baeb` (RFC-003, pre-directory tidy-up). The previous published version was built from `8b52f0bffb25d991af69375053116b9ec143e381`.
+This version was built from `GrokForum/lawwatch-sa` branch `rfc/004-wave2-regulations` at `e779e8f7b727c482ed7e66372a06c526ccc2d62b` (RFC-004, Wave 2 first slice). It is proposed in a draft pull request and is not published. The published version was built from `GrokForum/lawwatch-sa` `main` after RFC-003.
 
 While the site is a draft, every page, including `404.html`, carries a DRAFT banner and `noindex, nofollow`, and `robots.txt` disallows all crawling.
 

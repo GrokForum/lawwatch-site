@@ -21,6 +21,7 @@
     "/assurances/",
     "/commencement/",
     "/courts/",
+    "/regulations/",
     "/sources/",
     "/method/",
     "/privacy/",
@@ -35,13 +36,19 @@
     {
       "id": "sources",
       "file": "data/sources.json",
-      "sha256": "407a0e12515d0c4bb0b28111bb11f244034b0e5fbcb80bd7c8d75b571e945466",
+      "sha256": "9dcbe35fc2bf4c8b4f465ff2b2f6b9f77c675a62d56520c7b43c57c107e45923",
       "published_in_site": true
     },
     {
       "id": "cross_check",
       "file": "data/cross_check.json",
       "sha256": "30a504d71613b79a61ff0a9d8d06c035d06e5ce90f25862ad2f70ffc2e0ce080",
+      "published_in_site": true
+    },
+    {
+      "id": "wave2",
+      "file": "data/wave2.json",
+      "sha256": "abceb86055403639e0469904e754660975bb4e323d1d5b152331cdae87d50459",
       "published_in_site": true
     },
     {
