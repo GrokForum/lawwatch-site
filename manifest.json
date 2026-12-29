@@ -36,7 +36,7 @@
     {
       "id": "sources",
       "file": "data/sources.json",
-      "sha256": "07574dfc141c1dfa627d1574c4607ec3244cef65680a85381ed4422eaae1b2d3",
+      "sha256": "92d4a6864180145e0fcd6082209020d4f73336672895ac725501294e9d35e8a4",
       "published_in_site": true
     },
     {
@@ -66,7 +66,7 @@
     {
       "id": "instruments/bela-act-2024",
       "file": "data/instruments/bela-act-2024.json",
-      "sha256": "dfacbde020131125b261395856054f3067fb5be690a79c22e0c59625e0183313",
+      "sha256": "1643d21617e9abd0b60591f5e38fb9f15c63bed3ed9047642fc1abe2931675bd",
       "published_in_site": true
     },
     {
