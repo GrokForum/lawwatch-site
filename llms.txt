@@ -33,7 +33,7 @@ Contact: privacy@grokforum.site
 - [Site manifest](https://lawwatch.grokforum.site/manifest.json)
 - [sources.json](https://lawwatch.grokforum.site/data/sources.json)
 - [cross_check.json](https://lawwatch.grokforum.site/data/cross_check.json)
-- [wave2.json](https://lawwatch.grokforum.site/data/wave2.json)
+- [regulations.json](https://lawwatch.grokforum.site/data/regulations.json)
 - [instruments/expropriation-act-2024.json](https://lawwatch.grokforum.site/data/instruments/expropriation-act-2024.json)
 - [instruments/nhi-act-2023.json](https://lawwatch.grokforum.site/data/instruments/nhi-act-2023.json)
 - [instruments/bela-act-2024.json](https://lawwatch.grokforum.site/data/instruments/bela-act-2024.json)

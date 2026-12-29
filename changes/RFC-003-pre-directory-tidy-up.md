@@ -2,9 +2,9 @@
 
 - **Date:** 28 Dec 2026
 - **Environment:** DEV (branch `rfc/003-pre-directory-tidy-up`, draft pull request). The matching site-repository branch is `rfc/003-site-tidy-up` in `GrokForum/lawwatch-site`.
-- **Status:** DRAFT, pending review. Merging and publishing need review and a separate owner GO.
+- **Status:** SUCCEEDED (merged; see close-out below).
 - **Pre-change commit:** `8b52f0bffb25d991af69375053116b9ec143e381` (`main`, RFC-002 squash merge).
-- **Request:** owner direction of 28 Dec 2026 to continue with the roadmap, following the independent pre-directory inspection of 28 Dec 2026 (verdict NEEDS_TIDY_UP).
+- **Request:** owner direction of 28 Dec 2026 to continue with the planned work, following the independent pre-directory inspection of 28 Dec 2026 (verdict NEEDS_TIDY_UP).
 
 ## Goal
 
@@ -12,7 +12,7 @@ Clear the tidy-up items found by the pre-directory inspection before LawWatch SA
 
 ## Changes
 
-1. **Footer notice.** `pipeline/build_site.py`: the footer now reads "E&OE. Findings are subject to the source data. Our methodology is published on the Method page. Report errors to privacy@grokforum.site; confirmed errors will be retracted." (was "E&OE. Records are subject to the source data. Report errors to privacy@grokforum.site; confirmed errors will be corrected."), matching the owner rule t70u and the shared site kit RFC-WD-006. E&OE is wrapped in `<abbr title="Errors and omissions excepted">`.
+1. **Footer notice.** `pipeline/build_site.py`: the footer now reads "E&OE. Findings are subject to the source data. Our methodology is published on the Method page. Report errors to privacy@grokforum.site; confirmed errors will be retracted." (was "E&OE. Records are subject to the source data. Report errors to privacy@grokforum.site; confirmed errors will be corrected."), matching the footer wording shared by the watch sites (RFC-WD-006). E&OE is wrapped in `<abbr title="Errors and omissions excepted">`.
 2. **Watch-network backlink and licence line.** The footer gains "Part of the Watch network — watch.grokforum.site" (linked to https://watch.grokforum.site/) and "Software: AGPL-3.0. Data and text: CC BY-SA 4.0."
 3. **Site gate.** `pipeline/site_gate.py` fails if any HTML page, including `404.html`, lacks the standard notice, the Watch-network backlink or the licence line, or still says "confirmed errors will be corrected"; if a page lacks a meta description or a canonical link to its own address; if `404.html` is missing or does not link back to `/`; if `manifest.json` lacks `cadence_days` (or gives it as anything but `null` or a positive whole number), `site_id` "lawwatch" or `commercial_terms` "COMMERCIAL.md"; or if `llms.txt` lacks the "Data as of" line. Canonical links to this site's own pages are accepted as internal addresses.
 4. **Manifest.** `manifest.json` gains `"cadence_days": null` (no refresh routine is scheduled yet; it becomes a positive whole number once a routine is live) and `"commercial_terms": "COMMERCIAL.md"`, and `site_id` changes from `lawwatch-sa` to `lawwatch`, the short-id pattern used by the directory catalogue.
@@ -31,18 +31,18 @@ Clear the tidy-up items found by the pre-directory inspection before LawWatch SA
     - Court record c2 `parties`, after: "A school in Swartruggens and Another v Head of Department for Education in North West Province and Others"
     - Source register `swart-sheria` `name` (link text on `/sources/`), before: "Swartruggens Gekombineerde Skool and Another v Head of Department for Education in North West Province and Others, case 2026-015857"
     - Source register `swart-sheria` `name`, after: "A school in Swartruggens and Another v Head of Department for Education in North West Province and Others, case 2026-015857"
-    - A note on each record says the case title is shown with the applicant school described rather than named. The owner can confirm or revert this on GO.
-13. **Records.** `STATUS.md` and `changes/RFC-002-wave1-baseline.md` now record the Wave 1 close-out (below). This record and a `STATUS.md` row are added.
+    - A note on each record says the case title is shown with the applicant school described rather than named. The owner can confirm or revert this.
+13. **Records.** `STATUS.md` and `changes/RFC-002-baseline.md` now record the RFC-002 close-out (below). This record and a `STATUS.md` row are added.
 14. **Tests.** `tests/test_site.py` adds checks for the footer notice, backlink and licence line on all 16 HTML files, the custom 404 page, meta description and canonical links, the manifest fields, the `llms.txt` date, negative cases for each new gate rule, the PPPFA capitalisation, the rule 4 display text, the replacement source, and the sync keep-list.
 
-## Wave 1 close-out facts recorded
+## RFC-002 close-out facts recorded
 
-- Pull request #1 (`rfc/002-wave1-baseline`), bound head `da6ef84d7ac102d2022f64c10bcc7f264ef3961c`.
-- Reviewer A: PASS_WITH_CONCERNS, 0 must-fix.
-- Independent second reviewer: PASS, 0 must-fix.
-- Owner merge and publish GO: GO LW-PR1, 28 Dec 2026.
-- Squash-merge commit on `main`: `8b52f0bffb25d991af69375053116b9ec143e381`.
-- Site publish: `GrokForum/lawwatch-site` `d010f15a732d7c7bb397cd6d932bcf26d51e2e7a`, Pages build `52306884702`, HTTPS enforced, certificate through 2027-03-28.
+- Pull request #1, bound head `da6ef84d7ac102d2022f64c10bcc7f264ef3961c`.
+- Base commit: `25c94bd4aad775cc819842ecea31a8dbed3698c5`.
+- Two independent reviews passed on that head.
+- Owner approval recorded: 28 Dec 2026, 15:37 SAST.
+- Squash-merge commit on `main`: `8b52f0bffb25d991af69375053116b9ec143e381`, 28 Dec 2026, 15:38 SAST.
+- Site publish: `GrokForum/lawwatch-site` `d010f15a732d7c7bb397cd6d932bcf26d51e2e7a`, 28 Dec 2026, 15:39 SAST, Pages build `52306884702`, HTTPS enforced, certificate through 2027-03-28.
 
 ## Site repository
 
@@ -55,6 +55,12 @@ The ten privacy rules on the privacy page, `noindex, nofollow` on every page, `r
 ## Success
 
 `python pipeline/popia_gate.py data`, `python pipeline/build_site.py build/site`, `python pipeline/site_gate.py build/site` and `python -m pytest -q` pass; negative tests show the site gate fails when the footer notice, backlink, licence line, 404 page, head metadata, manifest fields or `llms.txt` date is broken; review_kit and gitleaks are clean.
+
+## Close-out
+
+- Pull request #2, bound head `9c3cf17304663f4db0f54353a37baddeeef7baeb`.
+- Squash-merged to `main` as `ef1e9fe08c3a60dae9b618fe92172dfdc23717d0`, 28 Dec 2026, 23:27 SAST.
+- Site repository `GrokForum/lawwatch-site` pull request #1, merged as `e7ab700bc953851485195653096019930bc6ad64`, 28 Dec 2026, 23:27 SAST.
 
 ## Rollback
 
