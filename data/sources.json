@@ -80,6 +80,17 @@
    "notes": "Statement by one of the applicants."
   },
   {
+   "id": "bbbee-draft-regs-gg",
+   "name": "Notice 4259 of 2026: Draft Amended B-BBEE Regulations (Government Gazette No. 55718)",
+   "publisher": "gov.za",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202611/55718gen4259.pdf",
+   "kind": "primary",
+   "status": "ok",
+   "http_status": 200,
+   "last_checked": "2026-12-29",
+   "notes": "Draft published for public comment. This is the Gazette copy of the notice already registered from PMG as bbbee-draftnotice."
+  },
+  {
    "id": "bbbee-draftnotice",
    "name": "Notice 4259 of 2026: Draft Amended B-BBEE Regulations (Government Gazette No. 55718)",
    "publisher": "PMG",
@@ -278,6 +289,28 @@
    "notes": ""
   },
   {
+   "id": "bela-adm-draft",
+   "name": "Notice 3415 of 2025: Draft Admission of Learners to Public Schools Regulations (Government Gazette No. 53119)",
+   "publisher": "gov.za",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202508/53119gen3415.pdf",
+   "kind": "primary",
+   "status": "ok",
+   "http_status": 200,
+   "last_checked": "2026-12-29",
+   "notes": "Draft published for public comment."
+  },
+  {
+   "id": "bela-cap-draft",
+   "name": "Notice 3416 of 2025: Draft Regulations on Minimum Uniform Norms and Standards for Capacity of Ordinary Public Schools, 2025 (Government Gazette No. 53120)",
+   "publisher": "gov.za",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202508/53120gen3416.pdf",
+   "kind": "primary",
+   "status": "ok",
+   "http_status": 200,
+   "last_checked": "2026-12-29",
+   "notes": "Draft published for public comment."
+  },
+  {
    "id": "bela-cw1612",
    "name": "Question CW1612 to the Minister of Basic Education",
    "publisher": "PMG",
@@ -309,6 +342,28 @@
    "http_status": 200,
    "last_checked": "2026-12-28",
    "notes": "Only the headline and summary were readable."
+  },
+  {
+   "id": "bela-neis-draft",
+   "name": "GN 7801: Draft Regulations on the National Education Information System, 2026 (Government Gazette No. 55171)",
+   "publisher": "gov.za",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202608/55171gon7801.pdf",
+   "kind": "primary",
+   "status": "ok",
+   "http_status": 200,
+   "last_checked": "2026-12-29",
+   "notes": "Draft published for public comment. The notice prints the enabling provision as \"section 61(1)(aF)\"."
+  },
+  {
+   "id": "bela-neis-ext",
+   "name": "Notice 4250 of 2026: Extension of the period for public comment on the draft Regulations on the National Education Information System, 2026, and the draft teacher development centre regulations (Government Gazette No. 55707)",
+   "publisher": "gov.za",
+   "url": "https://www.gov.za/sites/default/files/gcis_document/202611/55707gen4250.pdf",
+   "kind": "primary",
+   "status": "ok",
+   "http_status": 200,
+   "last_checked": "2026-12-29",
+   "notes": ""
   },
   {
    "id": "bela-nw2496",
@@ -507,6 +562,17 @@
    "http_status": 200,
    "last_checked": "2026-12-28",
    "notes": "Consolidated text hosted by the Department. Its text layer omits some paragraph letters."
+  },
+  {
+   "id": "cc-orders-2027",
+   "name": "Orders issued April 2026 to March 2027: week ending 21 August 2026",
+   "publisher": "Constitutional Court of South Africa",
+   "url": "https://www.concourt.org.za/phocadownload/userupload/caseflow_summary/2027/Orders%20Issued%20April%202026%20-%20March%202027.pdf",
+   "kind": "primary",
+   "status": "ok",
+   "http_status": 200,
+   "last_checked": "2026-12-29",
+   "notes": "Case-flow list. It records that an order was issued and the date; it does not give the terms of the order."
   },
   {
    "id": "cc-pending",
