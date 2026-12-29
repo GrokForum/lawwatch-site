@@ -1,8 +1,8 @@
 {
- "schema": "lawwatch.wave2/v1",
+ "schema": "lawwatch.regulations/v1",
  "as_of": "2026-12-28",
  "checked": "2026-12-29",
- "scope": "Wave 2, first slice: national regulations and draft regulations made under the Acts recorded on this site, or under the South African Schools Act as amended by the BELA Act, quoted from the Government Gazette; and a Constitutional Court order on the Employment Equity regulations and sectoral targets, recorded from the Court's own case-flow list.",
+ "scope": "National regulations and draft regulations made under the Acts recorded on this site, or under the South African Schools Act as amended by the BELA Act, quoted from the Government Gazette; and a Constitutional Court order on the Employment Equity regulations and sectoral targets, recorded from the Court's own case-flow list.",
  "regulations": [
   {
    "id": "ee-regulations-2025",
@@ -19,7 +19,7 @@
    "made_under": "Section 55(1) of the Employment Equity Act 55 of 1998, as amended",
    "source_id": "ee-regs",
    "label": "Proven",
-   "note": "Wave 1 quoted regulations 9(1), 9(13), 9(14) and 10(6) on the Employment Equity instrument page. This record adds the notices and the provisions on sectoral targets and the compliance certificate.",
+   "note": "The Employment Equity instrument page quotes regulations 9(1), 9(13), 9(14) and 10(6). This record adds the notices and the provisions on sectoral targets and the compliance certificate.",
    "provisions": [
     {
      "id": "ee-regs-repeal",
@@ -392,7 +392,7 @@
    "reported_outcome": "The Minister of Employment and Labour's statement of 28 May 2026 describes the Constitutional Court as having dismissed Part A of the application. The same statement later says that on 22 May 2026 the Constitutional Court ruled that the application must be dismissed with costs, as no case was made out for urgency and the appeal against the application for an interim interdict bears no reasonable prospects of success. The High Court had dismissed Part A on 28 August 2025.",
    "reported_source_id": "ee-meth-cc",
    "reported_ref": "Statement of 28 May 2026",
-   "note": "The list prints the first respondent as \"Minister of Employment & Laboure\". The parties are shown here as the Minister's statement of 28 May 2026 names the case, between NEASA and Sakeliga and the Minister. The order itself was not located in the Constitutional Court repository on 29 December 2026, so the terms of the order are not quoted. Wave 1 records this matter as court record c2 on the Employment Equity instrument page, from the 26th CEE Annual Report."
+   "note": "The list prints the first respondent as \"Minister of Employment & Laboure\". The parties are shown here as the Minister's statement of 28 May 2026 names the case, between NEASA and Sakeliga and the Minister. The order itself was not located in the Constitutional Court repository on 29 December 2026, so the terms of the order are not quoted. This matter is also recorded as court record c2 on the Employment Equity instrument page, from the 26th CEE Annual Report."
   }
  ]
 }

@@ -46,9 +46,9 @@
       "published_in_site": true
     },
     {
-      "id": "wave2",
-      "file": "data/wave2.json",
-      "sha256": "abceb86055403639e0469904e754660975bb4e323d1d5b152331cdae87d50459",
+      "id": "regulations",
+      "file": "data/regulations.json",
+      "sha256": "d9cf11a4bd03a797aa3b20e8273019bb496ec8744b0f4e43877a774a82d28596",
       "published_in_site": true
     },
     {
