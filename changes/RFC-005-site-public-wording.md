@@ -2,7 +2,7 @@
 
 - **Date:** 29 Dec 2026
 - **Environment:** DEV (pull request). The matching code-repository change is the RFC-005 pull request in `GrokForum/lawwatch-sa`.
-- **Status:** PENDING REVIEW. Merging and publishing need two independent reviews and owner approval.
+- **Status:** SUCCEEDED (merged and published; see close-out below).
 - **Pre-change commit:** `550df7d73d94ee63def7cead97b0d79e0d922d21` (`main`, RFC-004 site merge).
 - **Incident:** INC-001 in `GrokForum/lawwatch-sa` (`changes/INCIDENTS.md`): internal build-stage wording published on `/regulations/`, reported by the site owner on 29 Dec 2026 at 11:38 SAST.
 
@@ -25,6 +25,12 @@ Remove internal build and process wording from the published site and from this 
 ## Success
 
 Every generated file is byte-identical to a fresh build from the named code commit, and the site gate, including the public-wording check, passes on that build.
+
+## Close-out
+
+- `GrokForum/lawwatch-sa`: squash-merged to `main` as `61bf7fc8cca6c03b5e68d7687709040dcb41dedd`, 29 Dec 2026, 12:23 SAST.
+- `GrokForum/lawwatch-site`: squash-merged to `main` as `9fbde40d23bb4713a866cc79820c90f9e66f96ba`, 29 Dec 2026, 12:25 SAST.
+- Published and verified live on 29 Dec 2026, 12:26–12:27 SAST; INC-001 is closed.
 
 ## Rollback
 
